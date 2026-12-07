@@ -1,0 +1,225 @@
+<section class="accordion_container-section">
+  <div class="accordion_container-item">
+    <button class="accordion_container-button" id="accordion_container-service-toggle" type="button" aria-expanded="false" aria-controls="accordion_container-service-content">
+      {{ c_data.acc_service_title }}
+      <span class="accordion_container-icon">＋</span>
+    </button>
+    <div class="accordion_container-content" id="accordion_container-service-content">
+      <div class="site_txt_block-main">
+        <p><strong>{{ c_data.acc_service_lead }}</strong></p>
+        <h3>{{ c_data.acc_service_h1 }}</h3>
+        <ul>
+          <li>{{ c_data.acc_service_b1_1 }}</li>
+          <li>{{ c_data.acc_service_b1_2 }}</li>
+          <li>{{ c_data.acc_service_b1_3 }}</li>
+        </ul>
+        <p>{{ c_data.acc_service_p2 }}</p>
+        <h3>{{ c_data.acc_service_h2 }}</h3>
+        <ul>
+          <li>{{ c_data.acc_service_b2_1 }}</li>
+          <li>{{ c_data.acc_service_b2_2 }}</li>
+          <li>{{ c_data.acc_service_b2_3 }}</li>
+        </ul>
+        <p>{{ c_data.acc_service_p3 }}</p>
+        <h3>{{ c_data.acc_service_h3 }}</h3>
+        <p>{{ c_data.acc_service_p4 }}</p>
+        <p>{{ c_data.acc_service_p5 }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion_container-item">
+    <button class="accordion_container-button" id="accordion_container-process-toggle" type="button" aria-expanded="false" aria-controls="accordion_container-process-content">
+      {{ c_data.acc_process_title }}
+      <span class="accordion_container-icon">＋</span>
+    </button>
+    <div class="accordion_container-content" id="accordion_container-process-content">
+      <section class="path_way_block-section">
+        <h2 class="path_way_block-title">
+          {{ c_data.acc_process_title }}
+        </h2>
+
+        <div class="path_way_block-main">
+          <div class="path_way_block-flow"></div>
+
+          <div class="path_way_block-steps">
+            <div class="path_way_block-step">
+              <div class="path_way_block-step-icon">
+                {{ c_data.step_1_icon }}
+              </div>
+              <div class="path_way_block-step-meta">
+                <div class="path_way_block-step-label">
+                  {{ c_data.step_1_label }}
+                </div>
+                <div class="path_way_block-step-time">
+                  {{ c_data.step_1_time }}
+                </div>
+              </div>
+            </div>
+
+            <div class="path_way_block-step">
+              <div class="path_way_block-step-icon">
+                {{ c_data.step_2_icon }}
+              </div>
+              <div class="path_way_block-step-meta">
+                <div class="path_way_block-step-label">
+                  {{ c_data.step_2_label }}
+                </div>
+                <div class="path_way_block-step-time">
+                  {{ c_data.step_2_time }}
+                </div>
+              </div>
+            </div>
+
+            <div class="path_way_block-step">
+              <div class="path_way_block-step-icon">
+                {{ c_data.step_3_icon }}
+              </div>
+              <div class="path_way_block-step-meta">
+                <div class="path_way_block-step-label">
+                  {{ c_data.step_3_label }}
+                </div>
+                <div class="path_way_block-step-time">
+                  {{ c_data.step_3_time }}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="path_way_block-details">
+          <div class="path_way_block-detail">
+            <h3 class="path_way_block-detail-title">
+              {{ c_data.step_1_label }}
+            </h3>
+            <ul class="path_way_block-detail-list">
+              <li class="path_way_block-detail-item">{{ c_data.step_1_d1 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_1_d2 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_1_d3 }}</li>
+            </ul>
+          </div>
+
+          <div class="path_way_block-detail">
+            <h3 class="path_way_block-detail-title">
+              {{ c_data.step_2_label }}
+            </h3>
+            <ul class="path_way_block-detail-list">
+              <li class="path_way_block-detail-item">{{ c_data.step_2_d1 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_2_d2 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_2_d3 }}</li>
+            </ul>
+          </div>
+
+          <div class="path_way_block-detail">
+            <h3 class="path_way_block-detail-title">
+              {{ c_data.step_3_label }}
+            </h3>
+            <ul class="path_way_block-detail-list">
+              <li class="path_way_block-detail-item">{{ c_data.step_3_d1 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_3_d2 }}</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="accordion_container-item">
+    <button class="accordion_container-button" id="accordion_container-team-toggle" type="button" aria-expanded="false" aria-controls="accordion_container-team-content">
+      {{ c_data.acc_team_title }}
+      <span class="accordion_container-icon">＋</span>
+    </button>
+    <div class="accordion_container-content" id="accordion_container-team-content">
+      <div class="team_block-main">
+        <div class="team_block-item">
+          <div class="team_block-photo">
+            <img src="{{ c_data.team_1_photo }}" alt="{{ c_data.team_1_name }}" class="team_block-img">
+          </div>
+          <div class="team_block-info">
+            <div class="team_block-name">{{ c_data.team_1_name }}</div>
+            <div class="team_block-role">{{ c_data.team_1_role }}</div>
+            <div class="team_block-text">{{ c_data.team_1_text }}</div>
+          </div>
+        </div>
+
+        <div class="team_block-item">
+          <div class="team_block-photo">
+            <img src="{{ c_data.team_2_photo }}" alt="{{ c_data.team_2_name }}" class="team_block-img">
+          </div>
+          <div class="team_block-info">
+            <div class="team_block-name">{{ c_data.team_2_name }}</div>
+            <div class="team_block-role">{{ c_data.team_2_role }}</div>
+            <div class="team_block-text">{{ c_data.team_2_text }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion_container-item">
+    <button class="accordion_container-button" id="accordion_container-office-toggle" type="button" aria-expanded="false" aria-controls="accordion_container-office-content">
+      {{ c_data.acc_office_title }}
+      <span class="accordion_container-icon">＋</span>
+    </button>
+    <div class="accordion_container-content" id="accordion_container-office-content">
+      <div class="office_block-main">
+        <!-- GALLERY -->
+        <div class="office_block-gallery">
+          <input type="radio" name="office_gallery" id="office_photo_1" class="office_block-radio" checked>
+          <input type="radio" name="office_gallery" id="office_photo_2" class="office_block-radio">
+          <input type="radio" name="office_gallery" id="office_photo_3" class="office_block-radio">
+          <input type="radio" name="office_gallery" id="office_photo_4" class="office_block-radio">
+
+          <div class="office_block-hero">
+            <div class="office_block-hero-item">
+              <img src="{{ c_data.office_photo_1 }}" alt="{{ c_data.office_photo_1_alt }}" loading="lazy">
+            </div>
+            <div class="office_block-hero-item">
+              <img src="{{ c_data.office_photo_2 }}" alt="{{ c_data.office_photo_2_alt }}" loading="lazy">
+            </div>
+            <div class="office_block-hero-item">
+              <img src="{{ c_data.office_photo_3 }}" alt="{{ c_data.office_photo_3_alt }}" loading="lazy">
+            </div>
+            <div class="office_block-hero-item">
+              <img src="{{ c_data.office_photo_4 }}" alt="{{ c_data.office_photo_4_alt }}" loading="lazy">
+            </div>
+          </div>
+
+          <div class="office_block-thumbs">
+            <label class="office_block-thumb" for="office_photo_1" aria-label="Показати фото 1">
+              <img src="{{ c_data.office_photo_1 }}" alt="{{ c_data.office_photo_1_alt }}" loading="lazy">
+            </label>
+            <label class="office_block-thumb" for="office_photo_2" aria-label="Показати фото 2">
+              <img src="{{ c_data.office_photo_2 }}" alt="{{ c_data.office_photo_2_alt }}" loading="lazy">
+            </label>
+            <label class="office_block-thumb" for="office_photo_3" aria-label="Показати фото 3">
+              <img src="{{ c_data.office_photo_3 }}" alt="{{ c_data.office_photo_3_alt }}" loading="lazy">
+            </label>
+            <label class="office_block-thumb" for="office_photo_4" aria-label="Показати фото 4">
+              <img src="{{ c_data.office_photo_4 }}" alt="{{ c_data.office_photo_4_alt }}" loading="lazy">
+            </label>
+          </div>
+        </div>
+
+        <!-- INFO -->
+        <div class="office_block-info">
+          <div class="office_block-title">
+            {{ c_data.office_title }}
+          </div>
+          <div class="office_block-line">
+            <strong>{{ c_data.office_address_label }}</strong><br>{{ c_data.office_address_value }}
+          </div>
+          <div class="office_block-line">
+            {{ c_data.office_note }}
+          </div>
+          <div class="office_block-extra"></div>
+        </div>
+
+        <!-- ACTION -->
+        <div class="office_block-actions">
+          <a class="office_block-map-link" href="{{ c_data.office_map_url }}" target="_blank" rel="noopener noreferrer">Перевірити локацію в Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

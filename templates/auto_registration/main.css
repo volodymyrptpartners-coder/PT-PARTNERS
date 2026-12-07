@@ -1,0 +1,81 @@
+:root {
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-muted: #f2f2f2;
+  --bg-hover: #f0f0f0;
+  --border-light: #e0e0e0;
+  --border-subtle: #dddddd;
+  --text-main: #0b1220;
+  --text-body: #333333;
+  --text-muted: #555555;
+  --text-soft: #666666;
+  --accent: #2a9d8f;
+  --accent-hover: #24867b;
+  --accent-deep: #264653;
+  --danger: #b85c5c;
+  --info: #1f7aff;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-serif: 'Noticia Text', serif;
+  --container-width: 560px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-main);
+  background: var(--bg-page);
+  margin: 0;
+}
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.main_block {
+  width: 100%;
+  max-width: var(--container-width);
+  padding: 0 16px;
+  background: var(--bg-surface);
+  margin: 50px auto 0;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 1024px) {
+  .main_left {
+    left: 0;
+    background-image: url("/sources/warsaw_light_theme.jpg");
+  }
+
+  .main_right {
+    right: 0;
+    background-image: url("/sources/documents.jpg");
+  }
+
+  .main_left,
+  .main_right {
+    position: fixed;
+    top: 0;
+    width: 22vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
+.site_footer_block-main {
+  background: var(--bg-surface);
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  border-top: 1px solid var(--border-subtle);
+}

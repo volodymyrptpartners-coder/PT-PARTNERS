@@ -9,7 +9,8 @@ b_index.html
 **/.mypy_cache/
 **/.coverage
 b_index.html
-
+generation_artifacts/**
+trash/**
 
 dist
 tmp_dir/**

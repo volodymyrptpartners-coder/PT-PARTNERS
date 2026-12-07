@@ -1,0 +1,67 @@
+<section class="hero_txt1_block-main">
+  <h1 class="hero_txt1_block-lead">
+    {{ c_data.contacts_title }}
+  </h1>
+  <p class="hero_txt1_block-text">
+    {{ c_data.contacts_subtitle }}
+  </p>
+</section>
+
+<section class="contacts_block-section">
+  <div class="contacts_block-grid">
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_email_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="sources/icons/email.svg" alt="Mail">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_email_value }}</span>
+        <a href="{{ c_data.contact_email_href }}" class="contacts_block-link" data-no-copy data-email-link target="_blank" rel="noopener noreferrer">Написати листа</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_phone_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="sources/icons/phone.svg" alt="Phone">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_phone_value }}</span>
+        <a href="{{ c_data.contact_phone_href }}" class="contacts_block-link" data-no-copy target="_blank" rel="noopener noreferrer">Зателефонувати</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_tg_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="sources/icons/telegram.svg" alt="Telegram">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_tg_value }}</span>
+        <a href="{{ c_data.contact_tg_href }}" class="contacts_block-link" data-no-copy target="_blank" rel="noopener noreferrer">Відкрити в Telegram</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_wa_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="sources/icons/whatsapp.svg" alt="WhatsApp">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_wa_value }}</span>
+        <a href="{{ c_data.contact_wa_href }}" class="contacts_block-link" data-no-copy target="_blank" rel="noopener noreferrer">Написати в WhatsApp</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_map_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="sources/icons/office_icon.svg" alt="Office">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_map_value }}</span>
+        <a href="{{ c_data.contact_map_href }}" class="contacts_block-link" data-no-copy target="_blank" rel="noopener noreferrer">Відкрити в Google Maps</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+  </div>
+</section>

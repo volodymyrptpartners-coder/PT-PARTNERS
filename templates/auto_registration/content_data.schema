@@ -1,0 +1,578 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generated Schema",
+  "type": "object",
+  "properties": {
+    "seo_page_lang": {
+      "type": "string"
+    },
+    "seo_meta_title": {
+      "type": "string"
+    },
+    "seo_meta_description": {
+      "type": "string"
+    },
+    "seo_og_title": {
+      "type": "string"
+    },
+    "seo_og_description": {
+      "type": "string"
+    },
+    "seo_og_image": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_og_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_og_locale": {
+      "type": "string"
+    },
+    "seo_twitter_title": {
+      "type": "string"
+    },
+    "seo_twitter_description": {
+      "type": "string"
+    },
+    "seo_twitter_image": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_svg": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_32": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_48": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_64": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_128": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_256": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_apple_icon_57": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_apple_icon_60": {
+      "type": "string",
+      "format": "uri"
+    },
+    "brand_name": {
+      "type": "string"
+    },
+    "brand_logo": {
+      "type": "string"
+    },
+    "flag_current_src": {
+      "type": "string"
+    },
+    "lang_ua_url": {
+      "type": "string"
+    },
+    "lang_ua_flag": {
+      "type": "string"
+    },
+    "lang_ru_url": {
+      "type": "string"
+    },
+    "lang_ru_flag": {
+      "type": "string"
+    },
+    "cookie_title": {
+      "type": "string"
+    },
+    "cookie_subtitle": {
+      "type": "string"
+    },
+    "cookie_policy_url": {
+      "type": "string"
+    },
+    "cookie_cat_1_name": {
+      "type": "string"
+    },
+    "cookie_cat_1_desc": {
+      "type": "string"
+    },
+    "cookie_cat_2_name": {
+      "type": "string"
+    },
+    "cookie_cat_2_desc": {
+      "type": "string"
+    },
+    "cookie_cat_3_name": {
+      "type": "string"
+    },
+    "cookie_cat_3_desc": {
+      "type": "string"
+    },
+    "cookie_cat_4_name": {
+      "type": "string"
+    },
+    "cookie_cat_4_desc": {
+      "type": "string"
+    },
+    "hero1_title": {
+      "type": "string"
+    },
+    "hero1_subtitle": {
+      "type": "string"
+    },
+    "hero1_feat_1_icon": {
+      "type": "string"
+    },
+    "hero1_feat_1_text": {
+      "type": "string"
+    },
+    "hero1_feat_2_icon": {
+      "type": "string"
+    },
+    "hero1_feat_2_text": {
+      "type": "string"
+    },
+    "hero1_feat_3_icon": {
+      "type": "string"
+    },
+    "hero1_feat_3_text": {
+      "type": "string"
+    },
+    "hero1_feat_4_icon": {
+      "type": "string"
+    },
+    "hero1_feat_4_text": {
+      "type": "string"
+    },
+    "hero1_cta_text": {
+      "type": "string"
+    },
+    "hero1_cta_href": {
+      "type": "string"
+    },
+    "hero2_title": {
+      "type": "string"
+    },
+    "hero2_feat_1_icon": {
+      "type": "string"
+    },
+    "hero2_feat_1_text": {
+      "type": "string"
+    },
+    "hero2_feat_2_icon": {
+      "type": "string"
+    },
+    "hero2_feat_2_text": {
+      "type": "string"
+    },
+    "hero2_feat_3_icon": {
+      "type": "string"
+    },
+    "hero2_feat_3_text": {
+      "type": "string"
+    },
+    "hero2_feat_4_icon": {
+      "type": "string"
+    },
+    "hero2_feat_4_text": {
+      "type": "string"
+    },
+    "hero2_feat_5_icon": {
+      "type": "string"
+    },
+    "hero2_feat_5_text": {
+      "type": "string"
+    },
+    "acc_service_title": {
+      "type": "string"
+    },
+    "acc_service_lead": {
+      "type": "string"
+    },
+    "acc_service_h1": {
+      "type": "string"
+    },
+    "acc_service_b1_1": {
+      "type": "string"
+    },
+    "acc_service_b1_2": {
+      "type": "string"
+    },
+    "acc_service_b1_3": {
+      "type": "string"
+    },
+    "acc_service_p2": {
+      "type": "string"
+    },
+    "acc_service_h2": {
+      "type": "string"
+    },
+    "acc_service_b2_1": {
+      "type": "string"
+    },
+    "acc_service_b2_2": {
+      "type": "string"
+    },
+    "acc_service_b2_3": {
+      "type": "string"
+    },
+    "acc_service_p3": {
+      "type": "string"
+    },
+    "acc_service_h3": {
+      "type": "string"
+    },
+    "acc_service_p4": {
+      "type": "string"
+    },
+    "acc_service_p5": {
+      "type": "string"
+    },
+    "acc_process_title": {
+      "type": "string"
+    },
+    "step_1_icon": {
+      "type": "string"
+    },
+    "step_1_label": {
+      "type": "string"
+    },
+    "step_1_time": {
+      "type": "string"
+    },
+    "step_1_d1": {
+      "type": "string"
+    },
+    "step_1_d2": {
+      "type": "string"
+    },
+    "step_1_d3": {
+      "type": "string"
+    },
+    "step_2_icon": {
+      "type": "string"
+    },
+    "step_2_label": {
+      "type": "string"
+    },
+    "step_2_time": {
+      "type": "string"
+    },
+    "step_2_d1": {
+      "type": "string"
+    },
+    "step_2_d2": {
+      "type": "string"
+    },
+    "step_2_d3": {
+      "type": "string"
+    },
+    "step_3_icon": {
+      "type": "string"
+    },
+    "step_3_label": {
+      "type": "string"
+    },
+    "step_3_time": {
+      "type": "string"
+    },
+    "step_3_d1": {
+      "type": "string"
+    },
+    "step_3_d2": {
+      "type": "string"
+    },
+    "acc_team_title": {
+      "type": "string"
+    },
+    "team_1_name": {
+      "type": "string"
+    },
+    "team_1_photo": {
+      "type": "string"
+    },
+    "team_1_role": {
+      "type": "string"
+    },
+    "team_1_text": {
+      "type": "string"
+    },
+    "team_2_name": {
+      "type": "string"
+    },
+    "team_2_photo": {
+      "type": "string"
+    },
+    "team_2_role": {
+      "type": "string"
+    },
+    "team_2_text": {
+      "type": "string"
+    },
+    "acc_office_title": {
+      "type": "string"
+    },
+    "office_photo_1": {
+      "type": "string"
+    },
+    "office_photo_1_alt": {
+      "type": "string"
+    },
+    "office_photo_2": {
+      "type": "string"
+    },
+    "office_photo_2_alt": {
+      "type": "string"
+    },
+    "office_photo_3": {
+      "type": "string"
+    },
+    "office_photo_3_alt": {
+      "type": "string"
+    },
+    "office_photo_4": {
+      "type": "string"
+    },
+    "office_photo_4_alt": {
+      "type": "string"
+    },
+    "office_title": {
+      "type": "string"
+    },
+    "office_address_label": {
+      "type": "string"
+    },
+    "office_address_value": {
+      "type": "string"
+    },
+    "office_note": {
+      "type": "string"
+    },
+    "office_map_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contacts_title": {
+      "type": "string"
+    },
+    "contacts_subtitle": {
+      "type": "string"
+    },
+    "contact_email_value": {
+      "type": "string",
+      "format": "email"
+    },
+    "contact_email_href": {
+      "type": "string",
+      "format": "email"
+    },
+    "contact_email_copy": {
+      "type": "string",
+      "format": "email"
+    },
+    "contact_phone_value": {
+      "type": "string"
+    },
+    "contact_phone_href": {
+      "type": "string"
+    },
+    "contact_phone_copy": {
+      "type": "string"
+    },
+    "contact_tg_value": {
+      "type": "string"
+    },
+    "contact_tg_href": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contact_tg_copy": {
+      "type": "string"
+    },
+    "contact_wa_value": {
+      "type": "string"
+    },
+    "contact_wa_href": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contact_wa_copy": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contact_map_value": {
+      "type": "string"
+    },
+    "contact_map_href": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contact_map_copy": {
+      "type": "string",
+      "format": "uri"
+    },
+    "fab_tg_href": {
+      "type": "string",
+      "format": "uri"
+    },
+    "fab_phone_href": {
+      "type": "string"
+    },
+    "footer_brand": {
+      "type": "string"
+    },
+    "footer_rights": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "seo_page_lang",
+    "seo_meta_title",
+    "seo_meta_description",
+    "seo_og_title",
+    "seo_og_description",
+    "seo_og_image",
+    "seo_og_url",
+    "seo_og_locale",
+    "seo_twitter_title",
+    "seo_twitter_description",
+    "seo_twitter_image",
+    "seo_favicon_svg",
+    "seo_favicon_32",
+    "seo_favicon_48",
+    "seo_favicon_64",
+    "seo_favicon_128",
+    "seo_favicon_256",
+    "seo_apple_icon_57",
+    "seo_apple_icon_60",
+    "brand_name",
+    "brand_logo",
+    "flag_current_src",
+    "lang_ua_url",
+    "lang_ua_flag",
+    "lang_ru_url",
+    "lang_ru_flag",
+    "cookie_title",
+    "cookie_subtitle",
+    "cookie_policy_url",
+    "cookie_cat_1_name",
+    "cookie_cat_1_desc",
+    "cookie_cat_2_name",
+    "cookie_cat_2_desc",
+    "cookie_cat_3_name",
+    "cookie_cat_3_desc",
+    "cookie_cat_4_name",
+    "cookie_cat_4_desc",
+    "hero1_title",
+    "hero1_subtitle",
+    "hero1_feat_1_icon",
+    "hero1_feat_1_text",
+    "hero1_feat_2_icon",
+    "hero1_feat_2_text",
+    "hero1_feat_3_icon",
+    "hero1_feat_3_text",
+    "hero1_feat_4_icon",
+    "hero1_feat_4_text",
+    "hero1_cta_text",
+    "hero1_cta_href",
+    "hero2_title",
+    "hero2_feat_1_icon",
+    "hero2_feat_1_text",
+    "hero2_feat_2_icon",
+    "hero2_feat_2_text",
+    "hero2_feat_3_icon",
+    "hero2_feat_3_text",
+    "hero2_feat_4_icon",
+    "hero2_feat_4_text",
+    "hero2_feat_5_icon",
+    "hero2_feat_5_text",
+    "acc_service_title",
+    "acc_service_lead",
+    "acc_service_h1",
+    "acc_service_b1_1",
+    "acc_service_b1_2",
+    "acc_service_b1_3",
+    "acc_service_p2",
+    "acc_service_h2",
+    "acc_service_b2_1",
+    "acc_service_b2_2",
+    "acc_service_b2_3",
+    "acc_service_p3",
+    "acc_service_h3",
+    "acc_service_p4",
+    "acc_service_p5",
+    "acc_process_title",
+    "step_1_icon",
+    "step_1_label",
+    "step_1_time",
+    "step_1_d1",
+    "step_1_d2",
+    "step_1_d3",
+    "step_2_icon",
+    "step_2_label",
+    "step_2_time",
+    "step_2_d1",
+    "step_2_d2",
+    "step_2_d3",
+    "step_3_icon",
+    "step_3_label",
+    "step_3_time",
+    "step_3_d1",
+    "step_3_d2",
+    "acc_team_title",
+    "team_1_name",
+    "team_1_photo",
+    "team_1_role",
+    "team_1_text",
+    "team_2_name",
+    "team_2_photo",
+    "team_2_role",
+    "team_2_text",
+    "acc_office_title",
+    "office_photo_1",
+    "office_photo_1_alt",
+    "office_photo_2",
+    "office_photo_2_alt",
+    "office_photo_3",
+    "office_photo_3_alt",
+    "office_photo_4",
+    "office_photo_4_alt",
+    "office_title",
+    "office_address_label",
+    "office_address_value",
+    "office_note",
+    "office_map_url",
+    "contacts_title",
+    "contacts_subtitle",
+    "contact_email_value",
+    "contact_email_href",
+    "contact_email_copy",
+    "contact_phone_value",
+    "contact_phone_href",
+    "contact_phone_copy",
+    "contact_tg_value",
+    "contact_tg_href",
+    "contact_tg_copy",
+    "contact_wa_value",
+    "contact_wa_href",
+    "contact_wa_copy",
+    "contact_map_value",
+    "contact_map_href",
+    "contact_map_copy",
+    "fab_tg_href",
+    "fab_phone_href",
+    "footer_brand",
+    "footer_rights"
+  ]
+}
