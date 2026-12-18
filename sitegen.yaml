@@ -19,6 +19,8 @@ templates:
 source_dir: "sources/"
 site_url: "https://pt-partners-legal.com"
 data_config:
+
+
     - data_path: data/tmp/_sites_/auto_registration_ua.json
       template_name: auto_registration
       prefix: /sites/

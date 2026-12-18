@@ -1,1 +1,0 @@
-../common/cookie_consent_block.js

@@ -1,0 +1,57 @@
+<div class="site_top_panel_block-main">
+  <div class="site_top_panel_block-header">
+    <div class="site_top_panel_block-container">
+      <img
+        src="{{ c_data.site_panel.brand.logo | e }}"
+        alt="{{ c_data.site_panel.brand.name | e }}"
+        width=50
+        height=40
+        class="site_top_panel_block-logo">
+
+      <span class="site_top_panel_block-ltext">
+        {{ c_data.site_panel.brand.name }}
+      </span>
+    </div>
+
+    <div class="site_top_pannel_block-right_block">
+      {{ inline_blocks.cookie_consent_part2 | safe | indent }}
+
+      <div class="site_top_panel_block-switch">
+        <button
+          class="site_top_panel_block-lbtn"
+          type="button"
+          aria-expanded="false">
+
+          <span class="site_top_panel_block-ficon">
+            <img
+              src="{{ c_data.site_panel.localization.languages[c_data.site_panel.localization.current_language].flag | e }}"
+              alt="{{ c_data.site_panel.localization.current_language | upper }}"
+              width="24"
+              height="16">
+          </span>
+
+          <span class="site_top_panel_block-chevron">&#9662;</span>
+        </button>
+
+        <ul class="site_top_panel_block-lmenu">
+          {% for language_code, language in c_data.site_panel.localization.languages.items() %}
+          <li>
+            <a href="{{ language.url | e }}">
+              <span class="site_top_panel_block-ficon">
+                <img
+                  src="{{ language.flag | e }}"
+                  alt="{{ language_code | upper }}"
+                  width="24"
+                  height="16">
+              </span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+{{ inline_blocks.cookie_consent_part3 | safe | indent }}
+

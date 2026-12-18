@@ -72,10 +72,4 @@ body {
   }
 }
 
-.site_footer_block-main {
-  background: var(--bg-surface);
-  text-align: center;
-  padding: 20px;
-  font-size: 14px;
-  border-top: 1px solid var(--border-subtle);
-}
+

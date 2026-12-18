@@ -1,0 +1,137 @@
+<section class="hero_txt1_block-main">
+  <h2 class="hero_txt1_block-lead">
+    {{ c_data.page.hero3.title | e }}
+  </h2>
+
+  <p class="hero_txt1_block-text">
+    {{ c_data.page.hero3.subtitle | e }}
+  </p>
+</section>
+
+<section class="contacts_block-section">
+  <div class="contacts_block-grid">
+
+    <!-- EMAIL -->
+    <div class="contacts_block-card" data-copy="{{ c_data.page.hero3.contacts.email.copy | e }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/email.svg" width="28" height="28" alt="Mail">
+      </div>
+
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">
+          {{ c_data.page.hero3.contacts.email.value | e }}
+        </span>
+
+        <a
+          href="{{ c_data.page.hero3.contacts.email.href | e }}"
+          class="contacts_block-link"
+          data-no-copy
+          data-email-link>
+          {{ c_data.page.hero3.contacts.email.label | e }}
+        </a>
+      </div>
+
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+
+    <!-- PHONE -->
+    <div class="contacts_block-card" data-copy="{{ c_data.page.hero3.contacts.phone.copy | e }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/phone.svg" width="28" height="28" alt="Phone">
+      </div>
+
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">
+          {{ c_data.page.hero3.contacts.phone.value | e }}
+        </span>
+
+        <a
+          href="{{ c_data.page.hero3.contacts.phone.href | e }}"
+          class="contacts_block-link"
+          data-no-copy>
+          {{ c_data.page.hero3.contacts.phone.label | e }}
+        </a>
+      </div>
+
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+
+    <!-- TELEGRAM -->
+    <div class="contacts_block-card" data-copy="{{ c_data.page.hero3.contacts.telegram.copy | e }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/telegram.svg" width="28" height="28" alt="Telegram">
+      </div>
+
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">
+          {{ c_data.page.hero3.contacts.telegram.value | e }}
+        </span>
+
+        <a
+          href="{{ c_data.page.hero3.contacts.telegram.href | e }}"
+          class="contacts_block-link"
+          data-no-copy
+          target="_blank"
+          rel="noopener noreferrer">
+          {{ c_data.page.hero3.contacts.telegram.label | e }}
+        </a>
+      </div>
+
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+
+    <!-- WHATSAPP -->
+    <div class="contacts_block-card" data-copy="{{ c_data.page.hero3.contacts.whatsapp.copy | e }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/whatsapp.svg" width="28" height="28" alt="WhatsApp">
+      </div>
+
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">
+          {{ c_data.page.hero3.contacts.whatsapp.value | e }}
+        </span>
+
+        <a
+          href="{{ c_data.page.hero3.contacts.whatsapp.href | e }}"
+          class="contacts_block-link"
+          data-no-copy
+          target="_blank"
+          rel="noopener noreferrer">
+          {{ c_data.page.hero3.contacts.whatsapp.label | e }}
+        </a>
+      </div>
+
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+
+    <!-- LOCATION -->
+    <div class="contacts_block-card" data-copy="{{ c_data.page.hero3.contacts.location.copy | e }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/office_icon.svg" width="28" height="28" alt="Office">
+      </div>
+
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">
+          {{ c_data.page.hero3.contacts.location.value | e }}
+        </span>
+
+        <a
+          href="{{ c_data.page.hero3.contacts.location.href | e }}"
+          class="contacts_block-link"
+          data-no-copy
+          target="_blank"
+          rel="noopener noreferrer">
+          {{ c_data.page.hero3.contacts.location.label | e }}
+        </a>
+      </div>
+
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+  </div>
+</section>
+

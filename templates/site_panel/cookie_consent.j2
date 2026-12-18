@@ -1,0 +1,186 @@
+<!-- 1. Ініціалізація dataLayer та gtag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+
+  window.gtag = window.gtag || function() {
+    window.dataLayer.push(arguments);
+  };
+console.log("[COOKIE CONSENT] dataLayer initialized");
+console.log("[COOKIE CONSENT] gtag initialized");
+</script>
+
+<!-- 2. Google Consent Mode v2: початкові налаштування -->
+<script>
+  window.gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'denied',
+    personalization_storage: 'denied',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+console.log("[COOKIE CONSENT] Default consent configured");
+</script>
+
+<!-- 3. Google Tag Manager -->
+<script>
+  (function(w,d,s,l,i) {
+    w[l] = w[l] || [];
+
+    w[l].push({
+      'gtm.start': new Date().getTime(),
+      event: 'gtm.js'
+    });
+
+    var f = d.getElementsByTagName(s)[0];
+    var j = d.createElement(s);
+    var dl = l !== 'dataLayer' ? '&l=' + l : '';
+
+    j.async = true;
+    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+console.log("[COOKIE CONSENT] Loading GTM:", j.src);
+
+j.onload = function() {
+  console.log("[COOKIE CONSENT] GTM script loaded");
+};
+
+j.onerror = function() {
+  console.error("[COOKIE CONSENT] GTM script loading FAILED");
+};
+
+    f.parentNode.insertBefore(j, f);
+  })(window, document, 'script', 'dataLayer', '{{ c_data.site_panel.integrations.google_tag_manager | e }}');
+</script>
+<!-- SPLIT -->
+<button
+  id="cookie_consent_v2-entry"
+  class="cookie_consent_v2-button"
+  type="button"
+  aria-label="Cookie settings"
+  title="Cookie settings">
+  &#127850;
+</button>
+<!-- SPLIT -->
+<div
+  id="cookie_consent_v2-ask_table"
+  class="cookie_consent_v2"
+  role="dialog"
+  aria-labelledby="cookie_consent_v2-title"
+  aria-describedby="cookie_consent_v2-subtitle">
+
+  <div class="cookie_consent_v2-header">
+    <h2
+      id="cookie_consent_v2-title"
+      class="cookie_consent_v2-title">
+      {{ c_data.site_panel.cookie_consent.title }}
+    </h2>
+
+    <p
+      id="cookie_consent_v2-subtitle"
+      class="cookie_consent_v2-subtitle">
+      {{ c_data.site_panel.cookie_consent.description }}
+    </p>
+  </div>
+
+  <div class="cookie_consent_v2-bar">
+
+    <div class="cookie_consent_v2-bar-right">
+      <button
+        id="cookie_consent_v2-reject_all"
+        class="cookie_consent_v2-btn cookie_consent_v2-btn--reject"
+        type="button">
+        {{ c_data.site_panel.cookie_consent.actions.deny_all }}
+      </button>
+
+      <button
+        id="cookie_consent_v2-accept_all"
+        class="cookie_consent_v2-btn cookie_consent_v2-btn--accept"
+        type="button">
+        {{ c_data.site_panel.cookie_consent.actions.accept_all }}
+      </button>
+    </div>
+
+    <div class="cookie_consent_v2-bar-left">
+      <button
+        id="cookie_consent_v2-customize"
+        class="cookie_consent_v2-btn cookie_consent_v2-btn--customize"
+        type="button">
+        {{ c_data.site_panel.cookie_consent.actions.configure }}
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Індивідуальні налаштування -->
+
+<div
+  id="cookie_consent_v2-customize_table"
+  class="cookie_consent_v2"
+  role="dialog"
+  aria-label="Налаштування cookie">
+
+  <div class="cookie_consent_v2-table">
+
+    <table class="cookie_consent_v2-table-inner">
+
+      <thead>
+        <tr>
+          <th>Категорія</th>
+          <th>Опис</th>
+          <th>Стан</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        {% for category in c_data.site_panel.cookie_consent.categories %}
+        <tr>
+          <td class="cookie_consent_v2-name">
+            {{ category.name }}
+          </td>
+
+          <td class="cookie_consent_v2-desc">
+            {{ category.description }}
+          </td>
+
+          <td>
+            <label class="cookie_consent_v2-switch">
+              <input
+                class="cookie_consent_v2-input"
+                type="checkbox"
+                name="{{ category.id | e }}"
+                id="cookie_consent_v2-input_{{ category.id | e }}"
+                {% if category.required %}checked disabled{% endif %}>
+
+              <span class="cookie_consent_v2-slider"></span>
+            </label>
+          </td>
+        </tr>
+        {% endfor %}
+
+      </tbody>
+    </table>
+
+    <div class="cookie_consent_v2-footer">
+
+      <a
+        class="cookie_consent_v2-btn cookie_consent_v2-link"
+        href="{{ c_data.site_panel.cookie_consent.policy.url | e }}">
+        Cookie Policy
+      </a>
+
+      <button
+        id="cookie_consent_v2-apply"
+        class="cookie_consent_v2-btn cookie_consent_v2-btn--save"
+        type="button">
+        {{ c_data.site_panel.cookie_consent.actions.apply }}
+      </button>
+
+    </div>
+  </div>
+</div>
+

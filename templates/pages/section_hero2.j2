@@ -1,0 +1,17 @@
+<div class="hero2_block-main">
+  <h2 class="hero2_block-lead">{{ c_data.page.hero2.title | e }}</h2>
+
+  <div class="hero2_block-features">
+    <div class="hero2_block-container">
+
+      {% for feature in c_data.page.hero2.features %}
+      <div class="hero2_block-item">
+        <span class="hero2_block-check">{{ feature.icon | e }}</span>
+        <span>{{ feature.text | e }}</span>
+      </div>
+      {% endfor %}
+
+    </div>
+  </div>
+</div>
+

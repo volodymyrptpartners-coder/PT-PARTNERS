@@ -14,7 +14,7 @@ trash/**
 
 dist
 tmp_dir/**
-
+old_*
 # Ignore all realization files
 blocks/**/realization/*.json
 

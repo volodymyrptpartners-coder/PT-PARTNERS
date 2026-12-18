@@ -1,65 +1,95 @@
 <!DOCTYPE html>
-<html lang="{{ c_data.seo_page_lang }}">
+<html lang="{{ c_data.seo.language | e }}">
 <head>
   <meta charset="utf-8">
-  <title>{{ c_data.seo_meta_title }}</title>
+  <title>{{ c_data.seo.meta.title | e }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09090b">
-  <meta name="description" content="{{ c_data.seo_meta_description }}">
-  <meta property="og:title" content="{{ c_data.seo_og_title }}">
-  <meta property="og:description" content="{{ c_data.seo_og_description }}">
-  <meta property="og:image" content="{{ c_data.seo_og_image }}">
-  <meta property="og:url" content="{{ c_data.seo_og_url }}">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="{{ c_data.seo_og_locale }}">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ c_data.seo_twitter_title }}">
-  <meta name="twitter:description" content="{{ c_data.seo_twitter_description }}">
-  <meta name="twitter:image" content="{{ c_data.seo_twitter_image }}">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="{{ c_data.seo_canonical_url }}" />
-  <link rel="alternate" hreflang="{{ c_data.seo_ru_lang }}" href="{{ c_data.seo_ru_url }}">
-  <link rel="alternate" hreflang="{{ c_data.seo_ua_lang }}" href="{{ c_data.seo_ua_url }}">
-  <link rel="alternate" hreflang="x-default" href="{{ c_data.seo_ua_url }}"> 
+  <meta name="description" content="{{ c_data.seo.meta.description | e }}">
 
-  <link rel="icon" type="image/svg+xml" sizes="any" href="{{ c_data.seo_favicon_svg }}">
-  <link rel="icon" type="image/png" sizes="32x32" href="{{ c_data.seo_favicon_32 }}">
-  <link rel="icon" type="image/png" sizes="48x48" href="{{ c_data.seo_favicon_48 }}">
-  <link rel="apple-touch-icon" type="image/png" sizes="57x57" href="{{ c_data.seo_apple_icon_57 }}">
-  <link rel="apple-touch-icon" type="image/png" sizes="60x60" href="{{ c_data.seo_apple_icon_60 }}">
+  <meta property="og:title" content="{{ c_data.seo.open_graph.title | e }}">
+  <meta property="og:description" content="{{ c_data.seo.open_graph.description | e }}">
+  <meta property="og:image" content="{{ c_data.seo.open_graph.image | e }}">
+  <meta property="og:url" content="{{ c_data.seo.open_graph.url | e }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="{{ c_data.seo.open_graph.locale | e }}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ c_data.seo.twitter.title | e }}">
+  <meta name="twitter:description" content="{{ c_data.seo.twitter.description | e }}">
+  <meta name="twitter:image" content="{{ c_data.seo.twitter.image | e }}">
+
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="{{ c_data.seo.canonical | e }}">
+
+  {% for language_code, language in c_data.seo.alternate_languages.items() %}
+  <link
+    rel="alternate"
+    hreflang="{{ language_code | e }}"
+    href="{{ language | e }}">
+  {% endfor %}
+
+  <link
+    rel="alternate"
+    hreflang="x-default"
+    href="{{ c_data.seo.alternate_languages[c_data.seo.language] | e }}">
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    sizes="any"
+    href="{{ c_data.seo.favicons.svg | e }}">
+
+  {% for size, favicon in c_data.seo.favicons.png.items() %}
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="{{ size }}x{{ size }}"
+    href="{{ favicon | e }}">
+  {% endfor %}
+
+  {% for size, apple_icon in c_data.seo.favicons.apple.items() %}
+  <link
+    rel="apple-touch-icon"
+    type="image/png"
+    sizes="{{ size }}x{{ size }}"
+    href="{{ apple_icon | e }}">
+  {% endfor %}
 
   <link rel="preload" as="image" href="/sources/background/webp/warsaw_light_theme.webp" fetchpriority="high">
   <link rel="preload" as="image" href="/sources/background/webp/car_light_theme.webp" fetchpriority="high">
 
-
-  {{ inline_blocks.css_link | safe |indent}}
-  {{ inline_blocks.cookie_consent_block_part1 | safe | indent }}
-  {{ inline_blocks.js_link | safe |indent}}
+  {{ inline_blocks.css_link | safe | indent }}
+  {{ inline_blocks.cookie_consent_part1 | safe | indent }}
+  {{ inline_blocks.js_link | safe | indent }}
 </head>
 <body>
   <div class="main_left"></div>
 
   <div class="main_block">
-    {{ inline_blocks.top_panel_block | safe | indent }}
-
-    {{ inline_blocks.hero1_block | safe | indent }}
+    {{ inline_blocks.site_panel | safe | indent }}
+    {{ inline_blocks.section_hero1 | safe | indent }}
 
     <hr>
 
-    {{ inline_blocks.hero2_block | safe | indent }}
+    {{ inline_blocks.section_hero2 | safe | indent }}
 
-    {{ inline_blocks.accordion_block | safe | indent }}
+
+    {{ inline_blocks.accordion | safe | indent }}
 
     <hr>
 
     <div id="contacts"></div>
-    {{ inline_blocks.contacts_block | safe | indent }}
+    {{ inline_blocks.section_hero3 | safe | indent }}
 
-    {{ inline_blocks.contact_fab_block | safe | indent }}
 
-    <footer class="site_footer_block-main">© <span id="site_footer_block-footer-year"></span> {{ c_data.footer_brand }}. {{ c_data.footer_rights }}</footer>
+    {{ inline_blocks.fab_contact | safe | indent }}
+    {{ inline_blocks.footer | safe | indent }}
   </div>
+
 
   <div class="main_right"></div>
 </body>
 </html>
+

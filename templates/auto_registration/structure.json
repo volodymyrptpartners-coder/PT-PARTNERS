@@ -2,20 +2,22 @@
   {
     "block_name": "main",
     "inline_blocks": [
-      "top_panel_block",
-      "cookie_consent_block",
-      "hero1_block",
-      "hero2_block",
-      "accordion_block",
-      "contacts_block",
-      "contact_fab_block"
-    ]
+      "site_panel",
+      "cookie_consent",
+      "section_hero1",
+      "section_hero2",
+      "accordion",
+      "section_hero3",
+      "fab_contact",
+      "footer"
+   ]
   },
-  { "block_name": "top_panel_block" , "inline_blocks": ["cookie_consent_block"]},
-  { "block_name": "cookie_consent_block" },
-  { "block_name": "hero1_block" },
-  { "block_name": "hero2_block" },
-  { "block_name": "accordion_block" },
-  { "block_name": "contacts_block" },
-  { "block_name": "contact_fab_block" }
+  { "block_name": "site_panel" , "inline_blocks": ["cookie_consent"]},
+  { "block_name": "cookie_consent" },
+  { "block_name": "section_hero1" },
+  { "block_name": "section_hero2" },
+  { "block_name": "accordion" },
+  { "block_name": "section_hero3" },
+  { "block_name": "fab_contact" },
+  { "block_name": "footer"}
 ]

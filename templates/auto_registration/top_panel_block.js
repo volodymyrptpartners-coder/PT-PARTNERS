@@ -1,1 +1,0 @@
-../common/top_panel_block.js

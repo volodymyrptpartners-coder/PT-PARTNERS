@@ -1,155 +1,327 @@
 {
-  "seo_og_image": "https://pt-partners-legal.com/sites/sources/logo/logo.jpg",
-  "seo_twitter_image": "https://pt-partners-legal.com/sites/sources/logo/logo.jpg",
-  "seo_favicon_svg": "https://pt-partners-legal.com/sites/sources/logo/logo_vector.svg",
-  "seo_favicon_32": "https://pt-partners-legal.com/sites/sources/logo/logo_32x32.png",
-  "seo_favicon_48": "https://pt-partners-legal.com/sites/sources/logo/logo_48x48.png",
-  "seo_favicon_64": "https://pt-partners-legal.com/sites/sources/logo/logo_64x64.png",
-  "seo_favicon_128": "https://pt-partners-legal.com/sites/sources/logo/logo_128x128.png",
-  "seo_favicon_256": "https://pt-partners-legal.com/sites/sources/logo/logo_256x256.png",
-  "seo_apple_icon_57": "https://pt-partners-legal.com/sites/sources/logo/logo_57x57.png",
-  "seo_apple_icon_60": "https://pt-partners-legal.com/sites/sources/logo/logo_60x60.png",
-  "brand_name": "PT&PARTNERS",
-  "brand_logo": "/sources/logo/logo_vector.svg",
-  "lang_ua_flag": "/sources/flags/ua-flag.svg",
-  "lang_ru_flag": "/sources/flags/ru-flag.svg",
-  "contact_email_value": "volodymyrptpartners@gmail.com",
-  "contact_email_copy": "volodymyrptpartners@gmail.com",
-  "contact_phone_value": "+48 512 354 436",
-  "contact_phone_href": "tel:+48512354436",
-  "contact_phone_copy": "tel:+48512354436",
-  "contact_tg_value": "@VolodymyrPtPartners",
-  "contact_tg_href": "https://t.me/VolodymyrPtPartners",
-  "contact_tg_copy": "@VolodymyrPtPartners",
-  "contact_wa_value": "+48 512 354 436",
-  "contact_wa_href": "https://wa.me/48512354436",
-  "contact_wa_copy": "https://wa.me/48512354436",
-  "contact_map_value": "PT&PARTNERS",
-  "contact_map_href": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-  "contact_map_copy": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-  "fab_tg_href": "https://t.me/VolodymyrPtPartners",
-  "fab_phone_href": "tel:+48512354436",
-  "footer_brand": "PT&PARTNERS",
-  "footer_rights": "All rights reserved.",
-  "google_tag": "GTM-52ZTKSGM",
-  "seo_page_lang": "ru",
-  "seo_og_locale": "ru_UA",
-  "flag_current_src": "/sources/flags/ru-flag.svg",
-  "cookie_title": "Эта веб-страница использует файлы cookie.",
-  "cookie_policy_apply": "Применить",
-  "cookie_policy_apply_all": "Применить все",
-  "cookie_policy_deny_all": "Запретить все",
-  "cookie_policy_setup": "Настройка",
-  "cookie_subtitle": "Мы используем файлы cookie для персонализации контента и рекламы, интеграции функций социальных сетей и анализа нашего трафика. Мы также делимся информацией о том, как вы используете наш сайт, с нашими партнерами по социальным сетям, рекламе и аналитикам. услуг.",
-  "cookie_policy_url": "/cookie_policy_ru.html",
-  "cookie_cat_1_name": "Необходимые",
-  "cookie_cat_1_desc": "Важно для функционирования сайта. Всегда активен.",
-  "cookie_cat_2_name": "Настройки",
-  "cookie_cat_2_desc": "Сохраняет выбор пользователя (язык, валюта и т.д.).",
-  "cookie_cat_3_name": "Статистика",
-  "cookie_cat_3_desc": "Аналитика и измерения (сопоставляется с analytics_storage).",
-  "cookie_cat_4_name": "Маркетинг",
-  "cookie_cat_4_desc": "Реклама и отслеживание (соответствует ad_storage, ad_user_data, ad_personalization).",
-  "acc_office_title": "Наш офис в Польше",
-  "office_photo_1": "/sources/office/webp/office_image.webp",
-  "office_photo_1_alt": "Вход в офис PT&PARTNERS в Piaseczno",
-  "office_photo_2": "/sources/office/webp/cup_with_logo.webp",
-  "office_photo_2_alt": "Cups PT&PARTNERS",
-  "office_photo_3": "/sources/office/webp/logo_from_google_maps.webp",
-  "office_photo_3_alt": "Logo PT&PARTNERS",
-  "office_photo_4": "/sources/office/webp/car_nomers.webp",
-  "office_photo_4_alt": "car numbers and docs",
-  "office_title": "PT&PARTNERS",
-  "office_address_label": "Адрес:",
-  "office_address_value": "ul. Raszynska 7 , 05-500 Piaseczno, Польша",
-  "office_note": "Прием осуществляется по предварительной записи.",
-  "office_map_url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-  "office_check_location": "Проверить локацию в Google Maps",
-  "contact_email_text": "Написать письмо",
-  "contact_phone_text": "Позвонить",
-  "contact_tg_text": "Открыть в Telegram",
-  "contact_wa_text": "Написать в WhatsApp",
-  "contact_map_text": "Открыть в Google Maps",
-  "seo_meta_title": "Сопровождение в регистрации авто в Польше",
-  "seo_canonical_url": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
-  "seo_ua_lang": "uk",
-  "seo_ru_lang": "ru",
-  "seo_ua_url": "https://pt-partners-legal.com/sites/auto_registration_ua.html",
-  "seo_ru_url": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
-  "seo_meta_description": "Сопровождение в регистрации автомобилей в Варшаве и окрестностях. Услуга под ключ без лишних формальностей.",
-  "seo_og_title": "Сопровождение в регистрации авто под ключ в Польше",
-  "seo_og_description": "Сопровождение в регистрации автомобиля и оформление в Варшаве и окрестностях. Стандартные случаи — до 24 часов.",
-  "seo_og_url": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
-  "seo_twitter_title": "Сопровождение в регистрации авто в Польше",
-  "seo_twitter_description": "Сопровождение в регистрации автомобилей под ключ в Польше.",
-  "lang_ua_url": "/sites/auto_registration_ua.html",
-  "lang_ru_url": "/sites/auto_registration_ru.html",
-  "hero1_title": "Сопровождение регистрации авто в Польше",
-  "hero1_subtitle": "Полное сопровождение регистрации автомобиля в Варшаве и окрестностях в соответствии с законодательством Польши.",
-  "hero1_feat_1_icon": "🚗",
-  "hero1_feat_1_text": "Регистрация и перерегистрация автомобилей",
-  "hero1_feat_2_icon": "📄",
-  "hero1_feat_2_text": "Подготовка и подача документов",
-  "hero1_feat_3_icon": "🏛",
-  "hero1_feat_3_text": "Взаимодействие с ужендами без вашего участия",
-  "hero1_feat_4_icon": "⏱",
-  "hero1_feat_4_text": "Стандартные случаи - до 24 часов при условии полного пакета документов",
-  "hero1_cta_text": "Получить консультацию",
-  "hero1_cta_href": "#contacts",
-  "hero2_title": "Что мы берем на себя",
-  "hero2_feat_1_icon": "🚘",
-  "hero2_feat_1_text": "Регистрация новых и подержанных автомобилей",
-  "hero2_feat_2_icon": "🔄",
-  "hero2_feat_2_text": "Перерегистрация авто при смене владельца",
-  "hero2_feat_3_icon": "📑",
-  "hero2_feat_3_text": "Подготовка полного пакета документов",
-  "hero2_feat_4_icon": "🏢",
-  "hero2_feat_4_text": "Контакт с ужендами и страховыми компаниями",
-  "hero2_feat_5_icon": "👤",
-  "hero2_feat_5_text": "Полное сопровождение для частных лиц и компаний",
-  "acc_service_title": "Об услуге",
-  "acc_service_lead": "Регистрация авто под ключ — это услуга, при которой мы берем на себя весь процесс оформления автомобиля в Польше.",
-  "acc_service_h1": "Что значит 'под ключ'",
-  "acc_service_b1_1": "Регистрацию или перерегистрацию автомобиля",
-  "acc_service_b1_2": "Подготовка и подача необходимых документов",
-  "acc_service_b1_3": "Взаимодействие с ужендами и другими учреждениями",
-  "acc_service_p2": "Вам не нужно разбираться в процедурах, требованиях и формальностях - мы сопровождаем процесс от начала до результата.",
-  "acc_service_h2": "Для кого подходит эта услуга",
-  "acc_service_b2_1": "Частных лиц",
-  "acc_service_b2_2": "Иностранцев и граждан Польши",
-  "acc_service_b2_3": "Предпринимателей и компаний",
-  "acc_service_p3": "Гражданство, форма деятельности или тип автомобиля не являются препятствием - каждый случай рассматривается индивидуально.",
-  "acc_service_h3": "Важно",
-  "acc_service_p4": "Срок до 24 часов возможен в стандартных случаях при условии полного пакета документов.",
-  "acc_service_p5": "В более сложных ситуациях сроки могут изменяться — мы сообщаем об этом на этапе консультации.",
-  "acc_process_title": "Как проходит оформление",
-  "step_1_icon": "●",
-  "step_1_label": "1. Обращение и предоставление информации",
-  "step_1_time": "10-15 мин",
-  "step_1_d1": "Вы обращаетесь удобным для вас способом",
-  "step_1_d2": "Предоставляете информацию об автомобиле и имеющихся документах",
-  "step_1_d3": "Получаете понимание, возможно ли оформление в вашем случае и как будет выглядеть дальнейший процесс",
-  "step_2_icon": "■",
-  "step_2_label": "2. Оформление автомобиля",
-  "step_2_time": "обычно в пределах 1 дня*",
-  "step_2_d1": "Вы передаете необходимые документы для оформления",
-  "step_2_d2": "Процесс регистрации проходит без необходимости вашего личного участия",
-  "step_2_d3": "Вы остаетесь на связи и при необходимости получаете уточнение по статусу",
-  "step_3_icon": "★",
-  "step_3_label": "3. Готовый результат",
-  "step_3_time": "по завершении",
-  "step_3_d1": "Вы получаете зарегистрированный автомобиль",
-  "step_3_d2": "Можете пользоваться автомобилем без дополнительных формальностей",
-  "acc_team_title": "Наша команда",
-  "team_1_name": "Владимир",
-  "team_1_photo": "/sources/team/webp/volodymyr.webp",
-  "team_1_role": "Сопровождает регистрацию и перерегистрацию автомобиля",
-  "team_1_text": "Ведет процесс регистрации автомобиля от первого обращения до завершения оформления. Проверяет документы, координирует подачу.",
-  "team_2_name": "Рената",
-  "team_2_photo": "/sources/team/webp/renata.webp",
-  "team_2_role": "Сопровождает регистрацию и перерегистрацию автомобиля",
-  "team_2_text": "Сопровождает процесс регистрации автомобиля на всех этапах — от старта до финального результата.",
-  "contacts_title": "Заказать",
-  "contacts_subtitle": "Свяжитесь с нами через Telegram или позвоните для быстрой консультации.",
-  "contact_email_href": "mailto:volodymyrptpartners@gmail.com?subject=Регистрация%20авто&body=Привет,"
+  "seo": {
+    "open_graph": {
+      "image": "https://pt-partners-legal.com/sites/sources/logo/logo.jpg",
+      "locale": "ru_RU",
+      "url": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
+      "title": "Регистрация автомобиля под ключ в Польше",
+      "description": "Сопровождение регистрации и оформления автомобиля в Варшаве и окрестностях. Стандартные случаи — до 24 часов."
+    },
+    "twitter": {
+      "image": "https://pt-partners-legal.com/sites/sources/logo/logo.jpg",
+      "title": "Сопровождение регистрации автомобиля в Польше",
+      "description": "Полное сопровождение регистрации автомобилей под ключ в Польше."
+    },
+    "favicons": {
+      "svg": "https://pt-partners-legal.com/sites/sources/logo/logo_vector.svg",
+      "png": {
+        "32": "https://pt-partners-legal.com/sites/sources/logo/logo_32x32.png",
+        "48": "https://pt-partners-legal.com/sites/sources/logo/logo_48x48.png",
+        "64": "https://pt-partners-legal.com/sites/sources/logo/logo_64x64.png",
+        "128": "https://pt-partners-legal.com/sites/sources/logo/logo_128x128.png",
+        "256": "https://pt-partners-legal.com/sites/sources/logo/logo_256x256.png"
+      },
+      "apple": {
+        "57": "https://pt-partners-legal.com/sites/sources/logo/logo_57x57.png",
+        "60": "https://pt-partners-legal.com/sites/sources/logo/logo_60x60.png"
+      }
+    },
+    "language": "ru",
+    "locale": "ru_RU",
+    "canonical": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
+    "meta": {
+      "title": "Сопровождение регистрации автомобиля в Польше",
+      "description": "Сопровождение регистрации автомобилей в Варшаве и окрестностях. Услуга под ключ без лишних формальностей."
+    },
+    "alternate_languages": {
+      "uk": "https://pt-partners-legal.com/sites/auto_registration_ua.html",
+      "ru": "https://pt-partners-legal.com/sites/auto_registration_ru.html"
+    }
+  },
+  "site_panel": {
+    "brand": {
+      "name": "PT&PARTNERS",
+      "logo": "/sources/logo/logo_vector.svg"
+    },
+    "localization": {
+      "default_language": "uk",
+      "languages": {
+        "uk": {
+          "name": "Українська",
+          "flag": "/sources/flags/ua-flag.svg",
+          "url": "/sites/auto_registration_ua.html"
+        },
+        "ru": {
+          "name": "Русский",
+          "flag": "/sources/flags/ru-flag.svg",
+          "url": "/sites/auto_registration_ru.html"
+        }
+      },
+      "current_language": "ru"
+    },
+    "integrations": {
+      "google_tag_manager": "GTM-52ZTKSGM"
+    },
+    "cookie_consent": {
+      "title": "Этот веб-сайт использует файлы cookie.",
+      "description": "Мы используем файлы cookie для персонализации контента и рекламы, интеграции функций социальных сетей и анализа нашего трафика. Мы также делимся информацией о том, как вы используете наш сайт, с нашими партнёрами по социальным сетям, рекламе и аналитике. Они могут объединять её с другой информацией, которую вы предоставили им или которую они собрали во время использования вами их услуг.",
+      "policy": {
+        "url": "/cookie_policy_ru.html"
+      },
+      "actions": {
+        "apply": "Применить",
+        "accept_all": "Принять все",
+        "deny_all": "Отклонить все",
+        "configure": "Настроить"
+      },
+      "categories": [
+        {
+          "id": "necessary",
+          "name": "Необходимые",
+          "description": "Необходимы для корректной работы сайта. Всегда активны.",
+          "required": true
+        },
+        {
+          "id": "preferences",
+          "name": "Настройки",
+          "description": "Сохраняют пользовательские настройки, такие как язык, валюта и другие предпочтения.",
+          "required": false
+        },
+        {
+          "id": "statistics",
+          "name": "Статистика",
+          "description": "Используются для аналитики и измерения посещаемости сайта (соответствуют параметру analytics_storage).",
+          "required": false
+        },
+        {
+          "id": "marketing",
+          "name": "Маркетинг",
+          "description": "Используются для рекламы и отслеживания пользовательской активности (соответствуют параметрам ad_storage, ad_user_data и ad_personalization).",
+          "required": false
+        }
+      ]
+    }
+  },
+  "page": {
+    "hero3": {
+      "contacts": {
+        "email": {
+          "value": "volodymyrptpartners@gmail.com",
+          "copy": "volodymyrptpartners@gmail.com",
+          "label": "Написать письмо",
+          "href": "mailto:volodymyrptpartners@gmail.com?subject=Регистрация%20авто&body=Здравствуйте,"
+        },
+        "phone": {
+          "value": "+48 512 354 436",
+          "href": "tel:+48512354436",
+          "copy": "tel:+48512354436",
+          "label": "Позвонить"
+        },
+        "telegram": {
+          "value": "@VolodymyrPtPartners",
+          "href": "https://t.me/VolodymyrPtPartners",
+          "copy": "@VolodymyrPtPartners",
+          "label": "Открыть Telegram"
+        },
+        "whatsapp": {
+          "value": "+48 512 354 436",
+          "href": "https://wa.me/48512354436",
+          "copy": "https://wa.me/48512354436",
+          "label": "Написать в WhatsApp"
+        },
+        "location": {
+          "value": "PT&PARTNERS",
+          "href": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+          "copy": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+          "label": "Открыть в Google Maps"
+        }
+      },
+      "floating_actions": {
+        "telegram": "https://t.me/VolodymyrPtPartners",
+        "phone": "tel:+48512354436"
+      },
+      "title": "Заказать услугу",
+      "subtitle": "Свяжитесь с нами через Telegram или позвоните, чтобы получить быструю консультацию.",
+      "id": "contacts"
+    },
+    "hero2": {
+      "accordion": {
+        "office": {
+          "title": "Наш офис в Польше",
+          "name": "PT&PARTNERS",
+          "address": {
+            "label": "Адрес:",
+            "value": "ul. Raszynska 7, 05-500 Piaseczno, Польша"
+          },
+          "note": "Приём осуществляется по предварительной записи.",
+          "map": {
+            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+            "label": "Посмотреть расположение в Google Maps"
+          },
+          "photos": [
+            {
+              "src": "/sources/office/webp/office_image.webp",
+              "alt": "Вход в офис PT&PARTNERS в Пясечно"
+            },
+            {
+              "src": "/sources/office/webp/cup_with_logo.webp",
+              "alt": "Чашки с логотипом PT&PARTNERS"
+            },
+            {
+              "src": "/sources/office/webp/logo_from_google_maps.webp",
+              "alt": "Логотип PT&PARTNERS"
+            },
+            {
+              "src": "/sources/office/webp/car_nomers.webp",
+              "alt": "Автомобильные номера и документы"
+            }
+          ]
+        },
+        "service": {
+          "title": "Об услуге",
+          "lead": "Регистрация автомобиля под ключ — это услуга, при которой мы берём на себя весь процесс оформления автомобиля в Польше.",
+          "blocks": [
+            {
+              "type": "list",
+              "title": "Что означает «под ключ»",
+              "items": [
+                "Регистрация или перерегистрация автомобиля",
+                "Подготовка и подача необходимых документов",
+                "Взаимодействие с государственными учреждениями и другими организациями"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Вам не нужно самостоятельно разбираться в процедурах, требованиях и формальностях — мы сопровождаем весь процесс от начала до получения результата."
+            },
+            {
+              "type": "list",
+              "title": "Кому подходит эта услуга",
+              "items": [
+                "Частным лицам",
+                "Иностранцам и гражданам Польши",
+                "Предпринимателям и компаниям"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Гражданство, форма ведения деятельности или тип автомобиля не являются препятствием — каждый случай рассматривается индивидуально."
+            },
+            {
+              "type": "notice",
+              "title": "Важно",
+              "items": [
+                "Срок до 24 часов возможен в стандартных случаях при наличии полного пакета документов.",
+                "В более сложных ситуациях сроки могут изменяться — мы сообщаем об этом на этапе консультации."
+              ]
+            }
+          ]
+        },
+        "process": {
+          "title": "Как проходит оформление",
+          "steps": [
+            {
+              "icon": "●",
+              "title": "1. Обращение и предоставление информации",
+              "time": "10–15 мин",
+              "description": [
+                "Вы обращаетесь к нам удобным для вас способом",
+                "Предоставляете информацию об автомобиле и имеющихся документах",
+                "Узнаёте, возможно ли оформление в вашем случае и как будет проходить дальнейший процесс"
+              ]
+            },
+            {
+              "icon": "■",
+              "title": "2. Оформление автомобиля",
+              "time": "Обычно в течение 1 дня*",
+              "description": [
+                "Вы передаёте необходимые для оформления документы",
+                "Процесс регистрации проходит без необходимости вашего личного присутствия",
+                "Вы остаётесь на связи и при необходимости получаете информацию о статусе оформления"
+              ]
+            },
+            {
+              "icon": "★",
+              "title": "3. Готовый результат",
+              "time": "После завершения оформления",
+              "description": [
+                "Вы получаете зарегистрированный автомобиль",
+                "Можете пользоваться автомобилем без дополнительных формальностей"
+              ]
+            }
+          ]
+        },
+        "team": {
+          "title": "Наша команда",
+          "members": [
+            {
+              "name": "Владимир",
+              "photo": "/sources/team/webp/volodymyr.webp",
+              "role": "Сопровождает регистрацию и перерегистрацию автомобилей",
+              "description": "Ведёт процесс регистрации автомобиля от первого обращения до завершения оформления. Проверяет документы и координирует их подачу."
+            },
+            {
+              "name": "Рената",
+              "photo": "/sources/team/webp/renata.webp",
+              "role": "Сопровождает регистрацию и перерегистрацию автомобилей",
+              "description": "Сопровождает процесс регистрации автомобиля на всех этапах — от начала до получения окончательного результата."
+            }
+          ]
+        }
+      },
+      "title": "Что мы берём на себя",
+      "features": [
+        {
+          "icon": "🚘",
+          "text": "Регистрацию новых и подержанных автомобилей"
+        },
+        {
+          "icon": "🔄",
+          "text": "Перерегистрацию автомобиля при смене владельца"
+        },
+        {
+          "icon": "📑",
+          "text": "Подготовку полного пакета документов"
+        },
+        {
+          "icon": "🏢",
+          "text": "Взаимодействие с государственными учреждениями и страховыми компаниями"
+        },
+        {
+          "icon": "👤",
+          "text": "Полное сопровождение частных лиц и компаний"
+        }
+      ]
+    },
+    "hero1": {
+      "title": "Сопровождение регистрации автомобиля в Польше",
+      "subtitle": "Полное сопровождение регистрации автомобиля в Варшаве и окрестностях в соответствии с законодательством Польши.",
+      "features": [
+        {
+          "icon": "🚗",
+          "text": "Регистрация и перерегистрация автомобилей"
+        },
+        {
+          "icon": "📄",
+          "text": "Подготовка и подача документов"
+        },
+        {
+          "icon": "🏛",
+          "text": "Взаимодействие с государственными учреждениями без вашего участия"
+        },
+        {
+          "icon": "⏱",
+          "text": "Стандартные случаи — до 24 часов при наличии полного пакета документов"
+        }
+      ],
+      "cta": {
+        "text": "Получить консультацию",
+        "href": "#contacts"
+      }
+    }
+  },
+  "footer": {
+    "brand": "PT&PARTNERS",
+    "rights": "All rights reserved."
+  }
 }
