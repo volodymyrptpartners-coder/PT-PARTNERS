@@ -9,6 +9,24 @@
     "seo_meta_title": {
       "type": "string"
     },
+    "seo_canonical_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_ru_lang": {
+      "type": "string"
+    },
+    "seo_ua_lang": {
+      "type": "string"
+    },
+    "seo_ru_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_ua_url": {
+      "type": "string",
+      "format": "uri"
+    },
     "seo_meta_description": {
       "type": "string"
     },
@@ -92,6 +110,10 @@
     "lang_ru_flag": {
       "type": "string"
     },
+    "cookie_policy_apply": {"type": "string"},
+    "cookie_policy_apply_all": {"type": "string"},
+    "cookie_policy_setup": {"type": "string"},
+    "cookie_policy_deny_all": {"type": "string"},
     "cookie_title": {
       "type": "string"
     },
@@ -359,6 +381,7 @@
     "office_note": {
       "type": "string"
     },
+    "office_check_location": {"type": "string"},
     "office_map_url": {
       "type": "string",
       "format": "uri"
@@ -411,9 +434,14 @@
       "type": "string",
       "format": "uri"
     },
-    "contact_map_value": {
-      "type": "string"
-    },
+    "contact_map_value": {"type": "string"},
+
+    "contact_email_text": {"type": "string"},
+    "contact_phone_text": {"type": "string"},
+    "contact_tg_text": {"type": "string"},
+    "contact_wa_text": {"type": "string"},
+    "contact_map_text": {"type": "string"},
+
     "contact_map_href": {
       "type": "string",
       "format": "uri"
@@ -434,11 +462,19 @@
     },
     "footer_rights": {
       "type": "string"
+    },
+    "google_tag": {
+      "type": "string"
     }
   },
   "required": [
     "seo_page_lang",
     "seo_meta_title",
+    "seo_canonical_url",
+    "seo_ru_lang",
+    "seo_ua_lang",
+    "seo_ru_url",
+    "seo_ua_url",
     "seo_meta_description",
     "seo_og_title",
     "seo_og_description",
@@ -464,6 +500,10 @@
     "lang_ru_url",
     "lang_ru_flag",
     "cookie_title",
+    "cookie_policy_apply",
+    "cookie_policy_apply_all",
+    "cookie_policy_deny_all",
+    "cookie_policy_setup",
     "cookie_subtitle",
     "cookie_policy_url",
     "cookie_cat_1_name",
@@ -573,6 +613,7 @@
     "fab_tg_href",
     "fab_phone_href",
     "footer_brand",
-    "footer_rights"
+    "footer_rights",
+    "google_tag"
   ]
 }

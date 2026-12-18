@@ -1,0 +1,43 @@
+templates/
+├── auto_registration
+│   ├── accordion_block.css
+│   ├── accordion_block.j2
+│   ├── accordion_block.js
+│   ├── contact_fab_block.css -> ../common/contact_fab_block.css
+│   ├── contact_fab_block.j2 -> ../common/contact_fab_block.j2
+│   ├── contact_fab_block.js -> ../common/contact_fab_block.js
+│   ├── contacts_block.css -> ../common/contacts_block.css
+│   ├── contacts_block.j2 -> ../common/contacts_block.j2
+│   ├── contacts_block.js -> ../common/contacts_block.js
+│   ├── content_data.schema
+│   ├── cookie_consent_block.css -> ../common/cookie_consent_block.css
+│   ├── cookie_consent_block.j2 -> ../common/cookie_consent_block.j2
+│   ├── cookie_consent_block.js -> ../common/cookie_consent_block.js
+│   ├── hero1_block.css -> ../common/hero1_block.css
+│   ├── hero1_block.j2 -> ../common/hero1_block.j2
+│   ├── hero2_block.css
+│   ├── hero2_block.j2
+│   ├── main.css
+│   ├── main.j2
+│   ├── main.js
+│   ├── structure.json
+│   ├── top_panel_block.css -> ../common/top_panel_block.css
+│   ├── top_panel_block.j2 -> ../common/top_panel_block.j2
+│   └── top_panel_block.js -> ../common/top_panel_block.js
+└── common
+    ├── contact_fab_block.css
+    ├── contact_fab_block.j2
+    ├── contact_fab_block.js
+    ├── contacts_block.css
+    ├── contacts_block.j2
+    ├── contacts_block.js
+    ├── cookie_consent_block.css
+    ├── cookie_consent_block.j2
+    ├── cookie_consent_block.js
+    ├── hero1_block.css
+    ├── hero1_block.j2
+    ├── top_panel_block.css
+    ├── top_panel_block.j2
+    └── top_panel_block.js
+
+3 directories, 38 files

@@ -50,12 +50,12 @@ body {
 @media (min-width: 1024px) {
   .main_left {
     left: 0;
-    background-image: url("/sources/warsaw_light_theme.jpg");
+    background-image: url("/sources/background/webp/warsaw_light_theme.webp");
   }
 
   .main_right {
     right: 0;
-    background-image: url("/sources/documents.jpg");
+    background-image: url("/sources/background/webp/car_light_theme.webp");
   }
 
   .main_left,

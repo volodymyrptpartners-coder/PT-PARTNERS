@@ -133,7 +133,7 @@
       <div class="team_block-main">
         <div class="team_block-item">
           <div class="team_block-photo">
-            <img src="{{ c_data.team_1_photo }}" alt="{{ c_data.team_1_name }}" class="team_block-img">
+            <img src="{{ c_data.team_1_photo }}" alt="{{ c_data.team_1_name }}" width=140 height=175 class="team_block-img">
           </div>
           <div class="team_block-info">
             <div class="team_block-name">{{ c_data.team_1_name }}</div>
@@ -144,7 +144,7 @@
 
         <div class="team_block-item">
           <div class="team_block-photo">
-            <img src="{{ c_data.team_2_photo }}" alt="{{ c_data.team_2_name }}" class="team_block-img">
+            <img src="{{ c_data.team_2_photo }}" alt="{{ c_data.team_2_name }}" width=140 height=175 class="team_block-img">
           </div>
           <div class="team_block-info">
             <div class="team_block-name">{{ c_data.team_2_name }}</div>
@@ -172,31 +172,31 @@
 
           <div class="office_block-hero">
             <div class="office_block-hero-item">
-              <img src="{{ c_data.office_photo_1 }}" alt="{{ c_data.office_photo_1_alt }}" loading="lazy">
+              <img src="{{ c_data.office_photo_1 }}" alt="{{ c_data.office_photo_1_alt }}" width=480 height=360 loading="lazy">
             </div>
             <div class="office_block-hero-item">
-              <img src="{{ c_data.office_photo_2 }}" alt="{{ c_data.office_photo_2_alt }}" loading="lazy">
+              <img src="{{ c_data.office_photo_2 }}" alt="{{ c_data.office_photo_2_alt }}" width=480 height=360 loading="lazy">
             </div>
             <div class="office_block-hero-item">
-              <img src="{{ c_data.office_photo_3 }}" alt="{{ c_data.office_photo_3_alt }}" loading="lazy">
+              <img src="{{ c_data.office_photo_3 }}" alt="{{ c_data.office_photo_3_alt }}" width=480 height=360 loading="lazy">
             </div>
             <div class="office_block-hero-item">
-              <img src="{{ c_data.office_photo_4 }}" alt="{{ c_data.office_photo_4_alt }}" loading="lazy">
+              <img src="{{ c_data.office_photo_4 }}" alt="{{ c_data.office_photo_4_alt }}" width=480 height=360 loading="lazy">
             </div>
           </div>
 
           <div class="office_block-thumbs">
             <label class="office_block-thumb" for="office_photo_1" aria-label="Показати фото 1">
-              <img src="{{ c_data.office_photo_1 }}" alt="{{ c_data.office_photo_1_alt }}" loading="lazy">
+              <img src="{{ c_data.office_photo_1 }}" alt="{{ c_data.office_photo_1_alt }}" width=72 height=96 loading="lazy">
             </label>
             <label class="office_block-thumb" for="office_photo_2" aria-label="Показати фото 2">
-              <img src="{{ c_data.office_photo_2 }}" alt="{{ c_data.office_photo_2_alt }}" loading="lazy">
+              <img src="{{ c_data.office_photo_2 }}" alt="{{ c_data.office_photo_2_alt }}" width=72 height=96 loading="lazy">
             </label>
             <label class="office_block-thumb" for="office_photo_3" aria-label="Показати фото 3">
-              <img src="{{ c_data.office_photo_3 }}" alt="{{ c_data.office_photo_3_alt }}" loading="lazy">
+              <img src="{{ c_data.office_photo_3 }}" alt="{{ c_data.office_photo_3_alt }}" width=72 height=96 loading="lazy">
             </label>
             <label class="office_block-thumb" for="office_photo_4" aria-label="Показати фото 4">
-              <img src="{{ c_data.office_photo_4 }}" alt="{{ c_data.office_photo_4_alt }}" loading="lazy">
+              <img src="{{ c_data.office_photo_4 }}" alt="{{ c_data.office_photo_4_alt }}" width=72 height=96 loading="lazy">
             </label>
           </div>
         </div>
@@ -217,7 +217,7 @@
 
         <!-- ACTION -->
         <div class="office_block-actions">
-          <a class="office_block-map-link" href="{{ c_data.office_map_url }}" target="_blank" rel="noopener noreferrer">Перевірити локацію в Google Maps</a>
+          <a class="office_block-map-link" href="{{ c_data.office_map_url }}" target="_blank" rel="noopener noreferrer">{{ c_data.office_check_location }}</a>
         </div>
       </div>
     </div>

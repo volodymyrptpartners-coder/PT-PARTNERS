@@ -1,0 +1,37 @@
+<div class="site_top_panel_block-main">
+  <div class="site_top_panel_block-header">
+    <div class="site_top_panel_block-container">
+      <img src="{{ c_data.brand_logo }}" alt="{{ c_data.brand_name }}" width=50 height=40 class="site_top_panel_block-logo">
+      <span class="site_top_panel_block-ltext">{{ c_data.brand_name }} </span>
+    </div>
+    <div class="site_top_pannel_block-right_block">
+    {{ inline_blocks.cookie_consent_block_part2 | safe | indent }}
+      <div class="site_top_panel_block-switch">
+        <button class="site_top_panel_block-lbtn" type="button" aria-expanded="false">
+          <span class="site_top_panel_block-ficon">
+            <img src="{{ c_data.flag_current_src }}" alt="{{ c_data.seo_page_lang | upper }}" width="24" height="16">
+          </span>
+          <span class="site_top_panel_block-chevron">&#9662;</span>
+        </button>
+
+        <ul class="site_top_panel_block-lmenu">
+          <li>
+            <a href="{{ c_data.lang_ua_url }}">
+              <span class="site_top_panel_block-ficon">
+                <img src="{{ c_data.lang_ua_flag }}" alt="UA" width="24" height="16">
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="{{ c_data.lang_ru_url }}">
+              <span class="site_top_panel_block-ficon">
+                <img src="{{ c_data.lang_ru_flag }}" alt="RU" width="24" height="16">
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+{{ inline_blocks.cookie_consent_block_part3 | safe | indent }}

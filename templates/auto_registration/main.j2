@@ -16,17 +16,24 @@
   <meta name="twitter:title" content="{{ c_data.seo_twitter_title }}">
   <meta name="twitter:description" content="{{ c_data.seo_twitter_description }}">
   <meta name="twitter:image" content="{{ c_data.seo_twitter_image }}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ c_data.seo_canonical_url }}" />
+  <link rel="alternate" hreflang="{{ c_data.seo_ru_lang }}" href="{{ c_data.seo_ru_url }}">
+  <link rel="alternate" hreflang="{{ c_data.seo_ua_lang }}" href="{{ c_data.seo_ua_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ c_data.seo_ua_url }}"> 
 
   <link rel="icon" type="image/svg+xml" sizes="any" href="{{ c_data.seo_favicon_svg }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ c_data.seo_favicon_32 }}">
   <link rel="icon" type="image/png" sizes="48x48" href="{{ c_data.seo_favicon_48 }}">
-  <link rel="icon" type="image/png" sizes="64x64" href="{{ c_data.seo_favicon_64 }}">
-  <link rel="icon" type="image/png" sizes="128x128" href="{{ c_data.seo_favicon_128 }}">
-  <link rel="icon" type="image/png" sizes="256x256" href="{{ c_data.seo_favicon_256 }}">
   <link rel="apple-touch-icon" type="image/png" sizes="57x57" href="{{ c_data.seo_apple_icon_57 }}">
   <link rel="apple-touch-icon" type="image/png" sizes="60x60" href="{{ c_data.seo_apple_icon_60 }}">
 
+  <link rel="preload" as="image" href="/sources/background/webp/warsaw_light_theme.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/sources/background/webp/car_light_theme.webp" fetchpriority="high">
+
+
   {{ inline_blocks.css_link | safe |indent}}
+  {{ inline_blocks.cookie_consent_block_part1 | safe | indent }}
   {{ inline_blocks.js_link | safe |indent}}
 </head>
 <body>
@@ -34,8 +41,6 @@
 
   <div class="main_block">
     {{ inline_blocks.top_panel_block | safe | indent }}
-
-    {{ inline_blocks.cookie_consent_block | safe | indent }}
 
     {{ inline_blocks.hero1_block | safe | indent }}
 

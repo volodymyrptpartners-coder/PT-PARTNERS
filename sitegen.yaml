@@ -1,17 +1,34 @@
-json_directory: "./data"
 template_directory: "./templates/"
 sites_directory:  "./generation_artifacts"
 js_asset_path: "/assets/js/"
 css_asset_path: "/assets/css/"
-stun_version: True
-keys_schema_disable: True
+minify: False
+auto_comments: True
+json_schema_disable: False
+
+
 
 templates:
     - template_name: auto_registration
       lang: ua
 
+    - template_name: auto_registration
+      lang: ru
+
+
+source_dir: "sources/"
+site_url: "https://pt-partners-legal.com"
 data_config:
-    - data_path: data/cal_auto_registration_ua.json
+    - data_path: data/tmp/_sites_/auto_registration_ua.json
       template_name: auto_registration
+      prefix: /sites/
       lang: ua
-      version: 'cccc' 
+      version: 'xxxx'
+
+
+
+    - data_path: data/tmp/_sites_/auto_registration_ru.json
+      template_name: auto_registration
+      prefix: /sites/
+      lang: ru
+      version: 'xxxx'

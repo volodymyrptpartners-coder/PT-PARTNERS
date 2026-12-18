@@ -1,0 +1,2937 @@
+
+===== templates/auto_registration/content_data.schema =====
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generated Schema",
+  "type": "object",
+  "properties": {
+    "seo_page_lang": {
+      "type": "string"
+    },
+    "seo_meta_title": {
+      "type": "string"
+    },
+    "seo_canonical_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_ru_lang": {
+      "type": "string"
+    },
+    "seo_ua_lang": {
+      "type": "string"
+    },
+    "seo_ru_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_ua_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_meta_description": {
+      "type": "string"
+    },
+    "seo_og_title": {
+      "type": "string"
+    },
+    "seo_og_description": {
+      "type": "string"
+    },
+    "seo_og_image": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_og_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_og_locale": {
+      "type": "string"
+    },
+    "seo_twitter_title": {
+      "type": "string"
+    },
+    "seo_twitter_description": {
+      "type": "string"
+    },
+    "seo_twitter_image": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_svg": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_32": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_48": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_64": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_128": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_favicon_256": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_apple_icon_57": {
+      "type": "string",
+      "format": "uri"
+    },
+    "seo_apple_icon_60": {
+      "type": "string",
+      "format": "uri"
+    },
+    "brand_name": {
+      "type": "string"
+    },
+    "brand_logo": {
+      "type": "string"
+    },
+    "flag_current_src": {
+      "type": "string"
+    },
+    "lang_ua_url": {
+      "type": "string"
+    },
+    "lang_ua_flag": {
+      "type": "string"
+    },
+    "lang_ru_url": {
+      "type": "string"
+    },
+    "lang_ru_flag": {
+      "type": "string"
+    },
+    "cookie_policy_apply": {"type": "string"},
+    "cookie_policy_apply_all": {"type": "string"},
+    "cookie_policy_setup": {"type": "string"},
+    "cookie_policy_deny_all": {"type": "string"},
+    "cookie_title": {
+      "type": "string"
+    },
+    "cookie_subtitle": {
+      "type": "string"
+    },
+    "cookie_policy_url": {
+      "type": "string"
+    },
+    "cookie_cat_1_name": {
+      "type": "string"
+    },
+    "cookie_cat_1_desc": {
+      "type": "string"
+    },
+    "cookie_cat_2_name": {
+      "type": "string"
+    },
+    "cookie_cat_2_desc": {
+      "type": "string"
+    },
+    "cookie_cat_3_name": {
+      "type": "string"
+    },
+    "cookie_cat_3_desc": {
+      "type": "string"
+    },
+    "cookie_cat_4_name": {
+      "type": "string"
+    },
+    "cookie_cat_4_desc": {
+      "type": "string"
+    },
+    "hero1_title": {
+      "type": "string"
+    },
+    "hero1_subtitle": {
+      "type": "string"
+    },
+    "hero1_feat_1_icon": {
+      "type": "string"
+    },
+    "hero1_feat_1_text": {
+      "type": "string"
+    },
+    "hero1_feat_2_icon": {
+      "type": "string"
+    },
+    "hero1_feat_2_text": {
+      "type": "string"
+    },
+    "hero1_feat_3_icon": {
+      "type": "string"
+    },
+    "hero1_feat_3_text": {
+      "type": "string"
+    },
+    "hero1_feat_4_icon": {
+      "type": "string"
+    },
+    "hero1_feat_4_text": {
+      "type": "string"
+    },
+    "hero1_cta_text": {
+      "type": "string"
+    },
+    "hero1_cta_href": {
+      "type": "string"
+    },
+    "hero2_title": {
+      "type": "string"
+    },
+    "hero2_feat_1_icon": {
+      "type": "string"
+    },
+    "hero2_feat_1_text": {
+      "type": "string"
+    },
+    "hero2_feat_2_icon": {
+      "type": "string"
+    },
+    "hero2_feat_2_text": {
+      "type": "string"
+    },
+    "hero2_feat_3_icon": {
+      "type": "string"
+    },
+    "hero2_feat_3_text": {
+      "type": "string"
+    },
+    "hero2_feat_4_icon": {
+      "type": "string"
+    },
+    "hero2_feat_4_text": {
+      "type": "string"
+    },
+    "hero2_feat_5_icon": {
+      "type": "string"
+    },
+    "hero2_feat_5_text": {
+      "type": "string"
+    },
+    "acc_service_title": {
+      "type": "string"
+    },
+    "acc_service_lead": {
+      "type": "string"
+    },
+    "acc_service_h1": {
+      "type": "string"
+    },
+    "acc_service_b1_1": {
+      "type": "string"
+    },
+    "acc_service_b1_2": {
+      "type": "string"
+    },
+    "acc_service_b1_3": {
+      "type": "string"
+    },
+    "acc_service_p2": {
+      "type": "string"
+    },
+    "acc_service_h2": {
+      "type": "string"
+    },
+    "acc_service_b2_1": {
+      "type": "string"
+    },
+    "acc_service_b2_2": {
+      "type": "string"
+    },
+    "acc_service_b2_3": {
+      "type": "string"
+    },
+    "acc_service_p3": {
+      "type": "string"
+    },
+    "acc_service_h3": {
+      "type": "string"
+    },
+    "acc_service_p4": {
+      "type": "string"
+    },
+    "acc_service_p5": {
+      "type": "string"
+    },
+    "acc_process_title": {
+      "type": "string"
+    },
+    "step_1_icon": {
+      "type": "string"
+    },
+    "step_1_label": {
+      "type": "string"
+    },
+    "step_1_time": {
+      "type": "string"
+    },
+    "step_1_d1": {
+      "type": "string"
+    },
+    "step_1_d2": {
+      "type": "string"
+    },
+    "step_1_d3": {
+      "type": "string"
+    },
+    "step_2_icon": {
+      "type": "string"
+    },
+    "step_2_label": {
+      "type": "string"
+    },
+    "step_2_time": {
+      "type": "string"
+    },
+    "step_2_d1": {
+      "type": "string"
+    },
+    "step_2_d2": {
+      "type": "string"
+    },
+    "step_2_d3": {
+      "type": "string"
+    },
+    "step_3_icon": {
+      "type": "string"
+    },
+    "step_3_label": {
+      "type": "string"
+    },
+    "step_3_time": {
+      "type": "string"
+    },
+    "step_3_d1": {
+      "type": "string"
+    },
+    "step_3_d2": {
+      "type": "string"
+    },
+    "acc_team_title": {
+      "type": "string"
+    },
+    "team_1_name": {
+      "type": "string"
+    },
+    "team_1_photo": {
+      "type": "string"
+    },
+    "team_1_role": {
+      "type": "string"
+    },
+    "team_1_text": {
+      "type": "string"
+    },
+    "team_2_name": {
+      "type": "string"
+    },
+    "team_2_photo": {
+      "type": "string"
+    },
+    "team_2_role": {
+      "type": "string"
+    },
+    "team_2_text": {
+      "type": "string"
+    },
+    "acc_office_title": {
+      "type": "string"
+    },
+    "office_photo_1": {
+      "type": "string"
+    },
+    "office_photo_1_alt": {
+      "type": "string"
+    },
+    "office_photo_2": {
+      "type": "string"
+    },
+    "office_photo_2_alt": {
+      "type": "string"
+    },
+    "office_photo_3": {
+      "type": "string"
+    },
+    "office_photo_3_alt": {
+      "type": "string"
+    },
+    "office_photo_4": {
+      "type": "string"
+    },
+    "office_photo_4_alt": {
+      "type": "string"
+    },
+    "office_title": {
+      "type": "string"
+    },
+    "office_address_label": {
+      "type": "string"
+    },
+    "office_address_value": {
+      "type": "string"
+    },
+    "office_note": {
+      "type": "string"
+    },
+    "office_check_location": {"type": "string"},
+    "office_map_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contacts_title": {
+      "type": "string"
+    },
+    "contacts_subtitle": {
+      "type": "string"
+    },
+    "contact_email_value": {
+      "type": "string",
+      "format": "email"
+    },
+    "contact_email_href": {
+      "type": "string",
+      "format": "email"
+    },
+    "contact_email_copy": {
+      "type": "string",
+      "format": "email"
+    },
+    "contact_phone_value": {
+      "type": "string"
+    },
+    "contact_phone_href": {
+      "type": "string"
+    },
+    "contact_phone_copy": {
+      "type": "string"
+    },
+    "contact_tg_value": {
+      "type": "string"
+    },
+    "contact_tg_href": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contact_tg_copy": {
+      "type": "string"
+    },
+    "contact_wa_value": {
+      "type": "string"
+    },
+    "contact_wa_href": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contact_wa_copy": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contact_map_value": {"type": "string"},
+
+    "contact_email_text": {"type": "string"},
+    "contact_phone_text": {"type": "string"},
+    "contact_tg_text": {"type": "string"},
+    "contact_wa_text": {"type": "string"},
+    "contact_map_text": {"type": "string"},
+
+    "contact_map_href": {
+      "type": "string",
+      "format": "uri"
+    },
+    "contact_map_copy": {
+      "type": "string",
+      "format": "uri"
+    },
+    "fab_tg_href": {
+      "type": "string",
+      "format": "uri"
+    },
+    "fab_phone_href": {
+      "type": "string"
+    },
+    "footer_brand": {
+      "type": "string"
+    },
+    "footer_rights": {
+      "type": "string"
+    },
+    "google_tag": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "seo_page_lang",
+    "seo_meta_title",
+    "seo_canonical_url",
+    "seo_ru_lang",
+    "seo_ua_lang",
+    "seo_ru_url",
+    "seo_ua_url",
+    "seo_meta_description",
+    "seo_og_title",
+    "seo_og_description",
+    "seo_og_image",
+    "seo_og_url",
+    "seo_og_locale",
+    "seo_twitter_title",
+    "seo_twitter_description",
+    "seo_twitter_image",
+    "seo_favicon_svg",
+    "seo_favicon_32",
+    "seo_favicon_48",
+    "seo_favicon_64",
+    "seo_favicon_128",
+    "seo_favicon_256",
+    "seo_apple_icon_57",
+    "seo_apple_icon_60",
+    "brand_name",
+    "brand_logo",
+    "flag_current_src",
+    "lang_ua_url",
+    "lang_ua_flag",
+    "lang_ru_url",
+    "lang_ru_flag",
+    "cookie_title",
+    "cookie_policy_apply",
+    "cookie_policy_apply_all",
+    "cookie_policy_deny_all",
+    "cookie_policy_setup",
+    "cookie_subtitle",
+    "cookie_policy_url",
+    "cookie_cat_1_name",
+    "cookie_cat_1_desc",
+    "cookie_cat_2_name",
+    "cookie_cat_2_desc",
+    "cookie_cat_3_name",
+    "cookie_cat_3_desc",
+    "cookie_cat_4_name",
+    "cookie_cat_4_desc",
+    "hero1_title",
+    "hero1_subtitle",
+    "hero1_feat_1_icon",
+    "hero1_feat_1_text",
+    "hero1_feat_2_icon",
+    "hero1_feat_2_text",
+    "hero1_feat_3_icon",
+    "hero1_feat_3_text",
+    "hero1_feat_4_icon",
+    "hero1_feat_4_text",
+    "hero1_cta_text",
+    "hero1_cta_href",
+    "hero2_title",
+    "hero2_feat_1_icon",
+    "hero2_feat_1_text",
+    "hero2_feat_2_icon",
+    "hero2_feat_2_text",
+    "hero2_feat_3_icon",
+    "hero2_feat_3_text",
+    "hero2_feat_4_icon",
+    "hero2_feat_4_text",
+    "hero2_feat_5_icon",
+    "hero2_feat_5_text",
+    "acc_service_title",
+    "acc_service_lead",
+    "acc_service_h1",
+    "acc_service_b1_1",
+    "acc_service_b1_2",
+    "acc_service_b1_3",
+    "acc_service_p2",
+    "acc_service_h2",
+    "acc_service_b2_1",
+    "acc_service_b2_2",
+    "acc_service_b2_3",
+    "acc_service_p3",
+    "acc_service_h3",
+    "acc_service_p4",
+    "acc_service_p5",
+    "acc_process_title",
+    "step_1_icon",
+    "step_1_label",
+    "step_1_time",
+    "step_1_d1",
+    "step_1_d2",
+    "step_1_d3",
+    "step_2_icon",
+    "step_2_label",
+    "step_2_time",
+    "step_2_d1",
+    "step_2_d2",
+    "step_2_d3",
+    "step_3_icon",
+    "step_3_label",
+    "step_3_time",
+    "step_3_d1",
+    "step_3_d2",
+    "acc_team_title",
+    "team_1_name",
+    "team_1_photo",
+    "team_1_role",
+    "team_1_text",
+    "team_2_name",
+    "team_2_photo",
+    "team_2_role",
+    "team_2_text",
+    "acc_office_title",
+    "office_photo_1",
+    "office_photo_1_alt",
+    "office_photo_2",
+    "office_photo_2_alt",
+    "office_photo_3",
+    "office_photo_3_alt",
+    "office_photo_4",
+    "office_photo_4_alt",
+    "office_title",
+    "office_address_label",
+    "office_address_value",
+    "office_note",
+    "office_map_url",
+    "contacts_title",
+    "contacts_subtitle",
+    "contact_email_value",
+    "contact_email_href",
+    "contact_email_copy",
+    "contact_phone_value",
+    "contact_phone_href",
+    "contact_phone_copy",
+    "contact_tg_value",
+    "contact_tg_href",
+    "contact_tg_copy",
+    "contact_wa_value",
+    "contact_wa_href",
+    "contact_wa_copy",
+    "contact_map_value",
+    "contact_map_href",
+    "contact_map_copy",
+    "fab_tg_href",
+    "fab_phone_href",
+    "footer_brand",
+    "footer_rights",
+    "google_tag"
+  ]
+}
+
+===== templates/auto_registration/hero2_block.j2 =====
+<div class="hero2_block-main">
+  <h2 class="hero2_block-lead">{{ c_data.hero2_title }}</h2>
+  <div class="hero2_block-features">
+    <div class="hero2_block-container">
+      <div class="hero2_block-item">
+        <span class="hero2_block-check">{{ c_data.hero2_feat_1_icon }}</span>
+        <span>{{ c_data.hero2_feat_1_text }}</span>
+      </div>
+      <div class="hero2_block-item">
+        <span class="hero2_block-check">{{ c_data.hero2_feat_2_icon }}</span>
+        <span>{{ c_data.hero2_feat_2_text }}</span>
+      </div>
+      <div class="hero2_block-item">
+        <span class="hero2_block-check">{{ c_data.hero2_feat_3_icon }}</span>
+        <span>{{ c_data.hero2_feat_3_text }}</span>
+      </div>
+      <div class="hero2_block-item">
+        <span class="hero2_block-check">{{ c_data.hero2_feat_4_icon }}</span>
+        <span>{{ c_data.hero2_feat_4_text }}</span>
+      </div>
+      <div class="hero2_block-item">
+        <span class="hero2_block-check">{{ c_data.hero2_feat_5_icon }}</span>
+        <span>{{ c_data.hero2_feat_5_text }}</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+===== templates/auto_registration/accordion_block.j2 =====
+<section class="accordion_container-section">
+  <div class="accordion_container-item">
+    <button class="accordion_container-button" id="accordion_container-service-toggle" type="button" aria-expanded="false" aria-controls="accordion_container-service-content">
+      {{ c_data.acc_service_title }}
+      <span class="accordion_container-icon">＋</span>
+    </button>
+    <div class="accordion_container-content" id="accordion_container-service-content">
+      <div class="site_txt_block-main">
+        <p><strong>{{ c_data.acc_service_lead }}</strong></p>
+        <h3>{{ c_data.acc_service_h1 }}</h3>
+        <ul>
+          <li>{{ c_data.acc_service_b1_1 }}</li>
+          <li>{{ c_data.acc_service_b1_2 }}</li>
+          <li>{{ c_data.acc_service_b1_3 }}</li>
+        </ul>
+        <p>{{ c_data.acc_service_p2 }}</p>
+        <h3>{{ c_data.acc_service_h2 }}</h3>
+        <ul>
+          <li>{{ c_data.acc_service_b2_1 }}</li>
+          <li>{{ c_data.acc_service_b2_2 }}</li>
+          <li>{{ c_data.acc_service_b2_3 }}</li>
+        </ul>
+        <p>{{ c_data.acc_service_p3 }}</p>
+        <h3>{{ c_data.acc_service_h3 }}</h3>
+        <p>{{ c_data.acc_service_p4 }}</p>
+        <p>{{ c_data.acc_service_p5 }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion_container-item">
+    <button class="accordion_container-button" id="accordion_container-process-toggle" type="button" aria-expanded="false" aria-controls="accordion_container-process-content">
+      {{ c_data.acc_process_title }}
+      <span class="accordion_container-icon">＋</span>
+    </button>
+    <div class="accordion_container-content" id="accordion_container-process-content">
+      <section class="path_way_block-section">
+        <h2 class="path_way_block-title">
+          {{ c_data.acc_process_title }}
+        </h2>
+
+        <div class="path_way_block-main">
+          <div class="path_way_block-flow"></div>
+
+          <div class="path_way_block-steps">
+            <div class="path_way_block-step">
+              <div class="path_way_block-step-icon">
+                {{ c_data.step_1_icon }}
+              </div>
+              <div class="path_way_block-step-meta">
+                <div class="path_way_block-step-label">
+                  {{ c_data.step_1_label }}
+                </div>
+                <div class="path_way_block-step-time">
+                  {{ c_data.step_1_time }}
+                </div>
+              </div>
+            </div>
+
+            <div class="path_way_block-step">
+              <div class="path_way_block-step-icon">
+                {{ c_data.step_2_icon }}
+              </div>
+              <div class="path_way_block-step-meta">
+                <div class="path_way_block-step-label">
+                  {{ c_data.step_2_label }}
+                </div>
+                <div class="path_way_block-step-time">
+                  {{ c_data.step_2_time }}
+                </div>
+              </div>
+            </div>
+
+            <div class="path_way_block-step">
+              <div class="path_way_block-step-icon">
+                {{ c_data.step_3_icon }}
+              </div>
+              <div class="path_way_block-step-meta">
+                <div class="path_way_block-step-label">
+                  {{ c_data.step_3_label }}
+                </div>
+                <div class="path_way_block-step-time">
+                  {{ c_data.step_3_time }}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="path_way_block-details">
+          <div class="path_way_block-detail">
+            <h3 class="path_way_block-detail-title">
+              {{ c_data.step_1_label }}
+            </h3>
+            <ul class="path_way_block-detail-list">
+              <li class="path_way_block-detail-item">{{ c_data.step_1_d1 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_1_d2 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_1_d3 }}</li>
+            </ul>
+          </div>
+
+          <div class="path_way_block-detail">
+            <h3 class="path_way_block-detail-title">
+              {{ c_data.step_2_label }}
+            </h3>
+            <ul class="path_way_block-detail-list">
+              <li class="path_way_block-detail-item">{{ c_data.step_2_d1 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_2_d2 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_2_d3 }}</li>
+            </ul>
+          </div>
+
+          <div class="path_way_block-detail">
+            <h3 class="path_way_block-detail-title">
+              {{ c_data.step_3_label }}
+            </h3>
+            <ul class="path_way_block-detail-list">
+              <li class="path_way_block-detail-item">{{ c_data.step_3_d1 }}</li>
+              <li class="path_way_block-detail-item">{{ c_data.step_3_d2 }}</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="accordion_container-item">
+    <button class="accordion_container-button" id="accordion_container-team-toggle" type="button" aria-expanded="false" aria-controls="accordion_container-team-content">
+      {{ c_data.acc_team_title }}
+      <span class="accordion_container-icon">＋</span>
+    </button>
+    <div class="accordion_container-content" id="accordion_container-team-content">
+      <div class="team_block-main">
+        <div class="team_block-item">
+          <div class="team_block-photo">
+            <img src="{{ c_data.team_1_photo }}" alt="{{ c_data.team_1_name }}" width=140 height=175 class="team_block-img">
+          </div>
+          <div class="team_block-info">
+            <div class="team_block-name">{{ c_data.team_1_name }}</div>
+            <div class="team_block-role">{{ c_data.team_1_role }}</div>
+            <div class="team_block-text">{{ c_data.team_1_text }}</div>
+          </div>
+        </div>
+
+        <div class="team_block-item">
+          <div class="team_block-photo">
+            <img src="{{ c_data.team_2_photo }}" alt="{{ c_data.team_2_name }}" width=140 height=175 class="team_block-img">
+          </div>
+          <div class="team_block-info">
+            <div class="team_block-name">{{ c_data.team_2_name }}</div>
+            <div class="team_block-role">{{ c_data.team_2_role }}</div>
+            <div class="team_block-text">{{ c_data.team_2_text }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion_container-item">
+    <button class="accordion_container-button" id="accordion_container-office-toggle" type="button" aria-expanded="false" aria-controls="accordion_container-office-content">
+      {{ c_data.acc_office_title }}
+      <span class="accordion_container-icon">＋</span>
+    </button>
+    <div class="accordion_container-content" id="accordion_container-office-content">
+      <div class="office_block-main">
+        <!-- GALLERY -->
+        <div class="office_block-gallery">
+          <input type="radio" name="office_gallery" id="office_photo_1" class="office_block-radio" checked>
+          <input type="radio" name="office_gallery" id="office_photo_2" class="office_block-radio">
+          <input type="radio" name="office_gallery" id="office_photo_3" class="office_block-radio">
+          <input type="radio" name="office_gallery" id="office_photo_4" class="office_block-radio">
+
+          <div class="office_block-hero">
+            <div class="office_block-hero-item">
+              <img src="{{ c_data.office_photo_1 }}" alt="{{ c_data.office_photo_1_alt }}" width=480 height=360 loading="lazy">
+            </div>
+            <div class="office_block-hero-item">
+              <img src="{{ c_data.office_photo_2 }}" alt="{{ c_data.office_photo_2_alt }}" width=480 height=360 loading="lazy">
+            </div>
+            <div class="office_block-hero-item">
+              <img src="{{ c_data.office_photo_3 }}" alt="{{ c_data.office_photo_3_alt }}" width=480 height=360 loading="lazy">
+            </div>
+            <div class="office_block-hero-item">
+              <img src="{{ c_data.office_photo_4 }}" alt="{{ c_data.office_photo_4_alt }}" width=480 height=360 loading="lazy">
+            </div>
+          </div>
+
+          <div class="office_block-thumbs">
+            <label class="office_block-thumb" for="office_photo_1" aria-label="Показати фото 1">
+              <img src="{{ c_data.office_photo_1 }}" alt="{{ c_data.office_photo_1_alt }}" width=72 height=96 loading="lazy">
+            </label>
+            <label class="office_block-thumb" for="office_photo_2" aria-label="Показати фото 2">
+              <img src="{{ c_data.office_photo_2 }}" alt="{{ c_data.office_photo_2_alt }}" width=72 height=96 loading="lazy">
+            </label>
+            <label class="office_block-thumb" for="office_photo_3" aria-label="Показати фото 3">
+              <img src="{{ c_data.office_photo_3 }}" alt="{{ c_data.office_photo_3_alt }}" width=72 height=96 loading="lazy">
+            </label>
+            <label class="office_block-thumb" for="office_photo_4" aria-label="Показати фото 4">
+              <img src="{{ c_data.office_photo_4 }}" alt="{{ c_data.office_photo_4_alt }}" width=72 height=96 loading="lazy">
+            </label>
+          </div>
+        </div>
+
+        <!-- INFO -->
+        <div class="office_block-info">
+          <div class="office_block-title">
+            {{ c_data.office_title }}
+          </div>
+          <div class="office_block-line">
+            <strong>{{ c_data.office_address_label }}</strong><br>{{ c_data.office_address_value }}
+          </div>
+          <div class="office_block-line">
+            {{ c_data.office_note }}
+          </div>
+          <div class="office_block-extra"></div>
+        </div>
+
+        <!-- ACTION -->
+        <div class="office_block-actions">
+          <a class="office_block-map-link" href="{{ c_data.office_map_url }}" target="_blank" rel="noopener noreferrer">{{ c_data.office_check_location }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+===== templates/auto_registration/accordion_block.js =====
+document.addEventListener("DOMContentLoaded", () => {
+  const buttons = document.querySelectorAll(".accordion_container-button");
+
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const item = btn.closest(".accordion_container-item");
+      if (!item) return;
+
+      const isOpen = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(isOpen));
+    });
+  });
+});
+
+===== templates/auto_registration/structure.json =====
+[
+  {
+    "block_name": "main",
+    "inline_blocks": [
+      "top_panel_block",
+      "cookie_consent_block",
+      "hero1_block",
+      "hero2_block",
+      "accordion_block",
+      "contacts_block",
+      "contact_fab_block"
+    ]
+  },
+  { "block_name": "top_panel_block" , "inline_blocks": ["cookie_consent_block"]},
+  { "block_name": "cookie_consent_block" },
+  { "block_name": "hero1_block" },
+  { "block_name": "hero2_block" },
+  { "block_name": "accordion_block" },
+  { "block_name": "contacts_block" },
+  { "block_name": "contact_fab_block" }
+]
+
+===== templates/auto_registration/main.j2 =====
+<!DOCTYPE html>
+<html lang="{{ c_data.seo_page_lang }}">
+<head>
+  <meta charset="utf-8">
+  <title>{{ c_data.seo_meta_title }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="{{ c_data.seo_meta_description }}">
+  <meta property="og:title" content="{{ c_data.seo_og_title }}">
+  <meta property="og:description" content="{{ c_data.seo_og_description }}">
+  <meta property="og:image" content="{{ c_data.seo_og_image }}">
+  <meta property="og:url" content="{{ c_data.seo_og_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="{{ c_data.seo_og_locale }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ c_data.seo_twitter_title }}">
+  <meta name="twitter:description" content="{{ c_data.seo_twitter_description }}">
+  <meta name="twitter:image" content="{{ c_data.seo_twitter_image }}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ c_data.seo_canonical_url }}" />
+  <link rel="alternate" hreflang="{{ c_data.seo_ru_lang }}" href="{{ c_data.seo_ru_url }}">
+  <link rel="alternate" hreflang="{{ c_data.seo_ua_lang }}" href="{{ c_data.seo_ua_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ c_data.seo_ua_url }}"> 
+
+  <link rel="icon" type="image/svg+xml" sizes="any" href="{{ c_data.seo_favicon_svg }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ c_data.seo_favicon_32 }}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{{ c_data.seo_favicon_48 }}">
+  <link rel="apple-touch-icon" type="image/png" sizes="57x57" href="{{ c_data.seo_apple_icon_57 }}">
+  <link rel="apple-touch-icon" type="image/png" sizes="60x60" href="{{ c_data.seo_apple_icon_60 }}">
+
+  <link rel="preload" as="image" href="/sources/background/webp/warsaw_light_theme.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/sources/background/webp/car_light_theme.webp" fetchpriority="high">
+
+
+  {{ inline_blocks.css_link | safe |indent}}
+  {{ inline_blocks.cookie_consent_block_part1 | safe | indent }}
+  {{ inline_blocks.js_link | safe |indent}}
+</head>
+<body>
+  <div class="main_left"></div>
+
+  <div class="main_block">
+    {{ inline_blocks.top_panel_block | safe | indent }}
+
+    {{ inline_blocks.hero1_block | safe | indent }}
+
+    <hr>
+
+    {{ inline_blocks.hero2_block | safe | indent }}
+
+    {{ inline_blocks.accordion_block | safe | indent }}
+
+    <hr>
+
+    <div id="contacts"></div>
+    {{ inline_blocks.contacts_block | safe | indent }}
+
+    {{ inline_blocks.contact_fab_block | safe | indent }}
+
+    <footer class="site_footer_block-main">© <span id="site_footer_block-footer-year"></span> {{ c_data.footer_brand }}. {{ c_data.footer_rights }}</footer>
+  </div>
+
+  <div class="main_right"></div>
+</body>
+</html>
+
+===== templates/auto_registration/accordion_block.css =====
+.accordion_container-section {
+  margin-bottom: 40px;
+  overflow: hidden;
+}
+
+.accordion_container-item {
+  margin-bottom: 12px;
+}
+
+.accordion_container-button {
+  width: 100%;
+  background: var(--accent);
+  color: var(--bg-surface);
+  font-size: 1.2rem;
+  padding: 18px 24px;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.accordion_container-icon {
+  font-size: 1.5rem;
+  transition: transform 0.3s;
+}
+
+.accordion_container-content {
+  display: none;
+  padding: 20px 24px;
+  line-height: 1.6;
+}
+
+.accordion_container-item.open .accordion_container-content {
+  display: block;
+  text-align: justify;
+  border-left: 1px solid var(--border-light);
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  border-radius: 0 0 12px 12px;
+}
+
+.accordion_container-item.open .accordion_container-icon {
+  transform: rotate(45deg);
+}
+
+.accordion_container-item.open .accordion_container-button {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.accordion_container-content h3 {
+  margin-top: 1.4em;
+  margin-bottom: 0.6em;
+  font-size: 1.2rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.accordion_container-content p {
+  margin-bottom: 1em;
+}
+
+.accordion_container-content ul {
+  margin: 0.6em 0 1.2em 1.5em;
+  list-style: none;
+  padding-left: 0;
+}
+
+.accordion_container-content ul li {
+  position: relative;
+  padding-left: 1.4em;
+  margin-bottom: 0.5em;
+}
+
+.accordion_container-content ul li::before {
+  content: '•';
+  color: var(--accent);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.accordion_container-content strong {
+  color: var(--accent-deep);
+}
+
+/* Process */
+.path_way_block-section {
+  padding: 16px 0;
+}
+
+.path_way_block-title {
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.path_way_block-main {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.path_way_block-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.path_way_block-step {
+  position: relative;
+  display: flex;
+  gap: 12px;
+  padding-left: 32px;
+}
+
+.path_way_block-step::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 28px;
+  width: 2px;
+  height: calc(100% + 16px);
+  background-color: var(--border-light);
+}
+
+.path_way_block-step:last-child::before {
+  display: none;
+}
+
+.path_way_block-step-icon {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--bg-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  z-index: 1;
+}
+
+.path_way_block-step-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.path_way_block-step-label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.path_way_block-step-time {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+.path_way_block-details {
+  margin-top: 8px;
+}
+
+.path_way_block-detail {
+  margin-bottom: 20px;
+}
+
+.path_way_block-detail-title {
+  margin-bottom: 6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.path_way_block-detail-list {
+  padding-left: 16px;
+  margin: 0;
+}
+
+.path_way_block-detail-item {
+  margin-bottom: 6px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* Team */
+.team_block-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.team_block-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.team_block-img {
+  border-radius: 8px;
+  display: block;
+}
+
+.team_block-info {
+  flex: 1;
+}
+
+.team_block-name {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.team_block-role {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.team_block-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Office */
+.office_block-main {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.office_block-gallery {
+  margin-bottom: 14px;
+}
+
+.office_block-radio {
+  display: none;
+}
+
+.office_block-hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg-muted);
+  margin-bottom: 8px;
+}
+
+.office_block-hero-item {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.office_block-hero-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.office_block-radio:nth-of-type(1):checked ~ .office_block-hero .office_block-hero-item:nth-child(1),
+.office_block-radio:nth-of-type(2):checked ~ .office_block-hero .office_block-hero-item:nth-child(2),
+.office_block-radio:nth-of-type(3):checked ~ .office_block-hero .office_block-hero-item:nth-child(3),
+.office_block-radio:nth-of-type(4):checked ~ .office_block-hero .office_block-hero-item:nth-child(4) {
+  opacity: 1;
+}
+
+.office_block-thumbs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.office_block-thumb {
+  flex: 0 0 auto;
+  width: 96px;
+  aspect-ratio: 4 / 3;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s ease, outline 0.2s ease;
+}
+
+.office_block-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.office_block-radio:nth-of-type(1):checked ~ .office_block-thumbs label:nth-child(1),
+.office_block-radio:nth-of-type(2):checked ~ .office_block-thumbs label:nth-child(2),
+.office_block-radio:nth-of-type(3):checked ~ .office_block-thumbs label:nth-child(3),
+.office_block-radio:nth-of-type(4):checked ~ .office_block-thumbs label:nth-child(4) {
+  opacity: 1;
+  outline: 2px solid var(--accent);
+}
+
+.office_block-info {
+  margin: 12px 0 14px;
+}
+
+.office_block-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.office_block-line {
+  margin-bottom: 4px;
+}
+
+.office_block-extra {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.office_block-actions {
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+}
+
+.office_block-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.office_block-map-link:hover {
+  background: var(--accent);
+  color: var(--bg-surface);
+  transform: translateY(-1px);
+}
+
+.office_block-map-link:active {
+  transform: translateY(0);
+}
+
+===== templates/auto_registration/main.js =====
+document.addEventListener("DOMContentLoaded", () => {
+  const yearEl = document.getElementById("site_footer_block-footer-year");
+  if (yearEl) {
+    yearEl.textContent = new Date().getFullYear();
+  }
+});
+
+===== templates/auto_registration/main.css =====
+:root {
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-muted: #f2f2f2;
+  --bg-hover: #f0f0f0;
+  --border-light: #e0e0e0;
+  --border-subtle: #dddddd;
+  --text-main: #0b1220;
+  --text-body: #333333;
+  --text-muted: #555555;
+  --text-soft: #666666;
+  --accent: #2a9d8f;
+  --accent-hover: #24867b;
+  --accent-deep: #264653;
+  --danger: #b85c5c;
+  --info: #1f7aff;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-serif: 'Noticia Text', serif;
+  --container-width: 560px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-main);
+  background: var(--bg-page);
+  margin: 0;
+}
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.main_block {
+  width: 100%;
+  max-width: var(--container-width);
+  padding: 0 16px;
+  background: var(--bg-surface);
+  margin: 50px auto 0;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 1024px) {
+  .main_left {
+    left: 0;
+    background-image: url("/sources/background/webp/warsaw_light_theme.webp");
+  }
+
+  .main_right {
+    right: 0;
+    background-image: url("/sources/background/webp/car_light_theme.webp");
+  }
+
+  .main_left,
+  .main_right {
+    position: fixed;
+    top: 0;
+    width: 22vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+    pointer-events: none;
+  }
+}
+
+.site_footer_block-main {
+  background: var(--bg-surface);
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+===== templates/auto_registration/hero2_block.css =====
+.hero2_block-main {
+  display: flex;
+  flex-direction: column;
+  text-align: justify;
+  padding: 2rem 1rem;
+}
+
+.hero2_block-lead {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero2_block-features {
+  margin-left: 1rem;
+}
+
+.hero2_block-container {
+  margin: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.hero2_block-item {
+  display: flex;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.hero2_block-check {
+  color: var(--accent);
+  font-weight: bold;
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+}
+
+===== templates/common/contacts_block.css =====
+.hero_txt1_block-main {
+  padding: 2rem 1rem;
+  text-align: justify;
+}
+
+.hero_txt1_block-lead {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  margin-top: 20px;
+  line-height: 1.2;
+}
+
+.hero_txt1_block-text {
+  margin-top: 1rem;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  line-height: 1.6;
+  color: var(--text-muted);
+  padding: 0 0.5rem;
+}
+
+.contacts_block-section {
+  margin-bottom: 60px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.contacts_block-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.contacts_block-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contacts_block-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.contacts_block-icon {
+  font-size: 1.8rem;
+  margin-right: 16px;
+  flex-shrink: 0;
+}
+
+.contacts_block-icon .icon {
+  object-fit: contain;
+}
+
+.contacts_block-info {
+  text-align: left;
+  flex: 1;
+}
+
+.contacts_block-text {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+  color: var(--text-body);
+}
+
+.contacts_block-link {
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.contacts_block-link:hover {
+  text-decoration: underline;
+}
+
+.contacts_block-card {
+  overflow: hidden;
+}
+
+.contacts_block-checkmark {
+  color: var(--accent);
+  font-size: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+  position: static;
+  flex-shrink: 0;
+}
+
+
+.contacts_block-card.copied .contacts_block-checkmark {
+  opacity: 1;
+}
+
+===== templates/common/contact_fab_block.css =====
+.contact_fab_block-fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 999;
+}
+
+.contact_fab_block-item {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--bg-surface);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.contact_fab_block-item:hover {
+  transform: scale(1.15);
+  background: #457b9d;
+}
+
+.contact_fab_block-icon {
+  object-fit: contain;
+  display: block;
+}
+
+===== templates/common/contacts_block.js =====
+document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll(".contacts_block-card[data-copy]");
+
+  cards.forEach((card) => {
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("[data-no-copy]")) return;
+
+      const text = card.getAttribute("data-copy");
+      if (!text) return;
+
+      const showCheckmark = () => {
+        card.classList.add("copied");
+        clearTimeout(card._copyTimer);
+        card._copyTimer = setTimeout(() => {
+          card.classList.remove("copied");
+        }, 1600);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(showCheckmark).catch(() => {});
+      }
+    });
+  });
+});
+
+===== templates/common/hero1_block.css =====
+.hero_block-main {
+  display: flex;
+  flex-direction: column;
+  text-align: justify;
+  padding: 2rem 1rem;
+}
+
+.hero_block-lead {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero_block-explanation {
+  margin-top: 1rem;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  line-height: 1.6;
+  color: var(--text-muted);
+  padding: 0 0.5rem;
+}
+
+.hero_block-features {
+  margin-left: 1rem;
+}
+
+.hero_block-container {
+  margin: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.hero_block-item {
+  display: flex;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.hero_block-check {
+  color: var(--accent);
+  font-weight: bold;
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.hero_block-btn {
+  display: block;
+  margin: 24px auto 0;
+  padding: 14px 32px;
+  background: var(--accent);
+  color: var(--bg-surface);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+  text-align: center;
+}
+
+.hero_block-btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.hero_block-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+===== templates/common/cookie_consent_block.js =====
+console.log("[COOKIE CONSENT] JS file loaded");
+document.addEventListener("DOMContentLoaded", () => {
+  const DEBUG = true;
+  const STORAGE_KEY = "pt_cookie_consent_v2";
+
+  const log = (...args) => {
+    if (DEBUG) console.log("[COOKIE CONSENT]", ...args);
+  };
+
+  const warn = (...args) => {
+    console.warn("[COOKIE CONSENT]", ...args);
+  };
+
+  const error = (...args) => {
+    console.error("[COOKIE CONSENT]", ...args);
+  };
+
+  log("DOMContentLoaded fired");
+
+  // HTML elements
+  const askBox = document.getElementById("cookie_consent_v2-ask_table");
+  const customBox = document.getElementById("cookie_consent_v2-customize_table");
+
+  const entryBtn = document.getElementById("cookie_consent_v2-entry");
+  const acceptBtn = document.getElementById("cookie_consent_v2-accept_all");
+  const rejectBtn = document.getElementById("cookie_consent_v2-reject_all");
+  const customizeBtn = document.getElementById("cookie_consent_v2-customize");
+  const applyBtn = document.getElementById("cookie_consent_v2-apply");
+
+  const inputs = {
+    necessary: document.getElementById("cookie_consent_v2-input_necessary"),
+    preferences: document.getElementById("cookie_consent_v2-input_preferences"),
+    statistics: document.getElementById("cookie_consent_v2-input_statistics"),
+    marketing: document.getElementById("cookie_consent_v2-input_marketing")
+  };
+
+  // Перевірка HTML
+  const elements = {
+    askBox,
+    customBox,
+    entryBtn,
+    acceptBtn,
+    rejectBtn,
+    customizeBtn,
+    applyBtn,
+    ...inputs
+  };
+
+  log("HTML elements check:");
+
+  Object.entries(elements).forEach(([name, element]) => {
+    if (element) {
+      log("FOUND:", name);
+    } else {
+      error("NOT FOUND:", name);
+    }
+  });
+
+  // Закриття вікон
+  const hideAll = () => {
+    log("hideAll()");
+
+    if (askBox) askBox.classList.remove("open");
+    if (customBox) customBox.classList.remove("open");
+  };
+
+  // Стан перемикачів
+  const getState = () => ({
+    necessary: true,
+    preferences: Boolean(inputs.preferences?.checked),
+    statistics: Boolean(inputs.statistics?.checked),
+    marketing: Boolean(inputs.marketing?.checked)
+  });
+
+  const setState = (state) => {
+    log("setState()", state);
+
+    if (inputs.necessary) {
+      inputs.necessary.checked = true;
+    }
+
+    ["preferences", "statistics", "marketing"].forEach((key) => {
+      if (inputs[key]) {
+        inputs[key].checked = Boolean(state[key]);
+      }
+    });
+  };
+
+  // Google Consent Mode
+  const updateGoogleConsent = (state) => {
+    log("updateGoogleConsent() called", state);
+
+    if (typeof window.gtag !== "function") {
+      error("window.gtag is NOT available!");
+      return;
+    }
+
+    const consent = {
+      functionality_storage: state.preferences ? "granted" : "denied",
+      personalization_storage: state.preferences ? "granted" : "denied",
+      analytics_storage: state.statistics ? "granted" : "denied",
+      ad_storage: state.marketing ? "granted" : "denied",
+      ad_user_data: state.marketing ? "granted" : "denied",
+      ad_personalization: state.marketing ? "granted" : "denied"
+    };
+
+    log("Sending Google consent update:", consent);
+
+    try {
+      window.gtag("consent", "update", consent);
+      log("Google consent update queued successfully");
+    } catch (err) {
+      error("Google consent update failed:", err);
+    }
+  };
+
+  // Збереження
+  const saveState = (state) => {
+    log("saveState() called", state);
+
+    const normalizedState = {
+      necessary: true,
+      preferences: Boolean(state.preferences),
+      statistics: Boolean(state.statistics),
+      marketing: Boolean(state.marketing)
+    };
+
+    try {
+      localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify(normalizedState)
+      );
+
+      log("localStorage saved:", localStorage.getItem(STORAGE_KEY));
+    } catch (err) {
+      error("localStorage save failed:", err);
+    }
+
+    setState(normalizedState);
+    updateGoogleConsent(normalizedState);
+    hideAll();
+
+    log("Consent process completed");
+  };
+
+  // Завантаження
+  const loadState = () => {
+    log("Reading localStorage:", STORAGE_KEY);
+
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+
+      log("Raw localStorage value:", raw);
+
+      const saved = JSON.parse(raw || "null");
+
+      if (
+        saved &&
+        typeof saved === "object" &&
+        !Array.isArray(saved)
+      ) {
+        const state = {
+          necessary: true,
+          preferences: saved.preferences === true,
+          statistics: saved.statistics === true,
+          marketing: saved.marketing === true
+        };
+
+        log("Valid saved state:", state);
+        return state;
+      }
+
+      log("No valid saved consent found");
+    } catch (err) {
+      error("localStorage read failed:", err);
+    }
+
+    return null;
+  };
+
+  // Ініціалізація
+  log("Initializing cookie consent");
+
+  const savedState = loadState();
+
+  if (savedState) {
+    log("Restoring saved consent");
+    setState(savedState);
+    updateGoogleConsent(savedState);
+    hideAll();
+  } else {
+    log("First visit: showing consent dialog");
+
+    setState({
+      necessary: true,
+      preferences: false,
+      statistics: false,
+      marketing: false
+    });
+
+    if (askBox) {
+      askBox.classList.add("open");
+      log("Ask dialog opened");
+    } else {
+      error("Ask dialog element is missing");
+    }
+  }
+
+  // Кнопка відкриття
+  if (entryBtn) {
+    entryBtn.addEventListener("click", () => {
+      log("Entry button clicked");
+
+      const isOpen =
+        (askBox && askBox.classList.contains("open")) ||
+        (customBox && customBox.classList.contains("open"));
+
+      hideAll();
+
+      if (!isOpen && askBox) {
+        askBox.classList.add("open");
+        log("Ask dialog opened from entry button");
+      }
+    });
+  }
+
+  // Прийняти все
+  if (acceptBtn) {
+    acceptBtn.addEventListener("click", () => {
+      log("ACCEPT ALL clicked");
+
+      saveState({
+        preferences: true,
+        statistics: true,
+        marketing: true
+      });
+    });
+  }
+
+  // Відхилити все
+  if (rejectBtn) {
+    rejectBtn.addEventListener("click", () => {
+      log("REJECT ALL clicked");
+
+      saveState({
+        preferences: false,
+        statistics: false,
+        marketing: false
+      });
+    });
+  }
+
+  // Налаштувати
+  if (customizeBtn) {
+    customizeBtn.addEventListener("click", () => {
+      log("CUSTOMIZE clicked");
+
+      if (askBox) askBox.classList.remove("open");
+
+      if (customBox) {
+        customBox.classList.add("open");
+        log("Customize dialog opened");
+      } else {
+        error("Customize dialog is missing");
+      }
+    });
+  }
+
+  // Застосувати
+  if (applyBtn) {
+    applyBtn.addEventListener("click", () => {
+      log("APPLY clicked");
+
+      const state = getState();
+
+      log("Selected settings:", state);
+
+      saveState(state);
+    });
+  }
+
+  log("Initialization completed");
+});
+
+===== templates/common/contacts_block.j2 =====
+<section class="hero_txt1_block-main">
+  <h2 class="hero_txt1_block-lead">
+    {{ c_data.contacts_title }}
+  </h2>
+  <p class="hero_txt1_block-text">
+    {{ c_data.contacts_subtitle }}
+  </p>
+</section>
+<section class="contacts_block-section">
+  <div class="contacts_block-grid">
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_email_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/email.svg" width=28 height=28 alt="Mail">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_email_value }}</span>
+        <a href="{{ c_data.contact_email_href }}" class="contacts_block-link" data-no-copy data-email-link target="_blank" rel="noopener noreferrer">{{ c_data.contact_email_text }}</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_phone_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/phone.svg" width=28 height=28 alt="Phone">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_phone_value }}</span>
+        <a href="{{ c_data.contact_phone_href }}" class="contacts_block-link" data-no-copy target="_blank" rel="noopener noreferrer">{{ c_data.contact_phone_text }}</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_tg_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/telegram.svg" width=28 height=28 alt="Telegram">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_tg_value }}</span>
+        <a href="{{ c_data.contact_tg_href }}" class="contacts_block-link" data-no-copy target="_blank" rel="noopener noreferrer">{{ c_data.contact_tg_text }}</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_wa_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/whatsapp.svg" width=28 height=28 alt="WhatsApp">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_wa_value }}</span>
+        <a href="{{ c_data.contact_wa_href }}" class="contacts_block-link" data-no-copy target="_blank" rel="noopener noreferrer">{{ c_data.contact_wa_text }}</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+
+    <div class="contacts_block-card" data-copy="{{ c_data.contact_map_copy }}">
+      <div class="contacts_block-icon">
+        <img class="icon" src="/sources/icons/office_icon.svg" width=28 height=28 alt="Office">
+      </div>
+      <div class="contacts_block-info">
+        <span class="contacts_block-text">{{ c_data.contact_map_value }}</span>
+        <a href="{{ c_data.contact_map_href }}" class="contacts_block-link" data-no-copy target="_blank" rel="noopener noreferrer">{{ c_data.contact_map_text }}</a>
+      </div>
+      <span class="contacts_block-checkmark">✓</span>
+    </div>
+  </div>
+</section>
+
+===== templates/common/contact_fab_block.js =====
+document.addEventListener("DOMContentLoaded", () => {
+  if (window.innerWidth < 720) {
+    const fabEl = document.getElementById("contact_fab_block-fab");
+    if (fabEl && fabEl.parentNode) {
+      fabEl.parentNode.removeChild(fabEl);
+    }
+  }
+});
+
+===== templates/common/contact_fab_block.j2 =====
+<div class="contact_fab_block-fab" id="contact_fab_block-fab">
+  <a href="{{ c_data.fab_tg_href }}" class="contact_fab_block-item" aria-label="Telegram" target="_blank" rel="noopener noreferrer">
+    <img class="contact_fab_block-icon" src="/sources/icons/telegram.svg" width=28 height=28 alt="Telegram_fab">
+  </a>
+  <a href="{{ c_data.fab_phone_href }}" class="contact_fab_block-item" aria-label="Phone" target="_blank" rel="noopener noreferrer">
+    <img class="contact_fab_block-icon" src="/sources/icons/phone.svg" width=28 height=28 alt="Phone_fab">
+  </a>
+</div>
+
+===== templates/common/top_panel_block.js =====
+document.addEventListener("DOMContentLoaded", () => {
+  const langSwitch = document.querySelector(".site_top_panel_block-switch");
+  const langBtn = langSwitch ? langSwitch.querySelector(".site_top_panel_block-lbtn") : null;
+  const langMenu = langSwitch ? langSwitch.querySelector(".site_top_panel_block-lmenu") : null;
+
+  if (!langSwitch || !langBtn || !langMenu) return;
+
+  langBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const isOpen = langMenu.classList.toggle("open");
+    langBtn.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!langSwitch.contains(e.target)) {
+      langMenu.classList.remove("open");
+      langBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+});
+
+===== templates/common/cookie_consent_block.j2 =====
+<!-- 1. Ініціалізація dataLayer та gtag -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+
+  window.gtag = window.gtag || function() {
+    window.dataLayer.push(arguments);
+  };
+console.log("[COOKIE CONSENT] dataLayer initialized");
+console.log("[COOKIE CONSENT] gtag initialized");
+</script>
+
+<!-- 2. Google Consent Mode v2: початкові налаштування -->
+<script>
+  window.gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'denied',
+    personalization_storage: 'denied',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+console.log("[COOKIE CONSENT] Default consent configured");
+</script>
+
+<!-- 3. Google Tag Manager -->
+<script>
+  (function(w,d,s,l,i) {
+    w[l] = w[l] || [];
+
+    w[l].push({
+      'gtm.start': new Date().getTime(),
+      event: 'gtm.js'
+    });
+
+    var f = d.getElementsByTagName(s)[0];
+    var j = d.createElement(s);
+    var dl = l !== 'dataLayer' ? '&l=' + l : '';
+
+    j.async = true;
+    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+console.log("[COOKIE CONSENT] Loading GTM:", j.src);
+
+j.onload = function() {
+  console.log("[COOKIE CONSENT] GTM script loaded");
+};
+
+j.onerror = function() {
+  console.error("[COOKIE CONSENT] GTM script loading FAILED");
+};
+
+    f.parentNode.insertBefore(j, f);
+  })(window, document, 'script', 'dataLayer', '{{ c_data.google_tag | e }}');
+</script>
+<!-- SPLIT -->
+<button
+  id="cookie_consent_v2-entry"
+  class="cookie_consent_v2-button"
+  type="button"
+  aria-label="Cookie settings"
+  title="Cookie settings">
+  &#127850;
+</button>
+<!-- SPLIT -->
+<div
+  id="cookie_consent_v2-ask_table"
+  class="cookie_consent_v2"
+  role="dialog"
+  aria-labelledby="cookie_consent_v2-title"
+  aria-describedby="cookie_consent_v2-subtitle">
+
+  <div class="cookie_consent_v2-header">
+    <h2
+      id="cookie_consent_v2-title"
+      class="cookie_consent_v2-title">
+      {{ c_data.cookie_title }}
+    </h2>
+
+    <p
+      id="cookie_consent_v2-subtitle"
+      class="cookie_consent_v2-subtitle">
+      {{ c_data.cookie_subtitle }}
+    </p>
+  </div>
+
+  <div class="cookie_consent_v2-bar">
+
+    <div class="cookie_consent_v2-bar-right">
+      <button
+        id="cookie_consent_v2-reject_all"
+        class="cookie_consent_v2-btn cookie_consent_v2-btn--reject"
+        type="button">
+        {{ c_data.cookie_policy_deny_all }}
+      </button>
+
+      <button
+        id="cookie_consent_v2-accept_all"
+        class="cookie_consent_v2-btn cookie_consent_v2-btn--accept"
+        type="button">
+        {{ c_data.cookie_policy_apply_all }}
+      </button>
+    </div>
+
+    <div class="cookie_consent_v2-bar-left">
+      <button
+        id="cookie_consent_v2-customize"
+        class="cookie_consent_v2-btn cookie_consent_v2-btn--customize"
+        type="button">
+        {{ c_data.cookie_policy_setup }}
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Індивідуальні налаштування -->
+
+<div
+  id="cookie_consent_v2-customize_table"
+  class="cookie_consent_v2"
+  role="dialog"
+  aria-label="Налаштування cookie">
+
+  <div class="cookie_consent_v2-table">
+
+    <table class="cookie_consent_v2-table-inner">
+
+      <thead>
+        <tr>
+          <th>Категорія</th>
+          <th>Опис</th>
+          <th>Стан</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <!-- Necessary -->
+        <tr>
+          <td class="cookie_consent_v2-name">
+            {{ c_data.cookie_cat_1_name }}
+          </td>
+
+          <td class="cookie_consent_v2-desc">
+            {{ c_data.cookie_cat_1_desc }}
+          </td>
+
+          <td>
+            <label class="cookie_consent_v2-switch">
+              <input
+                class="cookie_consent_v2-input"
+                type="checkbox"
+                name="necessary"
+                id="cookie_consent_v2-input_necessary"
+                checked
+                disabled>
+
+              <span class="cookie_consent_v2-slider"></span>
+            </label>
+          </td>
+        </tr>
+
+        <!-- Preferences -->
+        <tr>
+          <td class="cookie_consent_v2-name">
+            {{ c_data.cookie_cat_2_name }}
+          </td>
+
+          <td class="cookie_consent_v2-desc">
+            {{ c_data.cookie_cat_2_desc }}
+          </td>
+
+          <td>
+            <label class="cookie_consent_v2-switch">
+              <input
+                class="cookie_consent_v2-input"
+                type="checkbox"
+                name="preferences"
+                id="cookie_consent_v2-input_preferences">
+
+              <span class="cookie_consent_v2-slider"></span>
+            </label>
+          </td>
+        </tr>
+
+        <!-- Statistics -->
+        <tr>
+          <td class="cookie_consent_v2-name">
+            {{ c_data.cookie_cat_3_name }}
+          </td>
+
+          <td class="cookie_consent_v2-desc">
+            {{ c_data.cookie_cat_3_desc }}
+          </td>
+
+          <td>
+            <label class="cookie_consent_v2-switch">
+              <input
+                class="cookie_consent_v2-input"
+                type="checkbox"
+                name="statistics"
+                id="cookie_consent_v2-input_statistics">
+
+              <span class="cookie_consent_v2-slider"></span>
+            </label>
+          </td>
+        </tr>
+
+        <!-- Marketing -->
+        <tr>
+          <td class="cookie_consent_v2-name">
+            {{ c_data.cookie_cat_4_name }}
+          </td>
+
+          <td class="cookie_consent_v2-desc">
+            {{ c_data.cookie_cat_4_desc }}
+          </td>
+
+          <td>
+            <label class="cookie_consent_v2-switch">
+              <input
+                class="cookie_consent_v2-input"
+                type="checkbox"
+                name="marketing"
+                id="cookie_consent_v2-input_marketing">
+
+              <span class="cookie_consent_v2-slider"></span>
+            </label>
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+
+    <div class="cookie_consent_v2-footer">
+
+      <a
+        class="cookie_consent_v2-btn cookie_consent_v2-link"
+        href="{{ c_data.cookie_policy_url | e }}">
+        Cookie Policy
+      </a>
+
+      <button
+        id="cookie_consent_v2-apply"
+        class="cookie_consent_v2-btn cookie_consent_v2-btn--save"
+        type="button">
+        {{ c_data.cookie_policy_apply }}
+      </button>
+
+    </div>
+  </div>
+</div>
+
+===== templates/common/top_panel_block.j2 =====
+<div class="site_top_panel_block-main">
+  <div class="site_top_panel_block-header">
+    <div class="site_top_panel_block-container">
+      <img src="{{ c_data.brand_logo }}" alt="{{ c_data.brand_name }}" width=50 height=40 class="site_top_panel_block-logo">
+      <span class="site_top_panel_block-ltext">{{ c_data.brand_name }} </span>
+    </div>
+    <div class="site_top_pannel_block-right_block">
+    {{ inline_blocks.cookie_consent_block_part2 | safe | indent }}
+      <div class="site_top_panel_block-switch">
+        <button class="site_top_panel_block-lbtn" type="button" aria-expanded="false">
+          <span class="site_top_panel_block-ficon">
+            <img src="{{ c_data.flag_current_src }}" alt="{{ c_data.seo_page_lang | upper }}" width="24" height="16">
+          </span>
+          <span class="site_top_panel_block-chevron">&#9662;</span>
+        </button>
+
+        <ul class="site_top_panel_block-lmenu">
+          <li>
+            <a href="{{ c_data.lang_ua_url }}">
+              <span class="site_top_panel_block-ficon">
+                <img src="{{ c_data.lang_ua_flag }}" alt="UA" width="24" height="16">
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="{{ c_data.lang_ru_url }}">
+              <span class="site_top_panel_block-ficon">
+                <img src="{{ c_data.lang_ru_flag }}" alt="RU" width="24" height="16">
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+{{ inline_blocks.cookie_consent_block_part3 | safe | indent }}
+
+===== templates/common/top_panel_block.css =====
+.site_top_panel_block-switch {
+  position: relative;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.site_top_panel_block-lmenu {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  background: var(--bg-surface);
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  list-style: none;
+  list-style-type: none;
+  margin: 0;
+  padding: 0.25rem 0;
+  min-width: max-content;
+  display: none;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.site_top_panel_block-lmenu.open {
+  display: block;
+}
+
+.site_top_panel_block-lmenu li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site_top_panel_block-lmenu li::marker {
+  content: none;
+}
+
+.site_top_panel_block-lmenu li:hover {
+  background: var(--bg-hover);
+}
+
+.site_top_panel_block-lmenu li a {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: 100%;
+  padding: 0.4rem 0.75rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.site_top_panel_block-main {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  max-width: 100%;
+}
+
+.site_top_pannel_block-right_block {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.site_top_panel_block-header {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+.site_top_panel_block-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.site_top_panel_block-logo {
+  flex-shrink: 0;
+}
+
+.site_top_panel_block-ltext {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 4.2vw, 1.6rem);
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.site_top_panel_block-switch {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.site_top_panel_block-lbtn {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: none;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  padding: 0.25rem 0.45rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.site_top_panel_block-ficon {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.site_top_panel_block-ficon img {
+  display: block;
+  max-width: none;
+}
+
+@media (max-width: 420px) {
+  .site_top_panel_block-logo {
+    height: 32px;
+  }
+
+  .cookie_consent_v2-button {
+    font-size: 18px;
+    padding-right: 4px;
+    margin-bottom: 0;
+  }
+}
+
+===== templates/common/hero1_block.j2 =====
+<div class="hero_block-main">
+  <h1 class="hero_block-lead">{{ c_data.hero1_title }}</h1>
+  <p class="hero_block-explanation">{{ c_data.hero1_subtitle }}</p>
+  <div class="hero_block-features">
+    <div class="hero_block-container">
+      <div class="hero_block-item">
+        <span class="hero_block-check">{{ c_data.hero1_feat_1_icon }}</span>
+        <span>{{ c_data.hero1_feat_1_text }}</span>
+      </div>
+      <div class="hero_block-item">
+        <span class="hero_block-check">{{ c_data.hero1_feat_2_icon }}</span>
+        <span>{{ c_data.hero1_feat_2_text }}</span>
+      </div>
+      <div class="hero_block-item">
+        <span class="hero_block-check">{{ c_data.hero1_feat_3_icon }}</span>
+        <span>{{ c_data.hero1_feat_3_text }}</span>
+      </div>
+      <div class="hero_block-item">
+        <span class="hero_block-check">{{ c_data.hero1_feat_4_icon }}</span>
+        <span>{{ c_data.hero1_feat_4_text }}</span>
+      </div>
+      <a href="{{ c_data.hero1_cta_href }}" class="hero_block-btn">{{ c_data.hero1_cta_text }}</a>
+    </div>
+  </div>
+</div>
+
+===== templates/common/cookie_consent_block.css =====
+/* Затемнення фону */
+body.cookie_consent_v2-active::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.48);
+  z-index: 10000;
+}
+/* Основне вікно */
+.cookie_consent_v2 {
+  display: none;
+
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: calc(100% - 32px);
+  max-width: 560px;
+  max-height: calc(100vh - 40px);
+  max-height: calc(100dvh - 40px);
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  margin: 0;
+  padding: 24px;
+
+  background: var(--bg-surface);
+  color: var(--text-main);
+
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+
+  font-family: system-ui, sans-serif;
+
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+
+  z-index: 10001;
+}
+
+.cookie_consent_v2.open,
+.cookie_consent_v2.is-visible {
+  display: block;
+}
+
+/* Кнопка відкриття налаштувань */
+.cookie_consent_v2-button {
+  font-size: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 36px;
+  min-height: 36px;
+
+  padding: 4px;
+  margin: 0;
+
+  background: none;
+  color: inherit;
+
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cookie_consent_v2-button:hover {
+  background: var(--bg-hover);
+}
+
+.cookie_consent_v2-button:focus-visible {
+  outline: 2px solid var(--info);
+  outline-offset: 3px;
+}
+
+/* Заголовок */
+.cookie_consent_v2-title {
+  margin: 0 0 12px;
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+/* Опис */
+.cookie_consent_v2-subtitle {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-soft);
+  margin: 0 0 14px;
+}
+
+/* Панель кнопок */
+.cookie_consent_v2-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  width: 100%;
+  padding-top: 10px;
+}
+
+.cookie_consent_v2-bar-right,
+.cookie_consent_v2-bar-left {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Загальний стиль кнопок */
+.cookie_consent_v2-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 42px;
+  padding: 10px 14px;
+
+  border-radius: 10px;
+  border: none;
+
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+
+  transition:
+    background 0.2s ease,
+    transform 0.15s ease,
+    opacity 0.2s ease;
+}
+
+.cookie_consent_v2-btn:hover {
+  transform: translateY(-1px);
+}
+
+.cookie_consent_v2-btn:active {
+  transform: translateY(0);
+}
+
+.cookie_consent_v2-btn:focus-visible {
+  outline: 2px solid var(--info);
+  outline-offset: 3px;
+}
+
+/* Прийняти */
+.cookie_consent_v2-btn--accept {
+  background: #5c9d6a;
+  color: #ffffff;
+}
+
+.cookie_consent_v2-btn--accept:hover {
+  background: #4d895a;
+}
+
+/* Відхилити */
+.cookie_consent_v2-btn--reject {
+  background: var(--danger);
+  color: #ffffff;
+}
+
+.cookie_consent_v2-btn--reject:hover {
+  opacity: 0.88;
+}
+
+/* Налаштувати */
+.cookie_consent_v2-btn--customize {
+  background: #5d6463;
+  color: #ffffff;
+}
+
+.cookie_consent_v2-btn--customize:hover {
+  background: #484e4d;
+}
+
+/* Зберегти */
+.cookie_consent_v2-btn--save {
+  background: #111111;
+  color: #ffffff;
+}
+
+.cookie_consent_v2-btn--save:hover {
+  background: #333333;
+}
+
+/* Посилання на політику */
+.cookie_consent_v2-link {
+  display: inline-flex;
+  align-items: center;
+
+  margin-left: auto;
+  font-size: 13px;
+  color: var(--info);
+  text-decoration: none;
+}
+
+.cookie_consent_v2-link:hover {
+  text-decoration: underline;
+}
+
+/* Таблиця налаштувань */
+.cookie_consent_v2-table {
+  width: 100%;
+}
+
+.cookie_consent_v2-table-inner {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.cookie_consent_v2-table-inner th {
+  text-align: left;
+  font-size: 12px;
+  color: var(--text-soft);
+  border-bottom: 1px solid var(--border-light);
+  padding: 10px 8px;
+}
+
+.cookie_consent_v2-table-inner td {
+  padding: 12px 8px;
+  font-size: 12px;
+  line-height: 1.45;
+  border-bottom: 1px solid var(--border-light);
+  vertical-align: middle;
+}
+
+.cookie_consent_v2-table-inner th:last-child,
+.cookie_consent_v2-table-inner td:last-child {
+  text-align: center;
+  width: 75px;
+}
+
+.cookie_consent_v2-name {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.cookie_consent_v2-desc {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+/* Перемикачі */
+.cookie_consent_v2-switch {
+  position: relative;
+  width: 42px;
+  height: 22px;
+  display: inline-block;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.cookie_consent_v2-input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.cookie_consent_v2-slider {
+  position: absolute;
+  inset: 0;
+
+  background: #cccccc;
+  border-radius: 999px;
+
+  transition: background 0.3s;
+}
+
+.cookie_consent_v2-slider::before {
+  content: "";
+
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  top: 2px;
+  left: 2px;
+
+  background: #ffffff;
+  border-radius: 50%;
+
+  transition: transform 0.3s;
+}
+
+.cookie_consent_v2-input:checked + .cookie_consent_v2-slider {
+  background: var(--info);
+}
+
+.cookie_consent_v2-input:checked + .cookie_consent_v2-slider::before {
+  transform: translateX(20px);
+}
+
+.cookie_consent_v2-input:focus-visible + .cookie_consent_v2-slider {
+  outline: 2px solid var(--info);
+  outline-offset: 3px;
+}
+
+.cookie_consent_v2-input:disabled + .cookie_consent_v2-slider {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Нижня панель */
+.cookie_consent_v2-footer {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Мобільні пристрої */
+@media (max-width: 480px) {
+  .cookie_consent_v2 {
+    width: calc(100% - 24px);
+    max-height: calc(100vh - 24px);
+    max-height: calc(100dvh - 24px);
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  .cookie_consent_v2-title {
+    font-size: 18px;
+  }
+
+  .cookie_consent_v2-subtitle {
+    font-size: 12px;
+  }
+
+  .cookie_consent_v2-bar {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .cookie_consent_v2-bar-right,
+  .cookie_consent_v2-bar-left {
+    width: 100%;
+  }
+
+  .cookie_consent_v2-bar-right {
+    flex-direction: column;
+  }
+
+  .cookie_consent_v2-btn {
+    width: 100%;
+  }
+
+  .cookie_consent_v2-table-inner th,
+  .cookie_consent_v2-table-inner td {
+    padding: 9px 5px;
+    font-size: 11px;
+  }
+
+  .cookie_consent_v2-table-inner th:last-child,
+  .cookie_consent_v2-table-inner td:last-child {
+    width: 60px;
+  }
+
+  .cookie_consent_v2-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cookie_consent_v2-link {
+    margin-left: 0;
+  }
+}
