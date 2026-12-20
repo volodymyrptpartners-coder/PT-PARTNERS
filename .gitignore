@@ -18,6 +18,9 @@ old_*
 # Ignore all realization files
 blocks/**/realization/*.json
 
+tree.txt
+bundle.txt
+
 # Allow defaults and tests
 !blocks/**/realization/default_*.json
 !blocks/**/realization/test_*.json

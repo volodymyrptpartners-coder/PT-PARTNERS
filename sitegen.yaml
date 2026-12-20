@@ -5,15 +5,8 @@ css_asset_path: "/assets/css/"
 minify: False
 auto_comments: True
 json_schema_disable: False
-
-
-
-templates:
-    - template_name: auto_registration
-      lang: ua
-
-    - template_name: auto_registration
-      lang: ru
+jinja2_strict: True
+seo_scanner_exclude: ['generation_artifacts/cookie_policy_ua.html','generation_artifacts/cookie_policy_ru.html']
 
 
 source_dir: "sources/"
@@ -21,16 +14,18 @@ site_url: "https://pt-partners-legal.com"
 data_config:
 
 
-    - data_path: data/tmp/_sites_/auto_registration_ua.json
-      template_name: auto_registration
+    - data_path: data/tmp/sites/auto_registration_ua.html.json
+      template_name: service_template
+      site_name: auto_registration_ua.html
       prefix: /sites/
       lang: ua
       version: 'xxxx'
 
 
 
-    - data_path: data/tmp/_sites_/auto_registration_ru.json
-      template_name: auto_registration
+    - data_path: data/tmp/sites/auto_registration_ru.html.json
+      template_name: service_template
+      site_name: auto_registration_ru.html
       prefix: /sites/
       lang: ru
       version: 'xxxx'

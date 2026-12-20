@@ -1,1 +1,0 @@
-../pages/section_hero3.js

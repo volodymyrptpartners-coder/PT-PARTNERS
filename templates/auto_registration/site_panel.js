@@ -1,1 +1,0 @@
-../site_panel/site_panel.js

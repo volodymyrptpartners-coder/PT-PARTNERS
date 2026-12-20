@@ -1,36 +1,55 @@
+from __future__ import annotations
 
 import json
 from pathlib import Path
 from jflat import flatten, unflatten
-from sitegen.core.config import Config
+import yaml
 
-config = Config().load_config()
 BASE_PATH = Path('.')
 
+
+
 class CompilerJson:
-    def __init__(self, config:Config)->None:
-        self.config = config
+    def __init__(self, config_file:str='sitegen.yaml')->None:
+        self.config_file = config_file
 
+    def setup(self)->CompilerJson:
+        config_path = Path(self.config_file)
+        raw_config_yaml = config_path.read_text(encoding="utf-8")
+        config = yaml.safe_load(raw_config_yaml)
+        self.data_config = config['data_config']
+        return self
 
-    def compile(self)->None:
-        for d_dict in self.config.data_config:
-            lang = d_dict['lang']
-            template_name = d_dict['template_name']
-            prefix = d_dict['prefix'].replace('/','_')
-
-            path_list:list[Path] = [
+    def _get_path_list(self, prefix:str, site_name:str, template_name:str, lang:str)->list[Path]:
+        return [
                 BASE_PATH / 'data' / 'common' / 'common.json',
                 BASE_PATH / 'data' / 'common' / f'default_{lang}.json',
-                BASE_PATH / 'data' / template_name / f'{template_name}.json',
-                BASE_PATH / 'data' / template_name / f'{template_name}_{lang}.json',
-                BASE_PATH / 'data' / 'prefix' / prefix /  'default.json',
-                BASE_PATH / 'data' / 'prefix' / prefix / f'{template_name}_{lang}.json',
+                BASE_PATH / 'data' / 'template' / f'{template_name}.json',
+                BASE_PATH / 'data' / 'template' / f'{template_name}_{lang}.json',
+                BASE_PATH / 'data' / 'template' / prefix / f"{ site_name }.json",
             ]
-            content = self._unite_jsons(path_list)
-            output_file = BASE_PATH / 'data' / 'tmp' / prefix / f'{template_name}_{lang}.json'
+
+    def _write_content(self,content:str, prefix:str, site_name:str)->None:
+            output_file = BASE_PATH / 'data' / 'tmp' / prefix / f"{ site_name }.json"
             output_file.parent.mkdir(exist_ok=True, parents=True)
             output_file.write_text(content, encoding='utf-8')
             print(f'Created {output_file!s} [OK]')
+
+
+
+    def compile(self)->None:
+        for config_item in self.data_config:
+            lang = config_item['lang']
+            template_name = config_item['template_name']
+            prefix =  config_item['prefix'].lstrip('/')
+            site_name = config_item['site_name'].lstrip('/')
+
+            path_list = self._get_path_list(template_name=template_name,lang=lang,prefix=prefix,site_name=site_name)
+
+            content = self._unite_jsons(path_list)
+            content = self._restore_from_flat(content)
+            self._write_content(content=content, prefix=prefix, site_name=site_name)
+
 
     def _unite_jsons(self, path_list: list[Path])->str:
         result = {}
@@ -52,15 +71,15 @@ class CompilerJson:
                 raise ValueError(f"Duplicate keys in {file_path.name}: {sorted(duplicates)}")
 
             result.update(data)
-        return self.restore_from_flat(json.dumps(result,indent=2, ensure_ascii=False))
+        return json.dumps(result,indent=2, ensure_ascii=False)
 
 
-    def make_json_flat(self, data:str)->str:
+    def _make_json_flat(self, data:str)->str:
         normal_data = json.loads(data)
         flat_data = flatten(normal_data)
         return json.dumps(flat_data,indent=2, ensure_ascii=False)
 
-    def restore_from_flat(self, data:str)-> str:
+    def _restore_from_flat(self, data:str)-> str:
         flat_data = json.loads(data)
         result = unflatten(flat_data)
         return json.dumps(result,indent=2, ensure_ascii=False)
@@ -68,5 +87,5 @@ class CompilerJson:
 
 
 if __name__ == "__main__":
-    c_json = CompilerJson(config)
+    c_json = CompilerJson().setup()
     c_json.compile()
