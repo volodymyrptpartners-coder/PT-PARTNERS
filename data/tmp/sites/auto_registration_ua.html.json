@@ -103,10 +103,6 @@
     }
   },
   "page": {
-    "background": {
-      "left": "/sources/background/webp/warsaw_light_theme.webp",
-      "right": "/sources/background/webp/car_light_theme.webp"
-    },
     "hero3": {
       "contacts": {
         "email": {
@@ -149,6 +145,39 @@
       "id": "contacts"
     },
     "hero2": {
+      "accordion": {
+        "office": {
+          "title": "Наш офіс у Польщі",
+          "name": "PT&PARTNERS",
+          "address": {
+            "label": "Адреса:",
+            "value": "ul. Raszynska 7 , 05-500 Piaseczno, Польща"
+          },
+          "note": "Прийом здійснюється за попереднім записом.",
+          "map": {
+            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+            "label": "Перевірити локацію в Google Maps"
+          },
+          "photos": [
+            {
+              "src": "/sources/office/webp/office_image.webp",
+              "alt": "Вхід до офісу PT&PARTNERS у Piaseczno"
+            },
+            {
+              "src": "/sources/office/webp/cup_with_logo.webp",
+              "alt": "Cups PT&PARTNERS"
+            },
+            {
+              "src": "/sources/office/webp/logo_from_google_maps.webp",
+              "alt": "Logo PT&PARTNERS"
+            },
+            {
+              "src": "/sources/office/webp/car_nomers.webp",
+              "alt": "car numbers and docs"
+            }
+          ]
+        }
+      },
       "title": "Що ми беремо на себе",
       "features": [
         {
@@ -177,8 +206,10 @@
           "type": "acc_service",
           "key": "service",
           "title": "Про послугу",
-          "lead": {"italic": "Реєстрація авто під ключ",
-            "text": " — це послуга, за якої ми беремо на себе весь процес оформлення автомобіля у Польщі."},
+          "lead": {
+            "italic": "Реєстрація авто під ключ",
+            "text": " — це послуга, за якої ми беремо на себе весь процес оформлення автомобіля у Польщі."
+          },
           "blocks": [
             {
               "type": "list",
@@ -306,6 +337,10 @@
         }
       ]
     },
+    "background": {
+      "left": "/sources/background/webp/warsaw_light_theme.webp",
+      "right": "/sources/background/webp/car_light_theme.webp"
+    },
     "hero1": {
       "title": "Супровід реєстрації авто у Польщі",
       "subtitle": "Повний супровід реєстрації автомобіля у Варшаві й околицях відповідно до законодавства Польщі.",
@@ -338,4 +373,3 @@
     "rights": "All rights reserved."
   }
 }
-

@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import sys
+import argparse
 import json
 from pathlib import Path
 from jflat import flatten, unflatten
@@ -64,7 +66,7 @@ class CompilerJson:
             raw_data = file_path.read_text(encoding="utf-8")
             data = json.loads(raw_data)
             if not isinstance(data, dict):
-                raise ValueError(f"{file_path.name} must contain a JSON object")
+                raise TypeError(f"{file_path.name} must contain a JSON object")
 
             duplicates = result.keys() & data.keys()
             if duplicates:
@@ -84,8 +86,42 @@ class CompilerJson:
         result = unflatten(flat_data)
         return json.dumps(result,indent=2, ensure_ascii=False)
 
-
-
-if __name__ == "__main__":
+def _compile(_:argparse.Namespace)->None:
     c_json = CompilerJson().setup()
     c_json.compile()
+
+def _convert(args:argparse.Namespace)->None:
+    c_json = CompilerJson().setup()
+    data_path = Path(args.input)
+    raw_data = data_path.read_text(encoding='utf-8')
+    if args.unflat:
+        print(c_json._restore_from_flat(data=raw_data))
+    else:
+        print(c_json._make_json_flat(data=raw_data))
+
+def build_parser()->argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(prog="compiler_json",description="Helps to manage JSON files.")
+
+    subparsers = parser.add_subparsers(dest="command", required=True)
+    p_compile = subparsers.add_parser("compile", help="Compile all JSON into one file.")
+    p_compile.set_defaults(func=_compile)
+
+    p_convert = subparsers.add_parser("convert", help="Convert JSON to flat or from flat")
+    p_convert.add_argument("--input", required=True, help="Path to input JSON file")
+    p_convert.add_argument("--unflat", action="store_true", help="Unflat input JSON file")
+    p_convert.set_defaults(func=_convert)
+
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    args.func(args)
+    return 0
+
+
+if __name__ == "__main__":  # pragma: no cover
+    raise SystemExit(main(sys.argv[1:]))
+
+

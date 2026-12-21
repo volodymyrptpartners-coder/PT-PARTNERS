@@ -1,0 +1,377 @@
+{
+  "seo": {
+    "open_graph": {
+      "image": "https://pt-partners-legal.com/sites/sources/logo/logo.jpg",
+      "locale": "uk_UA",
+      "url": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
+      "title": "Карта побиту CUKR у Польщі — PT&PARTNERS",
+      "description": "Супровід оформлення карти побиту CUKR для громадян України зі статусом PESEL UKR у Польщі."
+    },
+    "twitter": {
+      "image": "https://pt-partners-legal.com/sites/sources/logo/logo.jpg",
+      "title": "Карта побиту CUKR у Польщі",
+      "description": "Консультація, перевірка умов і документів та супровід оформлення карти побиту CUKR."
+    },
+    "favicons": {
+      "svg": "https://pt-partners-legal.com/sites/sources/logo/logo_vector.svg",
+      "png": {
+        "32": "https://pt-partners-legal.com/sites/sources/logo/logo_32x32.png",
+        "48": "https://pt-partners-legal.com/sites/sources/logo/logo_48x48.png",
+        "64": "https://pt-partners-legal.com/sites/sources/logo/logo_64x64.png",
+        "128": "https://pt-partners-legal.com/sites/sources/logo/logo_128x128.png",
+        "256": "https://pt-partners-legal.com/sites/sources/logo/logo_256x256.png"
+      },
+      "apple": {
+        "57": "https://pt-partners-legal.com/sites/sources/logo/logo_57x57.png",
+        "60": "https://pt-partners-legal.com/sites/sources/logo/logo_60x60.png"
+      }
+    },
+    "language": "uk",
+    "locale": "uk_UA",
+    "canonical": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
+    "meta": {
+      "title": "Карта побиту CUKR у Польщі",
+      "description": "Допомога з оформленням карти побиту CUKR: перевірка права на подання, підготовка даних і супровід заяви."
+    },
+    "alternate_languages": {
+      "uk": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
+      "ru": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ru.html"
+    }
+  },
+  "site_panel": {
+    "brand": {
+      "name": "PT&PARTNERS",
+      "logo": "/sources/logo/logo_vector.svg"
+    },
+    "localization": {
+      "default_language": "uk",
+      "languages": {
+        "uk": {
+          "name": "Українська",
+          "flag": "/sources/flags/ua-flag.svg",
+          "url": "/sites/karta_pobytu_CUKR_ua.html"
+        },
+        "ru": {
+          "name": "Русский",
+          "flag": "/sources/flags/ru-flag.svg",
+          "url": "/sites/karta_pobytu_CUKR_ru.html"
+        }
+      },
+      "current_language": "uk"
+    },
+    "integrations": {
+      "google_tag_manager": "GTM-52ZTKSGM"
+    },
+    "cookie_consent": {
+      "title": "Ця веб-сторінка використовує файли cookie.",
+      "description": "Ми використовуємо файли cookie для персоналізації контенту та реклами, інтеграції функцій соціальних мереж та аналізу нашого трафіку. Ми також ділимося інформацією про те, як ви використовуєте наш сайт, з нашими партнерами з соціальних мереж, реклами та аналітики. Вони можуть поєднувати її з іншою інформацією, яку ви їм надали або яку вони зібрали під час використання вами їхніх послуг.",
+      "policy": {
+        "url": "/cookie_policy_ua.html"
+      },
+      "actions": {
+        "apply": "Застосувати",
+        "accept_all": "Прийняти все",
+        "deny_all": "Відхилити все",
+        "configure": "Налаштувати"
+      },
+      "categories": [
+        {
+          "id": "necessary",
+          "name": "Необхідні",
+          "description": "Важливо для функціонування сайту. Завжди активний.",
+          "required": true
+        },
+        {
+          "id": "preferences",
+          "name": "Налаштування",
+          "description": "Зберігає вибір користувача (мова, валюта тощо).",
+          "required": false
+        },
+        {
+          "id": "statistics",
+          "name": "Статистика",
+          "description": "Аналітика та вимірювання (зіставляється з analytics_storage).",
+          "required": false
+        },
+        {
+          "id": "marketing",
+          "name": "Маркетинг",
+          "description": "Реклама та відстеження (відповідає ad_storage, ad_user_data, ad_personalization).",
+          "required": false
+        }
+      ]
+    }
+  },
+  "page": {
+    "hero3": {
+      "contacts": {
+        "email": {
+          "value": "volodymyrptpartners@gmail.com",
+          "copy": "volodymyrptpartners@gmail.com",
+          "label": "Написати листа",
+          "href": "mailto:volodymyrptpartners@gmail.com?subject=Карта%20побиту%20CUKR&body=Привіт,"
+        },
+        "phone": {
+          "value": "+48 512 354 436",
+          "href": "tel:+48512354436",
+          "copy": "tel:+48512354436",
+          "label": "Зателефонувати"
+        },
+        "telegram": {
+          "value": "@VolodymyrPtPartners",
+          "href": "https://t.me/VolodymyrPtPartners",
+          "copy": "@VolodymyrPtPartners",
+          "label": "Відкрити в Telegram"
+        },
+        "whatsapp": {
+          "value": "+48 512 354 436",
+          "href": "https://wa.me/48512354436",
+          "copy": "https://wa.me/48512354436",
+          "label": "Написати в WhatsApp"
+        },
+        "location": {
+          "value": "PT&PARTNERS",
+          "href": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+          "copy": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+          "label": "Відкрити в Google Maps"
+        }
+      },
+      "floating_actions": {
+        "telegram": "https://t.me/VolodymyrPtPartners",
+        "phone": "tel:+48512354436"
+      },
+      "title": "Замовити",
+      "subtitle": "Зв’яжіться з нами через Telegram або зателефонуйте для швидкої консультації.",
+      "id": "contacts"
+    },
+    "hero2": {
+      "accordion": {
+        "office": {
+          "title": "Наш офіс у Польщі",
+          "name": "PT&PARTNERS",
+          "address": {
+            "label": "Адреса:",
+            "value": "ul. Raszynska 7 , 05-500 Piaseczno, Польща"
+          },
+          "note": "Прийом здійснюється за попереднім записом.",
+          "map": {
+            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+            "label": "Перевірити локацію в Google Maps"
+          },
+          "photos": [
+            {
+              "src": "/sources/office/webp/office_image.webp",
+              "alt": "Вхід до офісу PT&PARTNERS у Piaseczno"
+            },
+            {
+              "src": "/sources/office/webp/cup_with_logo.webp",
+              "alt": "Cups PT&PARTNERS"
+            },
+            {
+              "src": "/sources/office/webp/logo_from_google_maps.webp",
+              "alt": "Logo PT&PARTNERS"
+            },
+            {
+              "src": "/sources/office/webp/car_nomers.webp",
+              "alt": "car numbers and docs"
+            }
+          ]
+        }
+      },
+      "title": "Оформлення карти побиту CUKR",
+      "features": [
+        {
+          "icon": "🔎",
+          "text": "Перевірка права на отримання карти CUKR"
+        },
+        {
+          "icon": "📋",
+          "text": "Підготовка та перевірка документів"
+        },
+        {
+          "icon": "💻",
+          "text": "Супровід електронної заяви через MOS"
+        },
+        {
+          "icon": "🤝",
+          "text": "Консультаційна підтримка на етапах оформлення"
+        }
+      ],
+      "sections": [
+        {
+          "type": "acc_service",
+          "key": "cukr_info",
+          "title": "Що таке карта побиту CUKR?",
+          "lead": {
+            "italic": "Карта побиту CUKR",
+            "text": " — посвідка на тимчасове проживання в Польщі, що видається на спеціальних умовах особам, які користуються тимчасовим захистом та відповідають встановленим критеріям."
+          },
+          "blocks": [
+            {
+              "type": "heading",
+              "title": "Що дає карта CUKR?",
+              "sentences": [
+                "Дозвіл на тимчасове проживання в Польщі строком на 3 роки.",
+                "Доступ до ринку праці без додаткового дозволу та без повідомлення роботодавцем про працевлаштування.",
+                "Можливість вести підприємницьку діяльність на умовах, передбачених для власників дозволу на тимчасове проживання.",
+                "Подорожі Шенгенською зоною до 90 днів протягом кожного 180-денного періоду за наявності чинного проїзного документа.",
+                "Період проживання за CUKR зараховується до строку для отримання дозволу довгострокового резидента ЄС."
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Основні критерії (потрібно перевірити індивідуально)",
+              "sentences": [
+                "Чинний PESEL зі статусом UKR на дату подання заяви.",
+                "Чинний статус UKR на контрольну дату 4 червня 2025 року.",
+                "Чинний PESEL UKR на день видачі карти воєводою.",
+                "Безперервне користування статусом UKR щонайменше 365 днів.",
+                "Для окремих категорій дітей діють спеціальні умови."
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "Важливо",
+              "sentences": [
+                "Після отримання карти CUKR статус UKR змінюється на CUKR, а права, пов’язані з тимчасовим захистом, можуть припинитися.",
+                "Офіційне подання здійснюється електронно через MOS. Перевірте актуальні правила та доступність процедури перед поданням."
+              ]
+            },
+            {
+              "type": "heading",
+              "title": "Державні платежі",
+              "text": "За офіційною інформацією, державні платежі складають 340 zł за надання дозволу та 100 zł за виготовлення карти. Це не включає можливу оплату послуг супроводу."
+            }
+          ]
+        },
+        {
+          "type": "acc_process",
+          "key": "process",
+          "title": "Як проходить супровід",
+          "steps": [
+            {
+              "icon": "●",
+              "title": "1. Консультація та аналіз ситуації",
+              "time": "Індивідуально",
+              "description": [
+                "З’ясовуємо вашу ситуацію та історію статусу UKR.",
+                "Перевіряємо попередню відповідність критеріям CUKR.",
+                "Пояснюємо подальші кроки та можливі нюанси."
+              ]
+            },
+            {
+              "icon": "▲",
+              "title": "2. Перевірка документів і даних",
+              "time": "Після отримання даних",
+              "description": [
+                "Перевіряємо надану інформацію та документи.",
+                "Формуємо список відсутніх або необхідних уточнень.",
+                "Допомагаємо підготувати дані для електронної заяви."
+              ]
+            },
+            {
+              "icon": "■",
+              "title": "3. Подання заяви через MOS",
+              "time": "За готовністю заяви",
+              "description": [
+                "Надаємо супровід при заповненні електронної заяви.",
+                "Допомагаємо перевірити інформацію та додатки перед відправленням.",
+                "Заявник використовує власний доступ і підписує заяву самостійно."
+              ]
+            },
+            {
+              "icon": "★",
+              "title": "4. Подальший супровід",
+              "time": "До наступного етапу справи",
+              "description": [
+                "Пояснюємо отримані повідомлення та наступні дії.",
+                "Нагадуємо про важливість відстеження статусу справи.",
+                "Отримання рішення та карти залежить від компетентного органу."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "acc_team",
+          "key": "team",
+          "title": "Наша команда",
+          "members": [
+            {
+              "name": "Володимир",
+              "photo": "/sources/team/webp/volodymyr.webp",
+              "role": "Консультаційний супровід оформлення карти CUKR",
+              "description": "Допомагає розібратися з умовами процедури, перевіркою документів і послідовністю дій під час оформлення."
+            }
+          ]
+        },
+        {
+          "type": "acc_office",
+          "key": "office",
+          "title": "Наш офіс у Польщі",
+          "name": "PT&PARTNERS",
+          "address": {
+            "label": "Адреса:",
+            "value": "ul. Raszynska 7 , 05-500 Piaseczno, Польща"
+          },
+          "note": "Прийом здійснюється за попереднім записом.",
+          "map": {
+            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+            "label": "Перевірити локацію в Google Maps"
+          },
+          "photos": [
+            {
+              "src": "/sources/office/webp/office_image.webp",
+              "alt": "Вхід до офісу PT&PARTNERS у Piaseczno"
+            },
+            {
+              "src": "/sources/office/webp/cup_with_logo.webp",
+              "alt": "Cups PT&PARTNERS"
+            },
+            {
+              "src": "/sources/office/webp/logo_from_google_maps.webp",
+              "alt": "Logo PT&PARTNERS"
+            },
+            {
+              "src": "/sources/office/webp/car_nomers.webp",
+              "alt": "car numbers and docs"
+            }
+          ]
+        }
+      ]
+    },
+    "background": {
+      "left": "/sources/background/webp/warsaw_light_theme.webp",
+      "right": "/sources/background/webp/documents.webp"
+    },
+    "hero1": {
+      "title": "Карта побиту CUKR у Польщі",
+      "subtitle": "Супровід оформлення карти побиту CUKR для громадян України, які користуються тимчасовим захистом і мають статус PESEL UKR.",
+      "features": [
+        {
+          "icon": "🛂",
+          "text": "Перевірка відповідності умовам отримання CUKR"
+        },
+        {
+          "icon": "📑",
+          "text": "Допомога з підготовкою даних та документів"
+        },
+        {
+          "icon": "💻",
+          "text": "Супровід подання заяви через систему MOS"
+        },
+        {
+          "icon": "🗓️",
+          "text": "Карта на 3 роки за умови позитивного рішення"
+        }
+      ],
+      "cta": {
+        "text": "Отримати консультацію",
+        "href": "#contacts"
+      }
+    }
+  },
+  "footer": {
+    "brand": "PT&PARTNERS",
+    "rights": "All rights reserved."
+  }
+}

@@ -3,37 +3,49 @@
 {% macro render_acc_service(section, key="service") %}
   {% call render_accordion_item(key, section.title, "acc-" ~ key ~ "-content") %}
     <div class="acc-service">
-      <p class="acc-service__lead">
-        <em>{{ section.lead.italic }}</em> {{ section.lead.text }}
-      </p>
+      <div class="acc-service__lead">
+        <p><em>{{ section.lead.italic }}</em> {{ section.lead.text }}</p>
+      </div>
 
-      {% for block in section.blocks %}
-        {% if block.type == "list" %}
-          <h3>{{ block.title }}</h3>
-          <ul>
-            {% for entry in block.sentences %}
-              <li>{{ entry }}</li>
-            {% endfor %}
-          </ul>
-        {% elif block.type == "text" %}
-          <p>{{ block.text }}</p>
-        {% elif block.type == "notice" %}
-          <h3>{{ block.title }}</h3>
-          {% for entry in block.sentences %}
-            <p>{{ entry }}</p>
-          {% endfor %}
-        {% elif block.type == "heading" %}
-          <h3>{{ block.title }}</h3>
-          {% if block.has_attr("text") %}
-          <p>{{ block.text }}</p>
+      <div class="acc-service__body">
+        {% for block in section.blocks %}
+          {% if block.type == "heading" %}
+            <section class="acc-service__section">
+              <h3 class="acc-service__heading">{{ block.title }}</h3>
+              {% if block.has_attr("text") %}
+                <p class="acc-service__text">{{ block.text }}</p>
+              {% endif %}
+              {% if block.has_attr("sentences") %}
+                {% for entry in block.sentences %}
+                  <p class="acc-service__text">{{ entry }}</p>
+                {% endfor %}
+              {% endif %}
+            </section>
+          {% elif block.type == "list" %}
+            <section class="acc-service__section">
+              {% if block.has_attr("title") %}
+                <h3 class="acc-service__heading">{{ block.title }}</h3>
+              {% endif %}
+              <ul class="acc-service__list">
+                {% for entry in block.sentences %}
+                  <li>{{ entry }}</li>
+                {% endfor %}
+              </ul>
+            </section>
+          {% elif block.type == "notice" %}
+            <aside class="acc-service__notice">
+              {% if block.has_attr("title") %}
+                <h3 class="acc-service__heading">{{ block.title }}</h3>
+              {% endif %}
+              {% for entry in block.sentences %}
+                <p class="acc-service__text">{{ entry }}</p>
+              {% endfor %}
+            </aside>
+          {% elif block.type == "text" %}
+            <p class="acc-service__text">{{ block.text }}</p>
           {% endif %}
-          {% if block.has_attr("sentences") %}
-            {% for entry in block.sentences %}
-                <p>{{ entry }}</p>
-            {% endfor %}
-          {% endif %}
-        {% endif %}
-      {% endfor %}
+        {% endfor %}
+      </div>
     </div>
   {% endcall %}
 {% endmacro %}

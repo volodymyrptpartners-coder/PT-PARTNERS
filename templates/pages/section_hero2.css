@@ -93,7 +93,7 @@
 }
 
 .acc__content h3 {
-  margin: 1.4em 0 0.6em;
+  margin: 0.4em 0 0.6em;
   font-size: 1.2rem;
   font-weight: 600;
   color: var(--accent);
@@ -139,6 +139,67 @@
   font-style: italic;
   font-size: 20px;
 }
+.acc-service {
+  max-width: 68ch;
+  color: var(--text-body, inherit);
+}
+
+.acc-service__lead {
+  margin: 0 0 1.25rem;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+  line-height: 1.6;
+}
+
+.acc-service__lead p {
+  margin: 0;
+}
+
+.acc-service__lead em {
+  font-style: italic;
+}
+
+.acc-service__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.acc-service__heading {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.acc-service__text {
+  margin: 0 0 0.55rem;
+  line-height: 1.65;
+}
+
+.acc-service__text:last-child {
+  margin-bottom: 0;
+}
+
+.acc-service__list {
+  margin: 0;
+  padding-left: 1.25rem;
+  line-height: 1.65;
+}
+
+.acc-service__list li + li {
+  margin-top: 0.35rem;
+}
+
+.acc-service__notice {
+  padding: 0.85rem 1rem;
+  border: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+  border-radius: 8px;
+}
+
+
+
 
 /* Process */
 .acc-process {
