@@ -6,7 +6,7 @@ minify: True
 auto_comments: True
 json_schema_disable: False
 jinja2_strict: True
-seo_scanner_exclude: ['generation_artifacts/cookie_policy_ua.html','generation_artifacts/cookie_policy_ru.html']
+seo_scanner_exclude: ['generation_artifacts/index.html','generation_artifacts/404.html']
 
 
 source_dir: "sources/"

@@ -23,16 +23,14 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.8"
+          python-version: "3.13"
 
-      - name: Install Poetry
+      - name: Install Packages
         run: |
           python -m pip install --upgrade pip
-          pip install poetry
+          pip install 'git+https://github.com/su115/sitegen.git#main'
+          pip install jflat pyyaml
 
-      - name: Configure Poetry
-        run: |
-          poetry config virtualenvs.create true
 
       - name: Install dependencies
         run: |
@@ -40,20 +38,23 @@ jobs:
 
       - name: Generate website
         run: |
-          poetry run sitegen regenerate
+          mkdir generation_artifacts/
+          mv source/ generation_artifacts/ 
+          python3 compile_json.py compile
+          sitegen regenerate
+          python3 entry_point2.py  
 
-      - name: Commit generated files
+      - name: Upload generation_artifacts to Cloudflare R2
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_URL }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET_NAME }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m pip install --upgrade awscli
+          aws s3 sync generation_artifacts/ "s3://${R2_BUCKET}/" \
+            --endpoint-url "${R2_ENDPOINT}" \
+            --no-follow-symlinks \
+            --delete
 
-          git add .
-
-          if git diff --cached --quiet; then
-            echo "No changes."
-            exit 0
-          fi
-
-          git commit -m "[AUTO] Regenerated website"
-
-          git push
