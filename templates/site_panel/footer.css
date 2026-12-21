@@ -1,8 +1,8 @@
-  
-.site_footer_block-main {
-  background: var(--bg-surface);
-  text-align: center;
+.site-footer {
+  background: var(--bg-surface, #fff);
+  border-top: 1px solid var(--border-subtle, #ddd);
   padding: 20px;
   font-size: 14px;
-  border-top: 1px solid var(--border-subtle);
-} 
+  text-align: center;
+}
+

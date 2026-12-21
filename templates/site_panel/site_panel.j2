@@ -1,57 +1,24 @@
-<div class="site_top_panel_block-main">
-  <div class="site_top_panel_block-header">
-    <div class="site_top_panel_block-container">
-      <img
-        src="{{ c_data.site_panel.brand.logo | e }}"
-        alt="{{ c_data.site_panel.brand.name | e }}"
-        width=50
-        height=40
-        class="site_top_panel_block-logo">
-
-      <span class="site_top_panel_block-ltext">
-        {{ c_data.site_panel.brand.name }}
-      </span>
+<div class="site-panel">
+  <div class="site-panel__header">
+    <div class="site-panel__brand">
+      <img src="{{ c_data.site_panel.brand.logo | e }}" alt="{{ c_data.site_panel.brand.name | e }}" width="50" height="40" class="site-panel__logo">
+      <span class="site-panel__title">{{ c_data.site_panel.brand.name | e }}</span>
     </div>
-
-    <div class="site_top_pannel_block-right_block">
+    <div class="site-panel__actions">
       {{ inline_blocks.cookie_consent_part2 | safe | indent }}
-
-      <div class="site_top_panel_block-switch">
-        <button
-          class="site_top_panel_block-lbtn"
-          type="button"
-          aria-expanded="false">
-
-          <span class="site_top_panel_block-ficon">
-            <img
-              src="{{ c_data.site_panel.localization.languages[c_data.site_panel.localization.current_language].flag | e }}"
-              alt="{{ c_data.site_panel.localization.current_language | upper }}"
-              width="24"
-              height="16">
-          </span>
-
-          <span class="site_top_panel_block-chevron">&#9662;</span>
+      <div class="lang-switch">
+        <button class="lang-switch__btn" type="button" aria-expanded="false">
+          <img src="{{ c_data.site_panel.localization.languages[c_data.site_panel.localization.current_language].flag | e }}" alt="{{ c_data.site_panel.localization.current_language | upper }}" width="24" height="16">
+          <span>&#9662;</span>
         </button>
-
-        <ul class="site_top_panel_block-lmenu">
-          {% for language_code, language in c_data.site_panel.localization.languages.items() %}
-          <li>
-            <a href="{{ language.url | e }}">
-              <span class="site_top_panel_block-ficon">
-                <img
-                  src="{{ language.flag | e }}"
-                  alt="{{ language_code | upper }}"
-                  width="24"
-                  height="16">
-              </span>
-            </a>
-          </li>
+        <ul class="lang-switch__menu">
+          {% for code, lang in c_data.site_panel.localization.languages.items() %}
+            <li><a href="{{ lang.url | e }}"><img src="{{ lang.flag | e }}" alt="{{ code | upper }}" width="24" height="16"></a></li>
           {% endfor %}
         </ul>
       </div>
     </div>
   </div>
 </div>
-
 {{ inline_blocks.cookie_consent_part3 | safe | indent }}
 

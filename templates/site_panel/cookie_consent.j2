@@ -1,132 +1,115 @@
 <!-- 1. Ініціалізація dataLayer та gtag -->
 <script>
   window.dataLayer = window.dataLayer || [];
-
-  window.gtag = window.gtag || function() {
+  window.gtag = window.gtag || function () {
     window.dataLayer.push(arguments);
   };
-console.log("[COOKIE CONSENT] dataLayer initialized");
-console.log("[COOKIE CONSENT] gtag initialized");
 </script>
 
 <!-- 2. Google Consent Mode v2: початкові налаштування -->
 <script>
-  window.gtag('consent', 'default', {
-    analytics_storage: 'denied',
-    ad_storage: 'denied',
-    ad_user_data: 'denied',
-    ad_personalization: 'denied',
-    functionality_storage: 'denied',
-    personalization_storage: 'denied',
-    security_storage: 'granted',
+  window.gtag("consent", "default", {
+    analytics_storage: "denied",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    functionality_storage: "denied",
+    personalization_storage: "denied",
+    security_storage: "granted",
     wait_for_update: 500
   });
-console.log("[COOKIE CONSENT] Default consent configured");
 </script>
 
 <!-- 3. Google Tag Manager -->
+{% set gtm_id = c_data.site_panel.integrations.google_tag_manager | e %}
+{% if gtm_id %}
 <script>
-  (function(w,d,s,l,i) {
+  (function (w, d, s, l, i) {
     w[l] = w[l] || [];
-
-    w[l].push({
-      'gtm.start': new Date().getTime(),
-      event: 'gtm.js'
-    });
+    w[l].push({ "gtm.start": Date.now(), event: "gtm.js" });
 
     var f = d.getElementsByTagName(s)[0];
     var j = d.createElement(s);
-    var dl = l !== 'dataLayer' ? '&l=' + l : '';
+    var dl = l !== "dataLayer" ? "&l=" + l : "";
 
     j.async = true;
-    j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-console.log("[COOKIE CONSENT] Loading GTM:", j.src);
-
-j.onload = function() {
-  console.log("[COOKIE CONSENT] GTM script loaded");
-};
-
-j.onerror = function() {
-  console.error("[COOKIE CONSENT] GTM script loading FAILED");
-};
-
+    j.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(i) + dl;
     f.parentNode.insertBefore(j, f);
-  })(window, document, 'script', 'dataLayer', '{{ c_data.site_panel.integrations.google_tag_manager | e }}');
+  })(window, document, "script", "dataLayer", "{{ gtm_id }}");
 </script>
+{% endif %}
 <!-- SPLIT -->
 <button
   id="cookie_consent_v2-entry"
-  class="cookie_consent_v2-button"
+  class="cc-trigger"
   type="button"
   aria-label="Cookie settings"
   title="Cookie settings">
   &#127850;
 </button>
 <!-- SPLIT -->
+<div id="cc-backdrop" class="cc-backdrop" hidden></div>
+
 <div
   id="cookie_consent_v2-ask_table"
-  class="cookie_consent_v2"
+  class="cc-dialog"
   role="dialog"
-  aria-labelledby="cookie_consent_v2-title"
-  aria-describedby="cookie_consent_v2-subtitle">
+  aria-modal="true"
+  aria-labelledby="cc-ask-title"
+  aria-describedby="cc-ask-subtitle">
 
-  <div class="cookie_consent_v2-header">
-    <h2
-      id="cookie_consent_v2-title"
-      class="cookie_consent_v2-title">
+  <div class="cc-header">
+    <h2 id="cc-ask-title" class="cc-title">
       {{ c_data.site_panel.cookie_consent.title }}
     </h2>
 
-    <p
-      id="cookie_consent_v2-subtitle"
-      class="cookie_consent_v2-subtitle">
+    <p id="cc-ask-subtitle" class="cc-subtitle">
       {{ c_data.site_panel.cookie_consent.description }}
     </p>
   </div>
 
-  <div class="cookie_consent_v2-bar">
-
-    <div class="cookie_consent_v2-bar-right">
+  <div class="cc-actions">
+    <div class="cc-actions__group">
       <button
         id="cookie_consent_v2-reject_all"
-        class="cookie_consent_v2-btn cookie_consent_v2-btn--reject"
+        class="cc-btn cc-btn--reject"
         type="button">
         {{ c_data.site_panel.cookie_consent.actions.deny_all }}
       </button>
 
       <button
         id="cookie_consent_v2-accept_all"
-        class="cookie_consent_v2-btn cookie_consent_v2-btn--accept"
+        class="cc-btn cc-btn--accept"
         type="button">
         {{ c_data.site_panel.cookie_consent.actions.accept_all }}
       </button>
     </div>
 
-    <div class="cookie_consent_v2-bar-left">
+    <div class="cc-actions__group">
       <button
         id="cookie_consent_v2-customize"
-        class="cookie_consent_v2-btn cookie_consent_v2-btn--customize"
+        class="cc-btn cc-btn--customize"
         type="button">
         {{ c_data.site_panel.cookie_consent.actions.configure }}
       </button>
     </div>
-
   </div>
 </div>
 
-
 <!-- Індивідуальні налаштування -->
-
 <div
   id="cookie_consent_v2-customize_table"
-  class="cookie_consent_v2"
+  class="cc-dialog"
   role="dialog"
-  aria-label="Налаштування cookie">
+  aria-modal="true"
+  aria-labelledby="cc-customize-title">
 
-  <div class="cookie_consent_v2-table">
+  <h2 id="cc-customize-title" class="cc-title">
+    Налаштування cookie
+  </h2>
 
-    <table class="cookie_consent_v2-table-inner">
-
+  <div class="cc-table-wrap">
+    <table class="cc-table">
       <thead>
         <tr>
           <th>Категорія</th>
@@ -136,50 +119,39 @@ j.onerror = function() {
       </thead>
 
       <tbody>
-
         {% for category in c_data.site_panel.cookie_consent.categories %}
         <tr>
-          <td class="cookie_consent_v2-name">
-            {{ category.name }}
-          </td>
-
-          <td class="cookie_consent_v2-desc">
-            {{ category.description }}
-          </td>
-
+          <td class="cc-category-name">{{ category.name }}</td>
+          <td class="cc-category-desc">{{ category.description }}</td>
           <td>
-            <label class="cookie_consent_v2-switch">
+            <label class="cc-switch">
               <input
-                class="cookie_consent_v2-input"
+                class="cc-switch__input"
                 type="checkbox"
                 name="{{ category.id | e }}"
                 id="cookie_consent_v2-input_{{ category.id | e }}"
                 {% if category.required %}checked disabled{% endif %}>
-
-              <span class="cookie_consent_v2-slider"></span>
+              <span class="cc-switch__slider"></span>
             </label>
           </td>
         </tr>
         {% endfor %}
-
       </tbody>
     </table>
 
-    <div class="cookie_consent_v2-footer">
-
+    <div class="cc-footer">
       <a
-        class="cookie_consent_v2-btn cookie_consent_v2-link"
+        class="cc-btn cc-link"
         href="{{ c_data.site_panel.cookie_consent.policy.url | e }}">
         Cookie Policy
       </a>
 
       <button
         id="cookie_consent_v2-apply"
-        class="cookie_consent_v2-btn cookie_consent_v2-btn--save"
+        class="cc-btn cc-btn--save"
         type="button">
         {{ c_data.site_panel.cookie_consent.actions.apply }}
       </button>
-
     </div>
   </div>
 </div>

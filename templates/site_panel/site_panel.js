@@ -1,20 +1,27 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const langSwitch = document.querySelector(".site_top_panel_block-switch");
-  const langBtn = langSwitch ? langSwitch.querySelector(".site_top_panel_block-lbtn") : null;
-  const langMenu = langSwitch ? langSwitch.querySelector(".site_top_panel_block-lmenu") : null;
+  const box = document.querySelector(".lang-switch");
+  if (!box) return;
+  const btn = box.querySelector(".lang-switch__btn");
+  const menu = box.querySelector(".lang-switch__menu");
+  if (!btn || !menu) return;
 
-  if (!langSwitch || !langBtn || !langMenu) return;
+  const close = () => {
+    menu.classList.remove("open");
+    btn.setAttribute("aria-expanded", "false");
+  };
 
-  langBtn.addEventListener("click", (e) => {
+  btn.addEventListener("click", (e) => {
     e.stopPropagation();
-    const isOpen = langMenu.classList.toggle("open");
-    langBtn.setAttribute("aria-expanded", String(isOpen));
+    const open = menu.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
   });
 
   document.addEventListener("click", (e) => {
-    if (!langSwitch.contains(e.target)) {
-      langMenu.classList.remove("open");
-      langBtn.setAttribute("aria-expanded", "false");
-    }
+    if (!box.contains(e.target)) close();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") close();
   });
 });
+

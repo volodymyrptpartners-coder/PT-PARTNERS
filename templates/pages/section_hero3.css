@@ -1,101 +1,96 @@
-.hero_txt1_block-main {
+.hero-intro {
   padding: 2rem 1rem;
-  text-align: justify;
 }
 
-.hero_txt1_block-lead {
+.hero-intro__title {
+  margin: 20px 0 0;
   font-size: clamp(2rem, 5vw, 2.75rem);
   font-weight: 700;
-  margin-top: 20px;
   line-height: 1.2;
 }
 
-.hero_txt1_block-text {
-  margin-top: 1rem;
+.hero-intro__subtitle {
+  margin: 1rem 0 0;
+  padding: 0 0.5rem;
   font-size: clamp(1rem, 2.5vw, 1.25rem);
   line-height: 1.6;
-  color: var(--text-muted);
-  padding: 0 0.5rem;
+  color: var(--text-muted, inherit);
 }
 
-.contacts_block-section {
+.contacts {
   margin-bottom: 60px;
   padding: 0 20px;
   text-align: center;
 }
 
-.contacts_block-grid {
+.contacts__grid {
   display: grid;
   gap: 20px;
 }
 
-.contacts_block-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-light);
-  border-radius: 16px;
-  padding: 20px;
+.contacts__card {
+  position: relative;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  padding: 20px;
+  background: var(--bg-surface, #fff);
+  border: 1px solid var(--border-light, #e5e7eb);
+  border-radius: 16px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
   cursor: pointer;
-  position: relative;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.contacts_block-card:hover {
+.contacts__card:hover {
   transform: translateY(-3px);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
 }
 
-.contacts_block-icon {
-  font-size: 1.8rem;
-  margin-right: 16px;
+.contacts__icon {
   flex-shrink: 0;
+  margin-right: 16px;
+  font-size: 1.8rem;
 }
 
-.contacts_block-icon .icon {
+.contacts__icon .icon {
+  display: block;
   object-fit: contain;
 }
 
-.contacts_block-info {
-  text-align: left;
+.contacts__info {
   flex: 1;
+  text-align: left;
 }
 
-.contacts_block-text {
+.contacts__value {
   display: block;
-  font-size: 1.1rem;
   margin-bottom: 4px;
-  color: var(--text-body);
+  font-size: 1.1rem;
+  color: var(--text-body, inherit);
 }
 
-.contacts_block-link {
+.contacts__link {
   font-size: 0.9rem;
-  color: var(--accent);
   font-weight: 500;
+  color: var(--accent);
   text-decoration: none;
 }
 
-.contacts_block-link:hover {
+.contacts__link:hover {
   text-decoration: underline;
 }
 
-.contacts_block-card {
-  overflow: hidden;
-}
-
-.contacts_block-checkmark {
+.contacts__check {
+  flex-shrink: 0;
   color: var(--accent);
   font-size: 1.5rem;
   opacity: 0;
-  transition: opacity 0.3s;
-  position: static;
-  flex-shrink: 0;
+  transition: opacity 0.3s ease;
 }
 
-
-.contacts_block-card.copied .contacts_block-checkmark {
+.contacts__card.copied .contacts__check {
   opacity: 1;
 }
 

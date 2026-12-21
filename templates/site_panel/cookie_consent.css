@@ -1,91 +1,79 @@
-/* Затемнення фону */
-body.cookie_consent_v2-active::before {
-  content: "";
+/* Окремий шар затемнення (без ::before на body) */
+.cc-backdrop {
+  display: none;
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.48);
   z-index: 10000;
 }
-/* Основне вікно */
-.cookie_consent_v2 {
-  display: none;
 
+.cc-backdrop.is-open {
+  display: block;
+}
+
+/* Основне вікно */
+.cc-dialog {
+  display: none;
   position: fixed;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-
   width: calc(100% - 32px);
   max-width: 560px;
-  max-height: calc(100vh - 40px);
   max-height: calc(100dvh - 40px);
-
   overflow-y: auto;
   overscroll-behavior: contain;
-
   margin: 0;
   padding: 24px;
-
   background: var(--bg-surface);
   color: var(--text-main);
-
   border: 1px solid var(--border-light);
   border-radius: 14px;
-
   font-family: system-ui, sans-serif;
-
   box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
-
   z-index: 10001;
 }
 
-.cookie_consent_v2.open,
-.cookie_consent_v2.is-visible {
+.cc-dialog.is-open {
   display: block;
 }
 
 /* Кнопка відкриття налаштувань */
-.cookie_consent_v2-button {
+.cc-trigger {
   font-size: 22px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
   min-width: 36px;
   min-height: 36px;
-
   padding: 4px;
   margin: 0;
-
   background: none;
   color: inherit;
-
   border: none;
   border-radius: 8px;
-
   cursor: pointer;
   transition: background 0.2s ease;
 }
 
-.cookie_consent_v2-button:hover {
+.cc-trigger:hover {
   background: var(--bg-hover);
 }
 
-.cookie_consent_v2-button:focus-visible {
+.cc-trigger:focus-visible {
   outline: 2px solid var(--info);
   outline-offset: 3px;
 }
 
-/* Заголовок */
-.cookie_consent_v2-title {
+/* Заголовок та опис */
+.cc-title {
   margin: 0 0 12px;
   font-size: 20px;
   line-height: 1.35;
   font-weight: 700;
 }
 
-/* Опис */
-.cookie_consent_v2-subtitle {
+.cc-subtitle {
   font-size: 13px;
   line-height: 1.6;
   color: var(--text-soft);
@@ -93,7 +81,7 @@ body.cookie_consent_v2-active::before {
 }
 
 /* Панель кнопок */
-.cookie_consent_v2-bar {
+.cc-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -102,117 +90,107 @@ body.cookie_consent_v2-active::before {
   padding-top: 10px;
 }
 
-.cookie_consent_v2-bar-right,
-.cookie_consent_v2-bar-left {
+.cc-actions__group {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   align-items: center;
 }
 
-/* Загальний стиль кнопок */
-.cookie_consent_v2-btn {
+/* Кнопки */
+.cc-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
   min-height: 42px;
   padding: 10px 14px;
-
   border-radius: 10px;
   border: none;
-
   cursor: pointer;
   font-family: inherit;
   font-size: 13px;
   font-weight: 600;
-
   transition:
     background 0.2s ease,
     transform 0.15s ease,
     opacity 0.2s ease;
 }
 
-.cookie_consent_v2-btn:hover {
+.cc-btn:hover {
   transform: translateY(-1px);
 }
 
-.cookie_consent_v2-btn:active {
+.cc-btn:active {
   transform: translateY(0);
 }
 
-.cookie_consent_v2-btn:focus-visible {
+.cc-btn:focus-visible {
   outline: 2px solid var(--info);
   outline-offset: 3px;
 }
 
-/* Прийняти */
-.cookie_consent_v2-btn--accept {
+.cc-btn--accept {
   background: #5c9d6a;
   color: #ffffff;
 }
 
-.cookie_consent_v2-btn--accept:hover {
+.cc-btn--accept:hover {
   background: #4d895a;
 }
 
-/* Відхилити */
-.cookie_consent_v2-btn--reject {
+.cc-btn--reject {
   background: var(--danger);
   color: #ffffff;
 }
 
-.cookie_consent_v2-btn--reject:hover {
+.cc-btn--reject:hover {
   opacity: 0.88;
 }
 
-/* Налаштувати */
-.cookie_consent_v2-btn--customize {
+.cc-btn--customize {
   background: #5d6463;
   color: #ffffff;
 }
 
-.cookie_consent_v2-btn--customize:hover {
+.cc-btn--customize:hover {
   background: #484e4d;
 }
 
-/* Зберегти */
-.cookie_consent_v2-btn--save {
+.cc-btn--save {
   background: #111111;
   color: #ffffff;
 }
 
-.cookie_consent_v2-btn--save:hover {
+.cc-btn--save:hover {
   background: #333333;
 }
 
 /* Посилання на політику */
-.cookie_consent_v2-link {
+.cc-link {
   display: inline-flex;
   align-items: center;
-
   margin-left: auto;
   font-size: 13px;
   color: var(--info);
   text-decoration: none;
 }
 
-.cookie_consent_v2-link:hover {
+.cc-link:hover {
   text-decoration: underline;
 }
 
 /* Таблиця налаштувань */
-.cookie_consent_v2-table {
+.cc-table-wrap {
   width: 100%;
 }
 
-.cookie_consent_v2-table-inner {
+.cc-table {
   width: 100%;
   border-collapse: collapse;
   table-layout: fixed;
 }
 
-.cookie_consent_v2-table-inner th {
+.cc-table th {
   text-align: left;
   font-size: 12px;
   color: var(--text-soft);
@@ -220,7 +198,7 @@ body.cookie_consent_v2-active::before {
   padding: 10px 8px;
 }
 
-.cookie_consent_v2-table-inner td {
+.cc-table td {
   padding: 12px 8px;
   font-size: 12px;
   line-height: 1.45;
@@ -228,24 +206,24 @@ body.cookie_consent_v2-active::before {
   vertical-align: middle;
 }
 
-.cookie_consent_v2-table-inner th:last-child,
-.cookie_consent_v2-table-inner td:last-child {
+.cc-table th:last-child,
+.cc-table td:last-child {
   text-align: center;
   width: 75px;
 }
 
-.cookie_consent_v2-name {
+.cc-category-name {
   font-weight: 600;
   color: var(--text-main);
 }
 
-.cookie_consent_v2-desc {
+.cc-category-desc {
   font-size: 12px;
   color: var(--text-soft);
 }
 
 /* Перемикачі */
-.cookie_consent_v2-switch {
+.cc-switch {
   position: relative;
   width: 42px;
   height: 22px;
@@ -254,58 +232,53 @@ body.cookie_consent_v2-active::before {
   cursor: pointer;
 }
 
-.cookie_consent_v2-input {
+.cc-switch__input {
   position: absolute;
   opacity: 0;
   width: 1px;
   height: 1px;
 }
 
-.cookie_consent_v2-slider {
+.cc-switch__slider {
   position: absolute;
   inset: 0;
-
   background: #cccccc;
   border-radius: 999px;
-
   transition: background 0.3s;
 }
 
-.cookie_consent_v2-slider::before {
+.cc-switch__slider::before {
   content: "";
-
   position: absolute;
   width: 18px;
   height: 18px;
   top: 2px;
   left: 2px;
-
   background: #ffffff;
   border-radius: 50%;
-
   transition: transform 0.3s;
 }
 
-.cookie_consent_v2-input:checked + .cookie_consent_v2-slider {
+.cc-switch__input:checked + .cc-switch__slider {
   background: var(--info);
 }
 
-.cookie_consent_v2-input:checked + .cookie_consent_v2-slider::before {
+.cc-switch__input:checked + .cc-switch__slider::before {
   transform: translateX(20px);
 }
 
-.cookie_consent_v2-input:focus-visible + .cookie_consent_v2-slider {
+.cc-switch__input:focus-visible + .cc-switch__slider {
   outline: 2px solid var(--info);
   outline-offset: 3px;
 }
 
-.cookie_consent_v2-input:disabled + .cookie_consent_v2-slider {
+.cc-switch__input:disabled + .cc-switch__slider {
   opacity: 0.6;
   cursor: not-allowed;
 }
 
 /* Нижня панель */
-.cookie_consent_v2-footer {
+.cc-footer {
   margin-top: 16px;
   display: flex;
   flex-wrap: wrap;
@@ -316,57 +289,53 @@ body.cookie_consent_v2-active::before {
 
 /* Мобільні пристрої */
 @media (max-width: 480px) {
-  .cookie_consent_v2 {
+  .cc-dialog {
     width: calc(100% - 24px);
-    max-height: calc(100vh - 24px);
     max-height: calc(100dvh - 24px);
     padding: 18px;
     border-radius: 12px;
   }
 
-  .cookie_consent_v2-title {
+  .cc-title {
     font-size: 18px;
   }
 
-  .cookie_consent_v2-subtitle {
+  .cc-subtitle {
     font-size: 12px;
   }
 
-  .cookie_consent_v2-bar {
+  .cc-actions {
     flex-direction: column;
     gap: 6px;
   }
 
-  .cookie_consent_v2-bar-right,
-  .cookie_consent_v2-bar-left {
+  .cc-actions__group {
     width: 100%;
-  }
-
-  .cookie_consent_v2-bar-right {
     flex-direction: column;
   }
 
-  .cookie_consent_v2-btn {
+  .cc-btn {
     width: 100%;
   }
 
-  .cookie_consent_v2-table-inner th,
-  .cookie_consent_v2-table-inner td {
+  .cc-table th,
+  .cc-table td {
     padding: 9px 5px;
     font-size: 11px;
   }
 
-  .cookie_consent_v2-table-inner th:last-child,
-  .cookie_consent_v2-table-inner td:last-child {
+  .cc-table th:last-child,
+  .cc-table td:last-child {
     width: 60px;
   }
 
-  .cookie_consent_v2-footer {
+  .cc-footer {
     flex-direction: column;
     align-items: stretch;
   }
 
-  .cookie_consent_v2-link {
+  .cc-link {
     margin-left: 0;
   }
 }
+

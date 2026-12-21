@@ -1,22 +1,18 @@
-<div class="hero_block-main">
-  <h1 class="hero_block-lead">{{ c_data.page.hero1.title | e }}</h1>
-  <p class="hero_block-explanation">{{ c_data.page.hero1.subtitle | e }}</p>
+<section class="hero">
+  <h1 class="hero__title">{{ c_data.page.hero1.title | e }}</h1>
+  <p class="hero__subtitle">{{ c_data.page.hero1.subtitle | e }}</p>
 
-  <div class="hero_block-features">
-    <div class="hero_block-container">
-
-      {% for feature in c_data.page.hero1.features %}
-      <div class="hero_block-item">
-        <span class="hero_block-check">{{ feature.icon | e }}</span>
+  <ul class="hero__features">
+    {% for feature in c_data.page.hero1.features %}
+      <li class="hero__item">
+        <span class="hero__icon" aria-hidden="true">{{ feature.icon | e }}</span>
         <span>{{ feature.text | e }}</span>
-      </div>
-      {% endfor %}
+      </li>
+    {% endfor %}
+  </ul>
 
-      <a href="{{ c_data.page.hero1.cta.href | e }}" class="hero_block-btn">
-        {{ c_data.page.hero1.cta.text | e }}
-      </a>
-
-    </div>
-  </div>
-</div>
+  <a href="{{ c_data.page.hero1.cta.href | e }}" class="hero__cta">
+    {{ c_data.page.hero1.cta.text | e }}
+  </a>
+</section>
 

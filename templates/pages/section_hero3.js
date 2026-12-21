@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const cards = document.querySelectorAll(".contacts_block-card[data-copy]");
+  const cards = document.querySelectorAll(".contacts__card[data-copy]");
 
   cards.forEach((card) => {
     card.addEventListener("click", (e) => {
@@ -22,3 +22,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
