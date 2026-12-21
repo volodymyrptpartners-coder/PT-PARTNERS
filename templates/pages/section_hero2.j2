@@ -3,28 +3,21 @@
 {% from "templates/pages/hero2_lib/acc_team.j2" import render_acc_team %}
 {% from "templates/pages/hero2_lib/acc_office.j2" import render_acc_office %}
 
-{% set hero2 = c_data.page.hero2 %}
-{% set sections = hero2.sections | default([]) %}
+<div class="hero2">
+  <h2 class="hero2__title">{{ c_data.page.hero2.title | e }}</h2>
 
-<div class="hero2_block-main">
-  <h2 class="hero2_block-lead">{{ hero2.title }}</h2>
-
-  {% if hero2.features %}
-    <div class="hero2_block-features">
-      <div class="hero2_block-container">
-        {% for feature in hero2.features %}
-          <div class="hero2_block-item">
-            <span class="hero2_block-check">{{ feature.icon }}</span>
-            <span>{{ feature.text }}</span>
-          </div>
-        {% endfor %}
+  <div class="hero2__features">
+    {% for feature in c_data.page.hero2.features %}
+      <div class="hero2__feature">
+        <span class="hero2__check">{{ feature.icon | e }}</span>
+        <span>{{ feature.text | e }}</span>
       </div>
-    </div>
-  {% endif %}
+    {% endfor %}
+  </div>
 
-  <section class="accordion_container-section">
-    {% for section in sections %}
-      {% set sec_key = section.key | default(section.type ~ "_" ~ loop.index) %}
+  <section class="acc">
+    {% for section in c_data.page.hero2.sections %}
+      {% set sec_key = section.type ~ "_" ~ loop.index %}
       {% if section.type in ["acc_service", "acc_service1"] %}
         {{ render_acc_service(section, sec_key) }}
       {% elif section.type == "acc_process" %}

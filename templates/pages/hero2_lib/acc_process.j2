@@ -1,33 +1,31 @@
 {% from "templates/pages/hero2_lib/accordion_base.j2" import render_accordion_item %}
 
 {% macro render_acc_process(section, key="process") %}
-  {% set steps = section.steps | default([]) %}
-  {% call render_accordion_item(key, section.title, "accordion_container-" ~ key ~ "-content") %}
-    <section class="path_way_block-section">
-      <h2 class="path_way_block-title">{{ section.title }}</h2>
+  {% call render_accordion_item(key, section.title, "acc-" ~ key ~ "-content") %}
+    <section class="acc-process">
+      <h2 class="acc-process__title">{{ section.title }}</h2>
 
-      <div class="path_way_block-main">
-        <div class="path_way_block-flow"></div>
-        <div class="path_way_block-steps">
-          {% for step in steps %}
-            <div class="path_way_block-step">
-              <div class="path_way_block-step-icon">{{ step.icon }}</div>
-              <div class="path_way_block-step-meta">
-                <div class="path_way_block-step-label">{{ step.title }}</div>
-                <div class="path_way_block-step-time">{{ step.time }}</div>
+      <div class="acc-process__main">
+        <div class="acc-process__steps">
+          {% for step in section.steps %}
+            <div class="acc-process__step">
+              <div class="acc-process__step-icon">{{ step.icon }}</div>
+              <div class="acc-process__step-meta">
+                <div class="acc-process__step-label">{{ step.title }}</div>
+                <div class="acc-process__step-time">{{ step.time }}</div>
               </div>
             </div>
           {% endfor %}
         </div>
       </div>
 
-      <div class="path_way_block-details">
-        {% for step in steps %}
-          <div class="path_way_block-detail">
-            <h3 class="path_way_block-detail-title">{{ step.title }}</h3>
-            <ul class="path_way_block-detail-list">
-              {% for description in step.description | default([]) %}
-                <li class="path_way_block-detail-item">{{ description }}</li>
+      <div class="acc-process__details">
+        {% for step in section.steps %}
+          <div class="acc-process__detail">
+            <h3 class="acc-process__detail-title">{{ step.title }}</h3>
+            <ul class="acc-process__detail-list">
+              {% for description in step.description %}
+                <li class="acc-process__detail-item">{{ description }}</li>
               {% endfor %}
             </ul>
           </div>

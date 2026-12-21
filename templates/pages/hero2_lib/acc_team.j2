@@ -1,23 +1,23 @@
 {% from "templates/pages/hero2_lib/accordion_base.j2" import render_accordion_item %}
 
 {% macro render_acc_team(section, key="team") %}
-  {% call render_accordion_item(key, section.title, "accordion_container-" ~ key ~ "-content") %}
-    <div class="team_block-main">
-      {% for member in section.members | default([]) %}
-        <div class="team_block-item">
-          <div class="team_block-photo">
+  {% call render_accordion_item(key, section.title, "acc-" ~ key ~ "-content") %}
+    <div class="acc-team">
+      {% for member in section.members %}
+        <div class="acc-team__item">
+          <div class="acc-team__photo">
             <img
               src="{{ member.photo }}"
               alt="{{ member.name }}"
               width="140"
               height="175"
-              class="team_block-img"
+              class="acc-team__img"
               loading="lazy">
           </div>
-          <div class="team_block-info">
-            <div class="team_block-name">{{ member.name }}</div>
-            <div class="team_block-role">{{ member.role }}</div>
-            <div class="team_block-text">{{ member.description }}</div>
+          <div class="acc-team__info">
+            <div class="acc-team__name">{{ member.name }}</div>
+            <div class="acc-team__role">{{ member.role }}</div>
+            <div class="acc-team__text">{{ member.description }}</div>
           </div>
         </div>
       {% endfor %}

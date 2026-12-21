@@ -1,17 +1,17 @@
 {% from "templates/pages/hero2_lib/accordion_base.j2" import render_accordion_item %}
 
 {% macro render_acc_service(section, key="service") %}
-  {% call render_accordion_item(key, section.title, "accordion_container-" ~ key ~ "-content") %}
-    <div class="site_txt_block-main">
+  {% call render_accordion_item(key, section.title, "acc-" ~ key ~ "-content") %}
+    <div class="acc-service">
       {% if section.lead %}
         <p><strong>{{ section.lead }}</strong></p>
       {% endif %}
 
-      {% for block in section.blocks | default([]) %}
+      {% for block in section.blocks %}
         {% if block.type == "list" %}
           {% if block.title %}<h3>{{ block.title }}</h3>{% endif %}
           <ul>
-            {% for item in block.items | default([]) %}
+            {% for item in block.items %}
               <li>{{ item }}</li>
             {% endfor %}
           </ul>
@@ -19,7 +19,7 @@
           <p>{{ block.text }}</p>
         {% elif block.type == "notice" %}
           {% if block.title %}<h3>{{ block.title }}</h3>{% endif %}
-          {% for item in block.items | default([]) %}
+          {% for item in block.items %}
             <p>{{ item }}</p>
           {% endfor %}
         {% endif %}
