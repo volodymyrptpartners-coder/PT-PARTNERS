@@ -6,7 +6,6 @@
       "cookie_consent",
       "section_hero1",
       "section_hero2",
-      "accordion",
       "section_hero3",
       "fab_contact",
       "footer"
@@ -16,7 +15,6 @@
   { "block_name": "cookie_consent" },
   { "block_name": "section_hero1" },
   { "block_name": "section_hero2" },
-  { "block_name": "accordion" },
   { "block_name": "section_hero3" },
   { "block_name": "fab_contact" },
   { "block_name": "footer"}

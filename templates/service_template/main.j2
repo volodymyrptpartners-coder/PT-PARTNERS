@@ -65,7 +65,7 @@
   {{ inline_blocks.js_link | safe | indent }}
 </head>
 <body>
-  <div class="main_left"></div>
+  <div class="main_left" style="background-image: url('{{ c_data.page.background.left }}')"></div>
 
   <div class="main_block">
     {{ inline_blocks.site_panel | safe | indent }}
@@ -74,9 +74,6 @@
     <hr>
 
     {{ inline_blocks.section_hero2 | safe | indent }}
-
-
-    {{ inline_blocks.accordion | safe | indent }}
 
     <hr>
 
@@ -89,7 +86,7 @@
   </div>
 
 
-  <div class="main_right"></div>
+  <div class="main_right" style="background-image: url('{{ c_data.page.background.right }}')"></div>
 </body>
 </html>
 
