@@ -32,6 +32,8 @@ jobs:
           pip install jflat pyyaml
 
       - name: Generate website
+        env:
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
         run: |
           mkdir generation_artifacts/
           cp sources generation_artifacts/ -r 
