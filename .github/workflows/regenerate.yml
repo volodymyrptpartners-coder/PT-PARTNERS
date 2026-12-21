@@ -34,7 +34,7 @@ jobs:
       - name: Generate website
         run: |
           mkdir generation_artifacts/
-          mv source/ generation_artifacts/ 
+          cp sources generation_artifacts/ -r 
           python3 compile_json.py compile
           sitegen regenerate
           python3 entry_point2.py  
