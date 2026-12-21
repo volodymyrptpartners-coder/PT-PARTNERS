@@ -44,6 +44,11 @@ compatibility_date = "2026-01-01"
 [[r2_buckets]]
 binding = "BUCKET"
 bucket_name = "{bucket_name}"
+
+
+[[routes]]
+pattern = "pt-partners-legal.com/*"
+zone_name = "pt-partners-legal.com"
 """
 
 
