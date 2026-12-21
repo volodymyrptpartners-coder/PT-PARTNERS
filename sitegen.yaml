@@ -22,6 +22,14 @@ data_config:
       version: 'xxxx'
 
 
+    - data_path: consular_ua.json
+      template_name: service_template
+      site_name: consular_ua.html
+      prefix: /sites/
+      lang: ua
+      version: 'xxxx'
+
+
 
 #    - data_path: data/tmp/sites/auto_registration_ru.html.json
 #      template_name: service_template

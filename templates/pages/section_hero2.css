@@ -71,6 +71,9 @@
   padding: 20px 24px;
   line-height: 1.6;
 }
+.acc__content strong {
+  font-weight: 600;
+}
 
 .acc__item.open .acc__content {
   display: block;
@@ -125,8 +128,16 @@
 }
 
 /* Service */
-.acc-service {
-  /* за потреби для стилізації контейнера сервісу */
+.acc-service__lead {
+  margin: 0 0 1.2em;
+  padding-left: 0.9rem;
+  border-left: 3px solid var(--accent);
+  line-height: 1.6;
+}
+
+.acc-service__lead em {
+  font-style: italic;
+  font-size: 20px;
 }
 
 /* Process */
