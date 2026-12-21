@@ -1,29 +1,27 @@
 {
   "seo": {
     "open_graph": {
-      "image": "https://pt-partners-legal.com/sites/sources/logo/logo.jpg",
+      "image": "https://pt-partners-legal.com/sources/logo/logo.jpg",
       "locale": "ru_RU",
       "url": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ru.html",
       "title": "Карта побыту CUKR в Польше — PT&PARTNERS",
       "description": "Сопровождение оформления карты побыту CUKR для граждан Украины со статусом PESEL UKR в Польше."
     },
     "twitter": {
-      "image": "https://pt-partners-legal.com/sites/sources/logo/logo.jpg",
+      "image": "https://pt-partners-legal.com/sources/logo/logo.jpg",
       "title": "Карта побыту CUKR в Польше",
       "description": "Консультация, проверка условий и документов, а также сопровождение оформления карты побыту CUKR."
     },
     "favicons": {
-      "svg": "https://pt-partners-legal.com/sites/sources/logo/logo_vector.svg",
+      "svg": "https://pt-partners-legal.com/sources/logo/logo_vector.svg",
       "png": {
-        "32": "https://pt-partners-legal.com/sites/sources/logo/logo_32x32.png",
-        "48": "https://pt-partners-legal.com/sites/sources/logo/logo_48x48.png",
-        "64": "https://pt-partners-legal.com/sites/sources/logo/logo_64x64.png",
-        "128": "https://pt-partners-legal.com/sites/sources/logo/logo_128x128.png",
-        "256": "https://pt-partners-legal.com/sites/sources/logo/logo_256x256.png"
+        "32": "https://pt-partners-legal.com/sources/logo/logo_32x32.png",
+        "48": "https://pt-partners-legal.com/sources/logo/logo_48x48.png",
+        "64": "https://pt-partners-legal.com/sources/logo/logo_64x64.png"
       },
       "apple": {
-        "57": "https://pt-partners-legal.com/sites/sources/logo/logo_57x57.png",
-        "60": "https://pt-partners-legal.com/sites/sources/logo/logo_60x60.png"
+        "57": "https://pt-partners-legal.com/sources/logo/logo_57x57.png",
+        "60": "https://pt-partners-legal.com/sources/logo/logo_60x60.png"
       }
     },
     "language": "ru",
@@ -41,7 +39,7 @@
   "site_panel": {
     "brand": {
       "name": "PT&PARTNERS",
-      "logo": "/sources/logo/logo_vector.svg"
+      "logo": "https://pt-partners-legal.com/sources/logo/logo_vector.svg"
     },
     "localization": {
       "default_language": "uk",

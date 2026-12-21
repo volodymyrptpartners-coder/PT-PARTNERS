@@ -22,6 +22,7 @@ tree.txt
 bundle.txt
 run.sh
 
+data/tmp/*
 # Allow defaults and tests
 !blocks/**/realization/default_*.json
 !blocks/**/realization/test_*.json
