@@ -37,7 +37,8 @@ jobs:
           cp sources generation_artifacts/ -r 
           python3 compile_json.py compile
           sitegen regenerate
-          python3 entry_point2.py  
+          python3 entry_point2.py
+          python3 r2_worker.py --out-dir generation_artifacts --bucket "${R2_BUCKET_NAME}" 
 
       - name: Upload generation_artifacts to Cloudflare R2
         env:
