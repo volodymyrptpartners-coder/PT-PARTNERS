@@ -3,14 +3,14 @@
     "open_graph": {
       "image": "/sources/logo/logo.jpg",
       "locale": "ru_RU",
-      "url": "https://pt-partners-legal.com/sites/consular_ru.html",
-      "title": "Консульский учет в Польше — PT&PARTNERS",
-      "description": "Помогаем гражданам Украины быстро и без проблем встать на консульский учет в Польше. Сроки — до 10 дней, стоимость — 380 zł."
+      "title": "Консульский учет в Варшаве — PT&PARTNERS",
+      "description": "Помогаем гражданам Украины оформить консульский учет в Варшаве. Проверка документов и сопровождение процедуры. Срок — до 10 дней, стоимость — 380 zł.",
+      "url": "https://pt-partners-legal.com/sites/consular_ru.html"
     },
     "twitter": {
       "image": "/sources/logo/logo.jpg",
-      "title": "Консульский учет в Польше",
-      "description": "Сопровождение оформления консульского учета граждан Украины в Польше. Проверка документов, подача и сопровождение."
+      "title": "Консульский учет в Варшаве — PT&PARTNERS",
+      "description": "Профессиональное сопровождение оформления консульского учета в Варшаве для граждан Украины. Проверка документов и сопровождение подачи."
     },
     "favicons": {
       "svg": "/sources/logo/logo_vector.svg",
@@ -26,11 +26,11 @@
     },
     "language": "ru",
     "locale": "ru_RU",
-    "canonical": "https://pt-partners-legal.com/sites/consular_ru.html",
     "meta": {
-      "title": "Консульский учет в Польше",
-      "description": "Помогаем гражданам Украины оформить консульский учет в Польше. Проверка документов и сопровождение. Сроки до 10 дней, стоимость 380 zł."
+      "title": "Консульский учет в Варшаве — PT&PARTNERS",
+      "description": "Оформление консульского учета в Варшаве для граждан Украины. PT&PARTNERS: проверка документов и сопровождение. Срок — до 10 дней, стоимость — 380 zł."
     },
+    "canonical": "https://pt-partners-legal.com/sites/consular_ru.html",
     "alternate_languages": {
       "uk": "https://pt-partners-legal.com/sites/consular_ua.html",
       "ru": "https://pt-partners-legal.com/sites/consular_ru.html"
@@ -296,10 +296,6 @@
       "subtitle": "Свяжитесь с нами через Telegram или позвоните, чтобы получить быструю консультацию.",
       "id": "contacts"
     },
-    "background": {
-      "left": "/sources/background/webp/warsaw_light_theme.webp",
-      "right": "/sources/background/webp/documents.webp"
-    },
     "hero1": {
       "title": "Консульский учет в Польше",
       "subtitle": "Помогаем гражданам Украины быстро и без проблем встать на консульский учет в Польше.",
@@ -325,6 +321,10 @@
         "text": "Получить консультацию",
         "href": "#contacts"
       }
+    },
+    "background": {
+      "left": "/sources/background/webp/warsaw_light_theme.webp",
+      "right": "/sources/background/webp/documents.webp"
     }
   },
   "footer": {

@@ -3,9 +3,9 @@
     "open_graph": {
       "image": "/sources/logo/logo.jpg",
       "locale": "uk_UA",
-      "url": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
       "title": "Карта побиту CUKR у Польщі — PT&PARTNERS",
-      "description": "Супровід оформлення карти побиту CUKR для громадян України зі статусом PESEL UKR у Польщі."
+      "description": "Супровід оформлення карти побиту CUKR для громадян України зі статусом PESEL UKR у Польщі.",
+      "url": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html"
     },
     "twitter": {
       "image": "/sources/logo/logo.jpg",
@@ -26,11 +26,11 @@
     },
     "language": "uk",
     "locale": "uk_UA",
-    "canonical": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
     "meta": {
-      "title": "Карта побиту CUKR у Польщі",
+      "title": "Карта побиту CUKR у Польщі — PT&PARTNERS",
       "description": "Допомога з оформленням карти побиту CUKR: перевірка права на подання, підготовка даних і супровід заяви."
     },
+    "canonical": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
     "alternate_languages": {
       "uk": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
       "ru": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ru.html"
@@ -305,10 +305,6 @@
       "subtitle": "Зв’яжіться з нами через Telegram або зателефонуйте для швидкої консультації.",
       "id": "contacts"
     },
-    "background": {
-      "left": "/sources/background/webp/warsaw_light_theme.webp",
-      "right": "/sources/background/webp/documents.webp"
-    },
     "hero1": {
       "title": "Карта побиту CUKR у Польщі",
       "subtitle": "Супровід оформлення карти побиту CUKR для громадян України, які користуються тимчасовим захистом і мають статус PESEL UKR.",
@@ -334,6 +330,10 @@
         "text": "Отримати консультацію",
         "href": "#contacts"
       }
+    },
+    "background": {
+      "left": "/sources/background/webp/warsaw_light_theme.webp",
+      "right": "/sources/background/webp/documents.webp"
     }
   },
   "footer": {

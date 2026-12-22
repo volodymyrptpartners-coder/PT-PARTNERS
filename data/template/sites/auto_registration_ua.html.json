@@ -1,16 +1,20 @@
 {
-    "$.seo.canonical": "https://pt-partners-legal.com/sites/auto_registration_ua.html",
-    "$.seo.meta.title": "Супровід у реєстрації авто у Польщі",
-    "$.seo.meta.description": "Супровід у реєстрації автомобілів у Варшаві та околицях. Послуга під ключ без зайвих формальностей.",
+  
+  "$.seo.meta.title": "Реєстрація автомобіля у Варшаві під ключ — PT Partners",
+  "$.seo.meta.description": "Допомагаємо зареєструвати автомобіль у Варшаві та околицях. Супровід оформлення документів, допомога з формальностями та консультація щодо процедури.",
+
+  "$.seo.open_graph.title": "Реєстрація авто у Варшаві під ключ | PT Partners",
+  "$.seo.open_graph.description": "Потрібно зареєструвати автомобіль у Польщі? Допоможемо з документами та супроводом процедури реєстрації у Варшаві й околицях.",
+
+  "$.seo.twitter.title": "Реєстрація авто у Варшаві — PT Partners",
+  "$.seo.twitter.description": "Супровід реєстрації автомобіля у Варшаві та околицях. Допомога з документами й оформленням.",
+    "$.page.hero1.title": "Супровід реєстрації авто у Польщі",
+
+
+
 
     "$.seo.open_graph.url": "https://pt-partners-legal.com/sites/auto_registration_ua.html",
-    "$.seo.open_graph.title": "Супровід у реєстрації авто під ключ у Польщі",
-    "$.seo.open_graph.description": "Супровід у реєстрації автомобіля та оформлення у Варшаві та околицях. Стандартні випадки — до 24 годин.",
-
-    "$.seo.twitter.title": "Супровід у реєстрації авто у Польщі",
-    "$.seo.twitter.description": "Супровід у реєстрації автомобілів під ключ у Польщі.",
-
-
+    "$.seo.canonical": "https://pt-partners-legal.com/sites/auto_registration_ua.html",
     "$.seo.alternate_languages.uk": "https://pt-partners-legal.com/sites/auto_registration_ua.html",
     "$.seo.alternate_languages.ru": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
 
@@ -24,7 +28,6 @@
     "$.page.hero3.contacts.email.href": "mailto:volodymyrptpartners@gmail.com?subject=Реєстрація%20авто&body=Привіт,",
     "$.page.hero3.id": "contacts",
 
-    "$.page.hero1.title": "Супровід реєстрації авто у Польщі",
     "$.page.hero1.subtitle": "Повний супровід реєстрації автомобіля у Варшаві й околицях відповідно до законодавства Польщі.",
     "$.page.hero1.features[0].icon": "🚗",
     "$.page.hero1.features[0].text": "Реєстрація та перереєстрація автомобілів",

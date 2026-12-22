@@ -1,12 +1,24 @@
 {
+
+
+"$.seo.open_graph.title": "Консульский учет в Варшаве — PT&PARTNERS",
+"$.seo.open_graph.description": "Помогаем гражданам Украины оформить консульский учет в Варшаве. Проверка документов и сопровождение процедуры. Срок — до 10 дней, стоимость — 380 zł.",
+"$.seo.twitter.title": "Консульский учет в Варшаве — PT&PARTNERS",
+"$.seo.twitter.description": "Профессиональное сопровождение оформления консульского учета в Варшаве для граждан Украины. Проверка документов и сопровождение подачи.",
+"$.seo.meta.title": "Консульский учет в Варшаве — PT&PARTNERS",
+"$.seo.meta.description": "Оформление консульского учета в Варшаве для граждан Украины. PT&PARTNERS: проверка документов и сопровождение. Срок — до 10 дней, стоимость — 380 zł.",
+  "$.page.hero1.title": "Консульский учет в Польше",
+
+
+
+
+
+
+
+
+
   "$.seo.open_graph.url": "https://pt-partners-legal.com/sites/consular_ru.html",
-  "$.seo.open_graph.title": "Консульский учет в Польше — PT&PARTNERS",
-  "$.seo.open_graph.description": "Помогаем гражданам Украины быстро и без проблем встать на консульский учет в Польше. Сроки — до 10 дней, стоимость — 380 zł.",
-  "$.seo.twitter.title": "Консульский учет в Польше",
-  "$.seo.twitter.description": "Сопровождение оформления консульского учета граждан Украины в Польше. Проверка документов, подача и сопровождение.",
   "$.seo.canonical": "https://pt-partners-legal.com/sites/consular_ru.html",
-  "$.seo.meta.title": "Консульский учет в Польше",
-  "$.seo.meta.description": "Помогаем гражданам Украины оформить консульский учет в Польше. Проверка документов и сопровождение. Сроки до 10 дней, стоимость 380 zł.",
   "$.seo.alternate_languages.uk": "https://pt-partners-legal.com/sites/consular_ua.html",
   "$.seo.alternate_languages.ru": "https://pt-partners-legal.com/sites/consular_ru.html",
   "$.site_panel.localization.languages.uk.url": "/sites/consular_ua.html",
@@ -84,7 +96,6 @@
   "$.page.hero2.sections[2].members[0].description": "Ведет процесс от первого обращения до результата. Помогает с подготовкой документов, проверяет детали и остается на связи на каждом этапе.",
 
 
-  "$.page.hero1.title": "Консульский учет в Польше",
   "$.page.hero1.subtitle": "Помогаем гражданам Украины быстро и без проблем встать на консульский учет в Польше.",
   "$.page.hero1.features[0].icon": "⚡",
   "$.page.hero1.features[0].text": "Быстрое оформление",

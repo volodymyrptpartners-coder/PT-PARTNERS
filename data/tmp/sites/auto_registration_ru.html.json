@@ -3,14 +3,14 @@
     "open_graph": {
       "image": "/sources/logo/logo.jpg",
       "locale": "ru_RU",
-      "url": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
-      "title": "Сопровождение при регистрации авто под ключ в Польше",
-      "description": "Сопровождение при регистрации автомобиля и оформлении документов в Варшаве и окрестностях. Стандартные случаи — до 24 часов."
+      "title": "Регистрация авто в Варшаве под ключ | PT Partners",
+      "description": "Нужно зарегистрировать автомобиль в Польше? Поможем с документами и сопровождением процедуры регистрации в Варшаве и окрестностях.",
+      "url": "https://pt-partners-legal.com/sites/auto_registration_ru.html"
     },
     "twitter": {
       "image": "/sources/logo/logo.jpg",
-      "title": "Сопровождение при регистрации авто в Польше",
-      "description": "Сопровождение при регистрации автомобилей под ключ в Польше."
+      "title": "Регистрация авто в Варшаве — PT Partners",
+      "description": "Сопровождение регистрации автомобиля в Варшаве и окрестностях. Помощь с документами и оформлением."
     },
     "favicons": {
       "svg": "/sources/logo/logo_vector.svg",
@@ -26,11 +26,11 @@
     },
     "language": "ru",
     "locale": "ru_RU",
-    "canonical": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
     "meta": {
-      "title": "Сопровождение в регистрации авто в Польше",
-      "description": "Сопровождение при регистрации автомобилей в Варшаве и окрестностях. Услуга под ключ без лишних формальностей."
+      "title": "Регистрация автомобиля в Варшаве под ключ — PT Partners",
+      "description": "Помогаем зарегистрировать автомобиль в Варшаве и окрестностях. Сопровождение оформления документов, помощь с формальностями и консультация по процедуре."
     },
+    "canonical": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
     "alternate_languages": {
       "uk": "https://pt-partners-legal.com/sites/auto_registration_ua.html",
       "ru": "https://pt-partners-legal.com/sites/auto_registration_ru.html"
@@ -303,10 +303,6 @@
       "subtitle": "Свяжитесь с нами через Telegram или позвоните, чтобы получить быструю консультацию.",
       "id": "contacts"
     },
-    "background": {
-      "left": "/sources/background/webp/warsaw_light_theme.webp",
-      "right": "/sources/background/webp/car_light_theme.webp"
-    },
     "hero1": {
       "title": "Сопровождение регистрации авто в Польше",
       "subtitle": "Полное сопровождение регистрации автомобиля в Варшаве и окрестностях в соответствии с законодательством Польши.",
@@ -332,6 +328,10 @@
         "text": "Получить консультацию",
         "href": "#contacts"
       }
+    },
+    "background": {
+      "left": "/sources/background/webp/warsaw_light_theme.webp",
+      "right": "/sources/background/webp/car_light_theme.webp"
     }
   },
   "footer": {

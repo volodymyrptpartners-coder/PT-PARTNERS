@@ -1,12 +1,18 @@
 {
-  "$.seo.open_graph.url": "https://pt-partners-legal.com/sites/consular_ua.html",
-  "$.seo.open_graph.title": "Консульський облік у Польщі — PT&PARTNERS",
-  "$.seo.open_graph.description": "Допомагаємо громадянам України швидко й без проблем стати на консульський облік у Польщі. Терміни — до 10 днів, вартість — 380 zł.",
-  "$.seo.twitter.title": "Консульський облік у Польщі",
-  "$.seo.twitter.description": "Супровід оформлення консульського обліку громадян України у Польщі. Перевірка документів, подача та супровід.",
+
+"$.seo.open_graph.title": "Консульський облік у Варшаві — PT&PARTNERS",
+"$.seo.open_graph.description": "Допомагаємо громадянам України оформити консульський облік у Варшаві. Перевірка документів, супровід процедури. Термін — до 10 днів, вартість — 380 zł.",
+"$.seo.twitter.title": "Консульський облік у Варшаві — PT&PARTNERS",
+"$.seo.twitter.description": "Професійний супровід оформлення консульського обліку у Варшаві для громадян України. Перевірка документів та супровід подачі.",
+"$.seo.meta.title": "Консульський облік у Варшаві — PT&PARTNERS",
+"$.seo.meta.description": "Оформлення консульського обліку у Варшаві для громадян України. PT&PARTNERS: перевірка документів та супровід. Термін — до 10 днів, вартість — 380 zł.",
+  "$.page.hero1.title": "Консульський облік у Польщі",
+
+
+
+
   "$.seo.canonical": "https://pt-partners-legal.com/sites/consular_ua.html",
-  "$.seo.meta.title": "Консульський облік у Польщі",
-  "$.seo.meta.description": "Допомагаємо громадянам України оформити консульський облік у Польщі. Перевірка документів та супровід. Терміни до 10 днів, вартість 380 zł.",
+  "$.seo.open_graph.url": "https://pt-partners-legal.com/sites/consular_ua.html",
   "$.seo.alternate_languages.uk": "https://pt-partners-legal.com/sites/consular_ua.html",
   "$.seo.alternate_languages.ru": "https://pt-partners-legal.com/sites/consular_ru.html",
   "$.site_panel.localization.languages.uk.url": "/sites/consular_ua.html",
@@ -88,7 +94,6 @@
   "$.page.hero2.sections[2].members[0].description": "Веде процес від першого звернення до результату. Допомагає з підготовкою документів, перевіряє деталі та залишається на звʼязку на кожному етапі.",
 
 
-  "$.page.hero1.title": "Консульський облік у Польщі",
   "$.page.hero1.subtitle": "Допомагаємо громадянам України швидко й без проблем стати на консульський облік у Польщі.",
   "$.page.hero1.features[0].icon": "⚡",
   "$.page.hero1.features[0].text": "Швидке оформлення",

@@ -3,14 +3,14 @@
     "open_graph": {
       "image": "/sources/logo/logo.jpg",
       "locale": "uk_UA",
-      "url": "https://pt-partners-legal.com/sites/consular_ua.html",
-      "title": "Консульський облік у Польщі — PT&PARTNERS",
-      "description": "Допомагаємо громадянам України швидко й без проблем стати на консульський облік у Польщі. Терміни — до 10 днів, вартість — 380 zł."
+      "title": "Консульський облік у Варшаві — PT&PARTNERS",
+      "description": "Допомагаємо громадянам України оформити консульський облік у Варшаві. Перевірка документів, супровід процедури. Термін — до 10 днів, вартість — 380 zł.",
+      "url": "https://pt-partners-legal.com/sites/consular_ua.html"
     },
     "twitter": {
       "image": "/sources/logo/logo.jpg",
-      "title": "Консульський облік у Польщі",
-      "description": "Супровід оформлення консульського обліку громадян України у Польщі. Перевірка документів, подача та супровід."
+      "title": "Консульський облік у Варшаві — PT&PARTNERS",
+      "description": "Професійний супровід оформлення консульського обліку у Варшаві для громадян України. Перевірка документів та супровід подачі."
     },
     "favicons": {
       "svg": "/sources/logo/logo_vector.svg",
@@ -26,11 +26,11 @@
     },
     "language": "uk",
     "locale": "uk_UA",
-    "canonical": "https://pt-partners-legal.com/sites/consular_ua.html",
     "meta": {
-      "title": "Консульський облік у Польщі",
-      "description": "Допомагаємо громадянам України оформити консульський облік у Польщі. Перевірка документів та супровід. Терміни до 10 днів, вартість 380 zł."
+      "title": "Консульський облік у Варшаві — PT&PARTNERS",
+      "description": "Оформлення консульського обліку у Варшаві для громадян України. PT&PARTNERS: перевірка документів та супровід. Термін — до 10 днів, вартість — 380 zł."
     },
+    "canonical": "https://pt-partners-legal.com/sites/consular_ua.html",
     "alternate_languages": {
       "uk": "https://pt-partners-legal.com/sites/consular_ua.html",
       "ru": "https://pt-partners-legal.com/sites/consular_ru.html"
@@ -296,10 +296,6 @@
       "subtitle": "Зв’яжіться з нами через Telegram або зателефонуйте для швидкої консультації.",
       "id": "contacts"
     },
-    "background": {
-      "left": "/sources/background/webp/warsaw_light_theme.webp",
-      "right": "/sources/background/webp/documents.webp"
-    },
     "hero1": {
       "title": "Консульський облік у Польщі",
       "subtitle": "Допомагаємо громадянам України швидко й без проблем стати на консульський облік у Польщі.",
@@ -325,6 +321,10 @@
         "text": "Отримати консультацію",
         "href": "#contacts"
       }
+    },
+    "background": {
+      "left": "/sources/background/webp/warsaw_light_theme.webp",
+      "right": "/sources/background/webp/documents.webp"
     }
   },
   "footer": {

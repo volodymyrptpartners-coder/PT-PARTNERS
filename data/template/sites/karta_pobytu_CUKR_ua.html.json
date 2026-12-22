@@ -1,13 +1,15 @@
 {
-  "$.seo.open_graph.url": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
   "$.seo.open_graph.title": "Карта побиту CUKR у Польщі — PT&PARTNERS",
   "$.seo.open_graph.description": "Супровід оформлення карти побиту CUKR для громадян України зі статусом PESEL UKR у Польщі.",
   "$.seo.twitter.title": "Карта побиту CUKR у Польщі",
   "$.seo.twitter.description": "Консультація, перевірка умов і документів та супровід оформлення карти побиту CUKR.",
+  "$.seo.meta.title": "Карта побиту CUKR у Польщі — PT&PARTNERS",
+  "$.seo.meta.description": "Допомога з оформленням карти побиту CUKR: перевірка права на подання, підготовка даних і супровід заяви.",
+  "$.page.hero1.title": "Карта побиту CUKR у Польщі",
+
 
   "$.seo.canonical": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
-  "$.seo.meta.title": "Карта побиту CUKR у Польщі",
-  "$.seo.meta.description": "Допомога з оформленням карти побиту CUKR: перевірка права на подання, підготовка даних і супровід заяви.",
+  "$.seo.open_graph.url": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
   "$.seo.alternate_languages.uk": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
   "$.seo.alternate_languages.ru": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ru.html",
   "$.site_panel.localization.languages.uk.url": "/sites/karta_pobytu_CUKR_ua.html",
@@ -91,7 +93,6 @@
   "$.page.hero2.sections[2].members[0].description": "Допомагає розібратися з умовами процедури, перевіркою документів і послідовністю дій під час оформлення.",
 
 
-  "$.page.hero1.title": "Карта побиту CUKR у Польщі",
   "$.page.hero1.subtitle": "Супровід оформлення карти побиту CUKR для громадян України, які користуються тимчасовим захистом і мають статус PESEL UKR.",
   "$.page.hero1.features[0].icon": "🛂",
   "$.page.hero1.features[0].text": "Перевірка відповідності умовам отримання CUKR",
