@@ -16,8 +16,8 @@
 
 
 
-  "$.page.background.left": "https://assets.pt-partners-legal.com/sources/background/webp/warsaw_light_theme.webp",
-  "$.page.background.right": "https://assets.pt-partners-legal.com/sources/background/webp/documents.webp",
+  "$.page.background.left":  "/sources/background/webp/warsaw_light_theme.webp",
+  "$.page.background.right": "/sources/background/webp/documents.webp",
 
   "$.page.hero3.contacts.email.href": "mailto:volodymyrptpartners@gmail.com?subject=Консульський%20облік&body=Привіт,",
   "$.page.hero3.id": "contacts",
@@ -83,7 +83,7 @@
   "$.page.hero2.sections[2].key": "team",
   "$.page.hero2.sections[2].title": "Наша команда",
   "$.page.hero2.sections[2].members[0].name": "Володимир",
-  "$.page.hero2.sections[2].members[0].photo": "https://assets.pt-partners-legal.com/sources/team/webp/volodymyr.webp",
+  "$.page.hero2.sections[2].members[0].photo": "/sources/team/webp/volodymyr.webp",
   "$.page.hero2.sections[2].members[0].role": "Супроводжує оформлення консульського обліку",
   "$.page.hero2.sections[2].members[0].description": "Веде процес від першого звернення до результату. Допомагає з підготовкою документів, перевіряє деталі та залишається на звʼязку на кожному етапі.",
 

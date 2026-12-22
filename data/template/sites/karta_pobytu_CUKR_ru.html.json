@@ -12,8 +12,8 @@
   "$.seo.alternate_languages.ru": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ru.html",
   "$.site_panel.localization.languages.uk.url": "/sites/karta_pobytu_CUKR_ua.html",
   "$.site_panel.localization.languages.ru.url": "/sites/karta_pobytu_CUKR_ru.html",
-  "$.page.background.left": "https://assets.pt-partners-legal.com/sources/background/webp/warsaw_light_theme.webp",
-  "$.page.background.right": "https://assets.pt-partners-legal.com/sources/background/webp/documents.webp",
+  "$.page.background.left":  "/sources/background/webp/warsaw_light_theme.webp",
+  "$.page.background.right": "/sources/background/webp/documents.webp",
 
   "$.page.hero3.contacts.email.href": "mailto:volodymyrptpartners@gmail.com?subject=Карта%20побыту%20CUKR&body=Здравствуйте,",
   "$.page.hero3.id": "contacts",
@@ -84,7 +84,7 @@
   "$.page.hero2.sections[2].key": "team",
   "$.page.hero2.sections[2].title": "Наша команда",
   "$.page.hero2.sections[2].members[0].name": "Владимир",
-  "$.page.hero2.sections[2].members[0].photo": "https://assets.pt-partners-legal.com/sources/team/webp/volodymyr.webp",
+  "$.page.hero2.sections[2].members[0].photo": "/sources/team/webp/volodymyr.webp",
   "$.page.hero2.sections[2].members[0].role": "Консультационное сопровождение оформления карты CUKR",
   "$.page.hero2.sections[2].members[0].description": "Помогает разобраться в условиях процедуры, проверке документов и последовательности действий при оформлении.",
 

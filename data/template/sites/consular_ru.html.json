@@ -12,8 +12,8 @@
   "$.site_panel.localization.languages.uk.url": "/sites/consular_ua.html",
   "$.site_panel.localization.languages.ru.url": "/sites/consular_ru.html",
 
-  "$.page.background.left": "https://assets.pt-partners-legal.com/sources/background/webp/warsaw_light_theme.webp",
-  "$.page.background.right": "https://assets.pt-partners-legal.com/sources/background/webp/documents.webp",
+  "$.page.background.left":  "/sources/background/webp/warsaw_light_theme.webp",
+  "$.page.background.right": "/sources/background/webp/documents.webp",
 
   "$.page.hero3.contacts.email.href": "mailto:volodymyrptpartners@gmail.com?subject=Консульский%20учет&body=Здравствуйте,",
   "$.page.hero3.id": "contacts",
@@ -79,7 +79,7 @@
   "$.page.hero2.sections[2].key": "team",
   "$.page.hero2.sections[2].title": "Наша команда",
   "$.page.hero2.sections[2].members[0].name": "Владимир",
-  "$.page.hero2.sections[2].members[0].photo": "https://assets.pt-partners-legal.com/sources/team/webp/volodymyr.webp",
+  "$.page.hero2.sections[2].members[0].photo": "/sources/team/webp/volodymyr.webp",
   "$.page.hero2.sections[2].members[0].role": "Сопровождает оформление консульского учета",
   "$.page.hero2.sections[2].members[0].description": "Ведет процесс от первого обращения до результата. Помогает с подготовкой документов, проверяет детали и остается на связи на каждом этапе.",
 

@@ -1,13 +1,13 @@
 {% from "templates/pages/hero2_lib/accordion_base.j2" import render_accordion_item %}
 
-{% macro render_acc_team(section, key="team") %}
+{% macro render_acc_team(c_data, section, key="team") %}
   {% call render_accordion_item(key, section.title, "acc-" ~ key ~ "-content") %}
     <div class="acc-team">
       {% for member in section.members %}
         <div class="acc-team__item">
           <div class="acc-team__photo">
             <img
-              src="{{ member.photo }}"
+              src="{{ c_data.page.asset_url }}{{ member.photo }}"
               alt="{{ member.name }}"
               width="140"
               height="175"

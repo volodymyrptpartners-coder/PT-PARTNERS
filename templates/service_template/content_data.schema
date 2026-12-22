@@ -81,6 +81,7 @@
       "description": "Контентні секції сторінки.",
       "required": ["hero2"],
       "properties": {
+        "asset_url": { "type": "string" },
         "background": {
           "type": "object",
           "properties": {

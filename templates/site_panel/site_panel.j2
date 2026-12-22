@@ -1,19 +1,19 @@
 <div class="site-panel">
   <div class="site-panel__header">
     <div class="site-panel__brand">
-      <img src="{{ c_data.site_panel.brand.logo | e }}" alt="{{ c_data.site_panel.brand.name | e }}" width="50" height="40" class="site-panel__logo">
+      <img src="{{ c_data.page.asset_url }}{{ c_data.site_panel.brand.logo | e }}" alt="{{ c_data.site_panel.brand.name | e }}" width="50" height="40" class="site-panel__logo">
       <span class="site-panel__title">{{ c_data.site_panel.brand.name | e }}</span>
     </div>
     <div class="site-panel__actions">
       {{ inline_blocks.cookie_consent_part2 | safe | indent }}
       <div class="lang-switch">
         <button class="lang-switch__btn" type="button" aria-expanded="false">
-          <img src="{{ c_data.site_panel.localization.languages[c_data.site_panel.localization.current_language].flag | e }}" alt="{{ c_data.site_panel.localization.current_language | upper }}" width="24" height="16">
+          <img src="{{ c_data.page.asset_url }}{{ c_data.site_panel.localization.languages[c_data.site_panel.localization.current_language].flag | e }}" alt="{{ c_data.site_panel.localization.current_language | upper }}" width="24" height="16">
           <span>&#9662;</span>
         </button>
         <ul class="lang-switch__menu">
           {% for code, lang in c_data.site_panel.localization.languages.get_items() %}
-            <li><a href="{{ lang.url | e }}"><img src="{{ lang.flag | e }}" alt="{{ code | upper }}" width="24" height="16"></a></li>
+            <li><a href="{{ lang.url | e }}"><img src="{{ c_data.page.asset_url }}{{ lang.flag | e }}" alt="{{ code | upper }}" width="24" height="16"></a></li>
           {% endfor %}
         </ul>
       </div>

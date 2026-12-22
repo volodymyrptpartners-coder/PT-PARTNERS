@@ -1,27 +1,27 @@
 {
   "seo": {
     "open_graph": {
-      "image": "https://assets.pt-partners-legal.com/sources/logo/logo.jpg",
+      "image": "/sources/logo/logo.jpg",
       "locale": "uk_UA",
       "url": "https://pt-partners-legal.com/sites/auto_registration_ua.html",
       "title": "Супровід у реєстрації авто під ключ у Польщі",
       "description": "Супровід у реєстрації автомобіля та оформлення у Варшаві та околицях. Стандартні випадки — до 24 годин."
     },
     "twitter": {
-      "image": "https://assets.pt-partners-legal.com/sources/logo/logo.jpg",
+      "image": "/sources/logo/logo.jpg",
       "title": "Супровід у реєстрації авто у Польщі",
       "description": "Супровід у реєстрації автомобілів під ключ у Польщі."
     },
     "favicons": {
-      "svg": "https://assets.pt-partners-legal.com/sources/logo/logo_vector.svg",
+      "svg": "/sources/logo/logo_vector.svg",
       "png": {
-        "32": "https://assets.pt-partners-legal.com/sources/logo/logo_32x32.png",
-        "48": "https://assets.pt-partners-legal.com/sources/logo/logo_48x48.png",
-        "64": "https://assets.pt-partners-legal.com/sources/logo/logo_64x64.png"
+        "32": "/sources/logo/logo_32x32.png",
+        "48": "/sources/logo/logo_48x48.png",
+        "64": "/sources/logo/logo_64x64.png"
       },
       "apple": {
-        "57": "https://assets.pt-partners-legal.com/sources/logo/logo_57x57.png",
-        "60": "https://assets.pt-partners-legal.com/sources/logo/logo_60x60.png"
+        "57": "/sources/logo/logo_57x57.png",
+        "60": "/sources/logo/logo_60x60.png"
       }
     },
     "language": "uk",
@@ -38,20 +38,20 @@
   },
   "site_panel": {
     "brand": {
-      "name": "PT&PARTNERS",
-      "logo": "https://assets.pt-partners-legal.com/sources/logo/logo_vector.svg"
+      "logo": "/sources/logo/logo_vector.svg",
+      "name": "PT&PARTNERS"
     },
     "localization": {
       "default_language": "uk",
       "languages": {
         "uk": {
           "name": "Українська",
-          "flag": "https://assets.pt-partners-legal.com/sources/flags/ua-flag.svg",
+          "flag": "/sources/flags/ua-flag.svg",
           "url": "/sites/auto_registration_ua.html"
         },
         "ru": {
           "name": "Русский",
-          "flag": "https://assets.pt-partners-legal.com/sources/flags/ru-flag.svg",
+          "flag": "/sources/flags/ru-flag.svg",
           "url": "/sites/auto_registration_ru.html"
         }
       },
@@ -64,7 +64,7 @@
       "title": "Ця веб-сторінка використовує файли cookie.",
       "description": "Ми використовуємо файли cookie для персоналізації контенту та реклами, інтеграції функцій соціальних мереж та аналізу нашого трафіку. Ми також ділимося інформацією про те, як ви використовуєте наш сайт, з нашими партнерами з соціальних мереж, реклами та аналітики. Вони можуть поєднувати її з іншою інформацією, яку ви їм надали або яку вони зібрали під час використання вами їхніх послуг.",
       "policy": {
-        "url": "https://assets.pt-partners-legal.com/sources/sites/cookie_policy_ua.html"
+        "url": "/sources/sites/cookie_policy_ua.html"
       },
       "actions": {
         "apply": "Застосувати",
@@ -101,6 +101,7 @@
     }
   },
   "page": {
+    "asset_url": "https://assets.pt-partners-legal.com",
     "hero2": {
       "sections": [
         {
@@ -191,13 +192,13 @@
           "members": [
             {
               "name": "Володимир",
-              "photo": "https://assets.pt-partners-legal.com/sources/team/webp/volodymyr.webp",
+              "photo": "/sources/team/webp/volodymyr.webp",
               "role": "Супроводжує реєстрацію та перереєстрацію автомобіля",
               "description": "Веде процес реєстрації автомобіля від першого звернення до завершення оформлення. Перевіряє документи, координує подачу."
             },
             {
               "name": "Рената",
-              "photo": "https://assets.pt-partners-legal.com/sources/team/webp/renata.webp",
+              "photo": "/sources/team/webp/renata.webp",
               "role": "Супроводжує реєстрацію та перереєстрацію автомобіля",
               "description": "Супроводжує процес реєстрації автомобіля на всіх етапах — від старту до фінального результату."
             }
@@ -206,19 +207,19 @@
         {
           "photos": [
             {
-              "src": "https://assets.pt-partners-legal.com/sources/office/webp/office_image.webp",
+              "src": "/sources/office/webp/office_image.webp",
               "alt": "Вхід до офісу PT&PARTNERS у Piaseczno"
             },
             {
-              "src": "https://assets.pt-partners-legal.com/sources/office/webp/cup_with_logo.webp",
+              "src": "/sources/office/webp/cup_with_logo.webp",
               "alt": "Cups PT&PARTNERS"
             },
             {
-              "src": "https://assets.pt-partners-legal.com/sources/office/webp/logo_from_google_maps.webp",
+              "src": "/sources/office/webp/logo_from_google_maps.webp",
               "alt": "Logo PT&PARTNERS"
             },
             {
-              "src": "https://assets.pt-partners-legal.com/sources/office/webp/car_nomers.webp",
+              "src": "/sources/office/webp/car_nomers.webp",
               "alt": "car numbers and docs"
             }
           ],
@@ -303,8 +304,8 @@
       "id": "contacts"
     },
     "background": {
-      "left": "https://assets.pt-partners-legal.com/sources/background/webp/warsaw_light_theme.webp",
-      "right": "https://assets.pt-partners-legal.com/sources/background/webp/car_light_theme.webp"
+      "left": "/sources/background/webp/warsaw_light_theme.webp",
+      "right": "/sources/background/webp/car_light_theme.webp"
     },
     "hero1": {
       "title": "Супровід реєстрації авто у Польщі",

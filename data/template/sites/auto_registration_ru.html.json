@@ -17,8 +17,8 @@
     "$.site_panel.localization.languages.uk.url": "/sites/auto_registration_ua.html",
     "$.site_panel.localization.languages.ru.url": "/sites/auto_registration_ru.html",
 
-    "$.page.background.left": "https://assets.pt-partners-legal.com/sources/background/webp/warsaw_light_theme.webp",
-    "$.page.background.right": "https://assets.pt-partners-legal.com/sources/background/webp/car_light_theme.webp",
+    "$.page.background.left":  "/sources/background/webp/warsaw_light_theme.webp",
+    "$.page.background.right": "/sources/background/webp/car_light_theme.webp",
 
     "$.page.hero3.contacts.email.href": "mailto:volodymyrptpartners@gmail.com?subject=Регистрация%20авто&body=Привет,",
     "$.page.hero3.id": "contacts",
@@ -97,11 +97,11 @@
     "$.page.hero2.sections[2].key": "team",
     "$.page.hero2.sections[2].title": "Наша команда",
     "$.page.hero2.sections[2].members[0].name": "Владимир",
-    "$.page.hero2.sections[2].members[0].photo": "https://assets.pt-partners-legal.com/sources/team/webp/volodymyr.webp",
+    "$.page.hero2.sections[2].members[0].photo": "/sources/team/webp/volodymyr.webp",
     "$.page.hero2.sections[2].members[0].role": "Сопровождает регистрацию и перерегистрацию автомобиля",
     "$.page.hero2.sections[2].members[0].description": "Ведет процесс регистрации автомобиля от первого обращения до завершения оформления. Проверяет документы, координирует их подачу.",
     "$.page.hero2.sections[2].members[1].name": "Рената",
-    "$.page.hero2.sections[2].members[1].photo": "https://assets.pt-partners-legal.com/sources/team/webp/renata.webp",
+    "$.page.hero2.sections[2].members[1].photo": "/sources/team/webp/renata.webp",
     "$.page.hero2.sections[2].members[1].role": "Сопровождает регистрацию и перерегистрацию автомобиля",
     "$.page.hero2.sections[2].members[1].description": "Сопровождает процесс регистрации автомобиля на всех этапах — от начала до окончательного результата."
 }

@@ -1,6 +1,6 @@
 {% from "templates/pages/hero2_lib/accordion_base.j2" import render_accordion_item %}
 
-{% macro render_acc_process(section, key="process") %}
+{% macro render_acc_process(c_data, section, key="process") %}
   {% call render_accordion_item(key, section.title, "acc-" ~ key ~ "-content") %}
     <section class="acc-process">
       <h2 class="acc-process__title">{{ section.title }}</h2>

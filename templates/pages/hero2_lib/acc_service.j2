@@ -1,6 +1,6 @@
 {% from "templates/pages/hero2_lib/accordion_base.j2" import render_accordion_item %}
 
-{% macro render_acc_service(section, key="service") %}
+{% macro render_acc_service(c_data, section, key="service") %}
   {% call render_accordion_item(key, section.title, "acc-" ~ key ~ "-content") %}
     <div class="acc-service">
       <div class="acc-service__lead">

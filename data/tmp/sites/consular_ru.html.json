@@ -1,27 +1,27 @@
 {
   "seo": {
     "open_graph": {
-      "image": "https://assets.pt-partners-legal.com/sources/logo/logo.jpg",
+      "image": "/sources/logo/logo.jpg",
       "locale": "ru_RU",
       "url": "https://pt-partners-legal.com/sites/consular_ru.html",
       "title": "Консульский учет в Польше — PT&PARTNERS",
       "description": "Помогаем гражданам Украины быстро и без проблем встать на консульский учет в Польше. Сроки — до 10 дней, стоимость — 380 zł."
     },
     "twitter": {
-      "image": "https://assets.pt-partners-legal.com/sources/logo/logo.jpg",
+      "image": "/sources/logo/logo.jpg",
       "title": "Консульский учет в Польше",
       "description": "Сопровождение оформления консульского учета граждан Украины в Польше. Проверка документов, подача и сопровождение."
     },
     "favicons": {
-      "svg": "https://assets.pt-partners-legal.com/sources/logo/logo_vector.svg",
+      "svg": "/sources/logo/logo_vector.svg",
       "png": {
-        "32": "https://assets.pt-partners-legal.com/sources/logo/logo_32x32.png",
-        "48": "https://assets.pt-partners-legal.com/sources/logo/logo_48x48.png",
-        "64": "https://assets.pt-partners-legal.com/sources/logo/logo_64x64.png"
+        "32": "/sources/logo/logo_32x32.png",
+        "48": "/sources/logo/logo_48x48.png",
+        "64": "/sources/logo/logo_64x64.png"
       },
       "apple": {
-        "57": "https://assets.pt-partners-legal.com/sources/logo/logo_57x57.png",
-        "60": "https://assets.pt-partners-legal.com/sources/logo/logo_60x60.png"
+        "57": "/sources/logo/logo_57x57.png",
+        "60": "/sources/logo/logo_60x60.png"
       }
     },
     "language": "ru",
@@ -38,20 +38,20 @@
   },
   "site_panel": {
     "brand": {
-      "name": "PT&PARTNERS",
-      "logo": "https://assets.pt-partners-legal.com/sources/logo/logo_vector.svg"
+      "logo": "/sources/logo/logo_vector.svg",
+      "name": "PT&PARTNERS"
     },
     "localization": {
       "default_language": "uk",
       "languages": {
         "uk": {
           "name": "Українська",
-          "flag": "https://assets.pt-partners-legal.com/sources/flags/ua-flag.svg",
+          "flag": "/sources/flags/ua-flag.svg",
           "url": "/sites/consular_ua.html"
         },
         "ru": {
           "name": "Русский",
-          "flag": "https://assets.pt-partners-legal.com/sources/flags/ru-flag.svg",
+          "flag": "/sources/flags/ru-flag.svg",
           "url": "/sites/consular_ru.html"
         }
       },
@@ -64,7 +64,7 @@
       "title": "Этот веб-сайт использует файлы cookie.",
       "description": "Мы используем файлы cookie для персонализации контента и рекламы, интеграции функций социальных сетей и анализа нашего трафика. Мы также делимся информацией о том, как вы используете наш сайт, с нашими партнёрами по социальным сетям, рекламе и аналитике. Они могут объединять её с другой информацией, которую вы предоставили им или которую они собрали во время использования вами их услуг.",
       "policy": {
-        "url": "https://assets.pt-partners-legal.com/sources/sites/cookie_policy_ru.html"
+        "url": "/sources/sites/cookie_policy_ru.html"
       },
       "actions": {
         "apply": "Применить",
@@ -101,6 +101,7 @@
     }
   },
   "page": {
+    "asset_url": "https://assets.pt-partners-legal.com",
     "hero2": {
       "sections": [
         {
@@ -198,7 +199,7 @@
           "members": [
             {
               "name": "Владимир",
-              "photo": "https://assets.pt-partners-legal.com/sources/team/webp/volodymyr.webp",
+              "photo": "/sources/team/webp/volodymyr.webp",
               "role": "Сопровождает оформление консульского учета",
               "description": "Ведет процесс от первого обращения до результата. Помогает с подготовкой документов, проверяет детали и остается на связи на каждом этапе."
             }
@@ -207,19 +208,19 @@
         {
           "photos": [
             {
-              "src": "https://assets.pt-partners-legal.com/sources/office/webp/office_image.webp",
+              "src": "/sources/office/webp/office_image.webp",
               "alt": "Вход в офис PT&PARTNERS в Piaseczno"
             },
             {
-              "src": "https://assets.pt-partners-legal.com/sources/office/webp/cup_with_logo.webp",
+              "src": "/sources/office/webp/cup_with_logo.webp",
               "alt": "Чашки PT&PARTNERS"
             },
             {
-              "src": "https://assets.pt-partners-legal.com/sources/office/webp/logo_from_google_maps.webp",
+              "src": "/sources/office/webp/logo_from_google_maps.webp",
               "alt": "Логотип PT&PARTNERS"
             },
             {
-              "src": "https://assets.pt-partners-legal.com/sources/office/webp/car_nomers.webp",
+              "src": "/sources/office/webp/car_nomers.webp",
               "alt": "Автомобильные номера и документы"
             }
           ],
@@ -296,8 +297,8 @@
       "id": "contacts"
     },
     "background": {
-      "left": "https://assets.pt-partners-legal.com/sources/background/webp/warsaw_light_theme.webp",
-      "right": "https://assets.pt-partners-legal.com/sources/background/webp/documents.webp"
+      "left": "/sources/background/webp/warsaw_light_theme.webp",
+      "right": "/sources/background/webp/documents.webp"
     },
     "hero1": {
       "title": "Консульский учет в Польше",

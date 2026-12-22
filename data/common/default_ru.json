@@ -8,7 +8,7 @@
 
   "$.site_panel.cookie_consent.title": "Этот веб-сайт использует файлы cookie.",
   "$.site_panel.cookie_consent.description": "Мы используем файлы cookie для персонализации контента и рекламы, интеграции функций социальных сетей и анализа нашего трафика. Мы также делимся информацией о том, как вы используете наш сайт, с нашими партнёрами по социальным сетям, рекламе и аналитике. Они могут объединять её с другой информацией, которую вы предоставили им или которую они собрали во время использования вами их услуг.",
-  "$.site_panel.cookie_consent.policy.url": "https://assets.pt-partners-legal.com/sources/sites/cookie_policy_ru.html",
+  "$.site_panel.cookie_consent.policy.url": "/sources/sites/cookie_policy_ru.html",
   "$.site_panel.cookie_consent.actions.apply": "Применить",
   "$.site_panel.cookie_consent.actions.accept_all": "Принять все",
   "$.site_panel.cookie_consent.actions.deny_all": "Отклонить все",

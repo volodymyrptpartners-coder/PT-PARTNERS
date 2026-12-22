@@ -9,7 +9,7 @@
 
   <meta property="og:title" content="{{ c_data.seo.open_graph.title | e }}">
   <meta property="og:description" content="{{ c_data.seo.open_graph.description | e }}">
-  <meta property="og:image" content="{{ c_data.seo.open_graph.image | e }}">
+  <meta property="og:image" content="{{ c_data.page.asset_url }}{{ c_data.seo.open_graph.image | e }}">
   <meta property="og:url" content="{{ c_data.seo.open_graph.url | e }}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="{{ c_data.seo.open_graph.locale | e }}">
@@ -39,14 +39,14 @@
     rel="icon"
     type="image/svg+xml"
     sizes="any"
-    href="{{ c_data.seo.favicons.svg | e }}">
+    href="{{ c_data.page.asset_url }}{{ c_data.seo.favicons.svg | e }}">
 
   {% for size, favicon in c_data.seo.favicons.png.get_items() %}
   <link
     rel="icon"
     type="image/png"
     sizes="{{ size }}x{{ size }}"
-    href="{{ favicon | e }}">
+    href="{{ c_data.page.asset_url }}{{ favicon | e }}">
   {% endfor %}
 
   {% for size, apple_icon in c_data.seo.favicons.apple.get_items() %}
@@ -54,19 +54,21 @@
     rel="apple-touch-icon"
     type="image/png"
     sizes="{{ size }}x{{ size }}"
-    href="{{ apple_icon | e }}">
+    href="{{ c_data.page.asset_url }}{{ apple_icon | e }}">
   {% endfor %}
 
-  <link rel="preload" as="image" href="{{ c_data.page.background.right }}" media="(min-width: 1024px)" fetchpriority="high">
-  <link rel="preload" as="image" href="{{ c_data.page.background.left }}" media="(min-width: 1024px)" fetchpriority="high">
+  <link rel="preload" as="image" href="{{ c_data.page.asset_url }}{{ c_data.page.background.right }}" media="(min-width: 1024px)" fetchpriority="high">
+  <link rel="preload" as="image" href="{{ c_data.page.asset_url }}{{ c_data.page.background.left }}" media="(min-width: 1024px)" fetchpriority="high">
 
-  {{ inline_blocks.css_link | safe | indent }}
+  <link rel="stylesheet" href="{{ c_data.page.asset_url }}{{ inline_blocks.css_link | safe }}" /> 
   {{ inline_blocks.cookie_consent_part1 | safe | indent }}
-  {{ inline_blocks.js_link | safe | indent }}
+  <script src="{{ c_data.page.asset_url }}{{ inline_blocks.js_link | safe }}" defer></script>
+
+
   <style>
     @media (min-width: 1024px) {
-      .main_left { background-image: url("{{ c_data.page.background.left }}"); }
-      .main_right { background-image: url("{{ c_data.page.background.right }}"); }
+      .main_left { background-image: url("{{ c_data.page.asset_url }}{{ c_data.page.background.left }}"); }
+      .main_right { background-image: url("{{ c_data.page.asset_url }}{{ c_data.page.background.right }}"); }
     }
   </style>
 </head>

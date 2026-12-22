@@ -19,13 +19,13 @@
     {% for section in c_data.page.hero2.sections %}
       {% set sec_key = section.type ~ "_" ~ loop.index %}
       {% if section.type in ["acc_service", "acc_service1"] %}
-        {{ render_acc_service(section, sec_key) }}
+        {{ render_acc_service(c_data,section, sec_key) }}
       {% elif section.type == "acc_process" %}
-        {{ render_acc_process(section, sec_key) }}
+        {{ render_acc_process(c_data,section, sec_key) }}
       {% elif section.type == "acc_team" %}
-        {{ render_acc_team(section, sec_key) }}
+        {{ render_acc_team(c_data, section, sec_key) }}
       {% elif section.type == "acc_office" %}
-        {{ render_acc_office(section, sec_key) }}
+        {{ render_acc_office(c_data, section, sec_key) }}
       {% endif %}
     {% endfor %}
   </section>
