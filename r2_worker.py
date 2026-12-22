@@ -1,38 +1,22 @@
 from __future__ import annotations
 
-import argparse
+from entry_point2 import get_config, get_urls
 import os
 from pathlib import Path
 
-WORKER_JS = """export default {
+WORKER_JS ="""
+
+export default {
   async fetch(request, env) {
-    const url = new URL(request.url);
-    const rawPath = decodeURIComponent(url.pathname.replace(/^\\/+/, ""));
-    const path = rawPath || "index.html";
+    const path = decodeURIComponent(new URL(request.url).pathname.slice(1)) || "index.html";
+    const status = path_list.has(path) ? 200 : 404;
+    const obj = await env.BUCKET.get(status === 200 ? path : "404.html");
 
-    let obj = await env.BUCKET.get(path);
-
-    // Підтримка шляхів без .html (наприклад, /sites/consular_ua)
-    if (!obj && !path.endsWith(".html") && !path.includes(".")) {
-      obj = await env.BUCKET.get(`${path}.html`);
-    }
-
-    if (obj) {
-      const headers = new Headers();
-      obj.writeHttpMetadata(headers);
-      headers.set("etag", obj.httpEtag);
-      return new Response(obj.body, { headers, status: 200 });
-    }
-
-    const page404 = await env.BUCKET.get("404.html");
     const headers = new Headers();
-    if (page404) {
-      page404.writeHttpMetadata(headers);
-      headers.set("etag", page404.httpEtag);
-      return new Response(page404.body, { headers, status: 404 });
-    }
+    obj.writeHttpMetadata(headers);
+    headers.set("etag", obj.httpEtag);
 
-    return new Response("Not Found", { status: 404 });
+    return new Response(obj.body, { headers, status });
   },
 };
 """
@@ -51,36 +35,24 @@ pattern = "pt-partners-legal.com/*"
 zone_name = "pt-partners-legal.com"
 """
 
-
+WORKER_NAME = os.environ.get("R2_WORKER_NAME", "r2-site-router")
+BUCKET_NAME = os.environ.get("R2_BUCKET_NAME", "my-r2-bucket")
 def main() -> None:
-    parser = argparse.ArgumentParser(
-        description="Generate worker.js and wrangler.toml inside generation_artifacts/."
-    )
-    parser.add_argument(
-        "--out-dir",
-        default="generation_artifacts",
-        help="Target directory (default: generation_artifacts)",
-    )
-    parser.add_argument(
-        "--bucket",
-        default=os.environ.get("R2_BUCKET_NAME", "my-r2-bucket"),
-        help="R2 bucket name (default: R2_BUCKET_NAME env var)",
-    )
-    parser.add_argument(
-        "--name",
-        default="r2-site-router",
-        help="Cloudflare Worker name (default: r2-site-router)",
-    )
-    args = parser.parse_args()
+    config = get_config()
+    urls = [ u.lstrip('/')  for u, _ in get_urls(config=config)]
+    urls.append("index.html")
 
-    out_dir = Path(args.out_dir)
+    start_JS = f'const path_list = new Set({urls});'
+    print("URLS: ",urls)
+
+    out_dir = Path(config["sites_directory"])
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    (out_dir / "worker.js").write_text(WORKER_JS, encoding="utf-8")
+    (out_dir / "worker.js").write_text(start_JS + WORKER_JS, encoding="utf-8")
     (out_dir / "wrangler.toml").write_text(
         WRANGLER_TOML_TEMPLATE.format(
-            worker_name=args.name,
-            bucket_name=args.bucket,
+            worker_name=WORKER_NAME,
+            bucket_name=BUCKET_NAME,
         ),
         encoding="utf-8",
     )

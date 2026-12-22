@@ -18,8 +18,8 @@
     "$.site_panel.localization.languages.ru.url": "/sites/auto_registration_ru.html",
 
 
-    "$.page.background.left": "/sources/background/webp/warsaw_light_theme.webp",
-    "$.page.background.right": "/sources/background/webp/car_light_theme.webp",
+    "$.page.background.left": "https://assets.pt-partners-legal.com/sources/background/webp/warsaw_light_theme.webp",
+    "$.page.background.right": "https://assets.pt-partners-legal.com/sources/background/webp/car_light_theme.webp",
 
     "$.page.hero3.contacts.email.href": "mailto:volodymyrptpartners@gmail.com?subject=Реєстрація%20авто&body=Привіт,",
     "$.page.hero3.id": "contacts",
@@ -105,29 +105,12 @@
   "$.page.hero2.sections[2].key": "team",
   "$.page.hero2.sections[2].title": "Наша команда",
   "$.page.hero2.sections[2].members[0].name": "Володимир",
-  "$.page.hero2.sections[2].members[0].photo": "/sources/team/webp/volodymyr.webp",
+  "$.page.hero2.sections[2].members[0].photo": "https://assets.pt-partners-legal.com/sources/team/webp/volodymyr.webp",
   "$.page.hero2.sections[2].members[0].role": "Супроводжує реєстрацію та перереєстрацію автомобіля",
   "$.page.hero2.sections[2].members[0].description": "Веде процес реєстрації автомобіля від першого звернення до завершення оформлення. Перевіряє документи, координує подачу.",
   "$.page.hero2.sections[2].members[1].name": "Рената",
-  "$.page.hero2.sections[2].members[1].photo": "/sources/team/webp/renata.webp",
+  "$.page.hero2.sections[2].members[1].photo": "https://assets.pt-partners-legal.com/sources/team/webp/renata.webp",
   "$.page.hero2.sections[2].members[1].role": "Супроводжує реєстрацію та перереєстрацію автомобіля",
-  "$.page.hero2.sections[2].members[1].description": "Супроводжує процес реєстрації автомобіля на всіх етапах — від старту до фінального результату.",
-  "$.page.hero2.sections[3].type": "acc_office",
-  "$.page.hero2.sections[3].key": "office",
-  "$.page.hero2.sections[3].title": "Наш офіс у Польщі",
-  "$.page.hero2.sections[3].name": "PT&PARTNERS",
-  "$.page.hero2.sections[3].address.label": "Адреса:",
-  "$.page.hero2.sections[3].address.value": "ul. Raszynska 7 , 05-500 Piaseczno, Польща",
-  "$.page.hero2.sections[3].note": "Прийом здійснюється за попереднім записом.",
-  "$.page.hero2.sections[3].map.url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-  "$.page.hero2.sections[3].map.label": "Перевірити локацію в Google Maps",
-  "$.page.hero2.sections[3].photos[0].src": "/sources/office/webp/office_image.webp",
-  "$.page.hero2.sections[3].photos[0].alt": "Вхід до офісу PT&PARTNERS у Piaseczno",
-  "$.page.hero2.sections[3].photos[1].src": "/sources/office/webp/cup_with_logo.webp",
-  "$.page.hero2.sections[3].photos[1].alt": "Cups PT&PARTNERS",
-  "$.page.hero2.sections[3].photos[2].src": "/sources/office/webp/logo_from_google_maps.webp",
-  "$.page.hero2.sections[3].photos[2].alt": "Logo PT&PARTNERS",
-  "$.page.hero2.sections[3].photos[3].src": "/sources/office/webp/car_nomers.webp",
-  "$.page.hero2.sections[3].photos[3].alt": "car numbers and docs"
+  "$.page.hero2.sections[2].members[1].description": "Супроводжує процес реєстрації автомобіля на всіх етапах — від старту до фінального результату."
 }
 

@@ -7,7 +7,7 @@ auto_comments: True
 json_schema_disable: False
 jinja2_strict: True
 seo_scanner_exclude: ['generation_artifacts/index.html','generation_artifacts/404.html']
-
+seo_scanner_urls: ['https://assets.pt-partners-legal.com']
 
 source_dir: "sources/"
 site_url: "https://pt-partners-legal.com"

@@ -1,27 +1,27 @@
 {
   "seo": {
     "open_graph": {
-      "image": "https://pt-partners-legal.com/sources/logo/logo.jpg",
+      "image": "https://assets.pt-partners-legal.com/sources/logo/logo.jpg",
       "locale": "uk_UA",
       "url": "https://pt-partners-legal.com/sites/karta_pobytu_CUKR_ua.html",
       "title": "Карта побиту CUKR у Польщі — PT&PARTNERS",
       "description": "Супровід оформлення карти побиту CUKR для громадян України зі статусом PESEL UKR у Польщі."
     },
     "twitter": {
-      "image": "https://pt-partners-legal.com/sources/logo/logo.jpg",
+      "image": "https://assets.pt-partners-legal.com/sources/logo/logo.jpg",
       "title": "Карта побиту CUKR у Польщі",
       "description": "Консультація, перевірка умов і документів та супровід оформлення карти побиту CUKR."
     },
     "favicons": {
-      "svg": "https://pt-partners-legal.com/sources/logo/logo_vector.svg",
+      "svg": "https://assets.pt-partners-legal.com/sources/logo/logo_vector.svg",
       "png": {
-        "32": "https://pt-partners-legal.com/sources/logo/logo_32x32.png",
-        "48": "https://pt-partners-legal.com/sources/logo/logo_48x48.png",
-        "64": "https://pt-partners-legal.com/sources/logo/logo_64x64.png"
+        "32": "https://assets.pt-partners-legal.com/sources/logo/logo_32x32.png",
+        "48": "https://assets.pt-partners-legal.com/sources/logo/logo_48x48.png",
+        "64": "https://assets.pt-partners-legal.com/sources/logo/logo_64x64.png"
       },
       "apple": {
-        "57": "https://pt-partners-legal.com/sources/logo/logo_57x57.png",
-        "60": "https://pt-partners-legal.com/sources/logo/logo_60x60.png"
+        "57": "https://assets.pt-partners-legal.com/sources/logo/logo_57x57.png",
+        "60": "https://assets.pt-partners-legal.com/sources/logo/logo_60x60.png"
       }
     },
     "language": "uk",
@@ -39,19 +39,19 @@
   "site_panel": {
     "brand": {
       "name": "PT&PARTNERS",
-      "logo": "https://pt-partners-legal.com/sources/logo/logo_vector.svg"
+      "logo": "https://assets.pt-partners-legal.com/sources/logo/logo_vector.svg"
     },
     "localization": {
       "default_language": "uk",
       "languages": {
         "uk": {
           "name": "Українська",
-          "flag": "/sources/flags/ua-flag.svg",
+          "flag": "https://assets.pt-partners-legal.com/sources/flags/ua-flag.svg",
           "url": "/sites/karta_pobytu_CUKR_ua.html"
         },
         "ru": {
           "name": "Русский",
-          "flag": "/sources/flags/ru-flag.svg",
+          "flag": "https://assets.pt-partners-legal.com/sources/flags/ru-flag.svg",
           "url": "/sites/karta_pobytu_CUKR_ru.html"
         }
       },
@@ -64,7 +64,7 @@
       "title": "Ця веб-сторінка використовує файли cookie.",
       "description": "Ми використовуємо файли cookie для персоналізації контенту та реклами, інтеграції функцій соціальних мереж та аналізу нашого трафіку. Ми також ділимося інформацією про те, як ви використовуєте наш сайт, з нашими партнерами з соціальних мереж, реклами та аналітики. Вони можуть поєднувати її з іншою інформацією, яку ви їм надали або яку вони зібрали під час використання вами їхніх послуг.",
       "policy": {
-        "url": "/sources/sites/cookie_policy_ua.html"
+        "url": "https://assets.pt-partners-legal.com/sources/sites/cookie_policy_ua.html"
       },
       "actions": {
         "apply": "Застосувати",
@@ -101,100 +101,7 @@
     }
   },
   "page": {
-    "hero3": {
-      "contacts": {
-        "email": {
-          "value": "volodymyrptpartners@gmail.com",
-          "copy": "volodymyrptpartners@gmail.com",
-          "label": "Написати листа",
-          "href": "mailto:volodymyrptpartners@gmail.com?subject=Карта%20побиту%20CUKR&body=Привіт,"
-        },
-        "phone": {
-          "value": "+48 512 354 436",
-          "href": "tel:+48512354436",
-          "copy": "tel:+48512354436",
-          "label": "Зателефонувати"
-        },
-        "telegram": {
-          "value": "@VolodymyrPtPartners",
-          "href": "https://t.me/VolodymyrPtPartners",
-          "copy": "@VolodymyrPtPartners",
-          "label": "Відкрити в Telegram"
-        },
-        "whatsapp": {
-          "value": "+48 512 354 436",
-          "href": "https://wa.me/48512354436",
-          "copy": "https://wa.me/48512354436",
-          "label": "Написати в WhatsApp"
-        },
-        "location": {
-          "value": "PT&PARTNERS",
-          "href": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-          "copy": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-          "label": "Відкрити в Google Maps"
-        }
-      },
-      "floating_actions": {
-        "telegram": "https://t.me/VolodymyrPtPartners",
-        "phone": "tel:+48512354436"
-      },
-      "title": "Замовити",
-      "subtitle": "Зв’яжіться з нами через Telegram або зателефонуйте для швидкої консультації.",
-      "id": "contacts"
-    },
     "hero2": {
-      "accordion": {
-        "office": {
-          "title": "Наш офіс у Польщі",
-          "name": "PT&PARTNERS",
-          "address": {
-            "label": "Адреса:",
-            "value": "ul. Raszynska 7 , 05-500 Piaseczno, Польща"
-          },
-          "note": "Прийом здійснюється за попереднім записом.",
-          "map": {
-            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-            "label": "Перевірити локацію в Google Maps"
-          },
-          "photos": [
-            {
-              "src": "/sources/office/webp/office_image.webp",
-              "alt": "Вхід до офісу PT&PARTNERS у Piaseczno"
-            },
-            {
-              "src": "/sources/office/webp/cup_with_logo.webp",
-              "alt": "Cups PT&PARTNERS"
-            },
-            {
-              "src": "/sources/office/webp/logo_from_google_maps.webp",
-              "alt": "Logo PT&PARTNERS"
-            },
-            {
-              "src": "/sources/office/webp/car_nomers.webp",
-              "alt": "car numbers and docs"
-            }
-          ]
-        }
-      },
-      "title": "Оформлення карти побиту CUKR",
-      "features": [
-        {
-          "icon": "🔎",
-          "text": "Перевірка права на отримання карти CUKR"
-        },
-        {
-          "icon": "📋",
-          "text": "Підготовка та перевірка документів"
-        },
-        {
-          "icon": "💻",
-          "text": "Супровід електронної заяви через MOS"
-        },
-        {
-          "icon": "🤝",
-          "text": "Консультаційна підтримка на етапах оформлення"
-        }
-      ],
       "sections": [
         {
           "type": "acc_service",
@@ -296,13 +203,35 @@
           "members": [
             {
               "name": "Володимир",
-              "photo": "/sources/team/webp/volodymyr.webp",
+              "photo": "https://assets.pt-partners-legal.com/sources/team/webp/volodymyr.webp",
               "role": "Консультаційний супровід оформлення карти CUKR",
               "description": "Допомагає розібратися з умовами процедури, перевіркою документів і послідовністю дій під час оформлення."
             }
           ]
         },
         {
+          "photos": [
+            {
+              "src": "https://assets.pt-partners-legal.com/sources/office/webp/office_image.webp",
+              "alt": "Вхід до офісу PT&PARTNERS у Piaseczno"
+            },
+            {
+              "src": "https://assets.pt-partners-legal.com/sources/office/webp/cup_with_logo.webp",
+              "alt": "Cups PT&PARTNERS"
+            },
+            {
+              "src": "https://assets.pt-partners-legal.com/sources/office/webp/logo_from_google_maps.webp",
+              "alt": "Logo PT&PARTNERS"
+            },
+            {
+              "src": "https://assets.pt-partners-legal.com/sources/office/webp/car_nomers.webp",
+              "alt": "car numbers and docs"
+            }
+          ],
+          "map": {
+            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+            "label": "Перевірити локацію в Google Maps"
+          },
           "type": "acc_office",
           "key": "office",
           "title": "Наш офіс у Польщі",
@@ -311,35 +240,73 @@
             "label": "Адреса:",
             "value": "ul. Raszynska 7 , 05-500 Piaseczno, Польща"
           },
-          "note": "Прийом здійснюється за попереднім записом.",
-          "map": {
-            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-            "label": "Перевірити локацію в Google Maps"
-          },
-          "photos": [
-            {
-              "src": "/sources/office/webp/office_image.webp",
-              "alt": "Вхід до офісу PT&PARTNERS у Piaseczno"
-            },
-            {
-              "src": "/sources/office/webp/cup_with_logo.webp",
-              "alt": "Cups PT&PARTNERS"
-            },
-            {
-              "src": "/sources/office/webp/logo_from_google_maps.webp",
-              "alt": "Logo PT&PARTNERS"
-            },
-            {
-              "src": "/sources/office/webp/car_nomers.webp",
-              "alt": "car numbers and docs"
-            }
-          ]
+          "note": "Прийом здійснюється за попереднім записом."
+        }
+      ],
+      "title": "Оформлення карти побиту CUKR",
+      "features": [
+        {
+          "icon": "🔎",
+          "text": "Перевірка права на отримання карти CUKR"
+        },
+        {
+          "icon": "📋",
+          "text": "Підготовка та перевірка документів"
+        },
+        {
+          "icon": "💻",
+          "text": "Супровід електронної заяви через MOS"
+        },
+        {
+          "icon": "🤝",
+          "text": "Консультаційна підтримка на етапах оформлення"
         }
       ]
     },
+    "hero3": {
+      "contacts": {
+        "email": {
+          "value": "volodymyrptpartners@gmail.com",
+          "copy": "volodymyrptpartners@gmail.com",
+          "label": "Написати листа",
+          "href": "mailto:volodymyrptpartners@gmail.com?subject=Карта%20побиту%20CUKR&body=Привіт,"
+        },
+        "phone": {
+          "value": "+48 512 354 436",
+          "href": "tel:+48512354436",
+          "copy": "tel:+48512354436",
+          "label": "Зателефонувати"
+        },
+        "telegram": {
+          "value": "@VolodymyrPtPartners",
+          "href": "https://t.me/VolodymyrPtPartners",
+          "copy": "@VolodymyrPtPartners",
+          "label": "Відкрити в Telegram"
+        },
+        "whatsapp": {
+          "value": "+48 512 354 436",
+          "href": "https://wa.me/48512354436",
+          "copy": "https://wa.me/48512354436",
+          "label": "Написати в WhatsApp"
+        },
+        "location": {
+          "value": "PT&PARTNERS",
+          "href": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+          "copy": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+          "label": "Відкрити в Google Maps"
+        }
+      },
+      "floating_actions": {
+        "telegram": "https://t.me/VolodymyrPtPartners",
+        "phone": "tel:+48512354436"
+      },
+      "title": "Замовити",
+      "subtitle": "Зв’яжіться з нами через Telegram або зателефонуйте для швидкої консультації.",
+      "id": "contacts"
+    },
     "background": {
-      "left": "/sources/background/webp/warsaw_light_theme.webp",
-      "right": "/sources/background/webp/documents.webp"
+      "left": "https://assets.pt-partners-legal.com/sources/background/webp/warsaw_light_theme.webp",
+      "right": "https://assets.pt-partners-legal.com/sources/background/webp/documents.webp"
     },
     "hero1": {
       "title": "Карта побиту CUKR у Польщі",

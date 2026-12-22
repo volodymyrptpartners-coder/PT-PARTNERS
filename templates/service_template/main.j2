@@ -23,7 +23,7 @@
 
   <link rel="canonical" href="{{ c_data.seo.canonical | e }}">
 
-  {% for language_code, language in c_data.seo.alternate_languages.items() %}
+  {% for language_code, language in c_data.seo.alternate_languages.get_items() %}
   <link
     rel="alternate"
     hreflang="{{ language_code | e }}"
@@ -41,7 +41,7 @@
     sizes="any"
     href="{{ c_data.seo.favicons.svg | e }}">
 
-  {% for size, favicon in c_data.seo.favicons.png.items() %}
+  {% for size, favicon in c_data.seo.favicons.png.get_items() %}
   <link
     rel="icon"
     type="image/png"
@@ -49,7 +49,7 @@
     href="{{ favicon | e }}">
   {% endfor %}
 
-  {% for size, apple_icon in c_data.seo.favicons.apple.items() %}
+  {% for size, apple_icon in c_data.seo.favicons.apple.get_items() %}
   <link
     rel="apple-touch-icon"
     type="image/png"

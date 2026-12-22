@@ -1,27 +1,27 @@
 {
   "seo": {
     "open_graph": {
-      "image": "https://pt-partners-legal.com/sources/logo/logo.jpg",
+      "image": "https://assets.pt-partners-legal.com/sources/logo/logo.jpg",
       "locale": "ru_RU",
       "url": "https://pt-partners-legal.com/sites/auto_registration_ru.html",
       "title": "Сопровождение при регистрации авто под ключ в Польше",
       "description": "Сопровождение при регистрации автомобиля и оформлении документов в Варшаве и окрестностях. Стандартные случаи — до 24 часов."
     },
     "twitter": {
-      "image": "https://pt-partners-legal.com/sources/logo/logo.jpg",
+      "image": "https://assets.pt-partners-legal.com/sources/logo/logo.jpg",
       "title": "Сопровождение при регистрации авто в Польше",
       "description": "Сопровождение при регистрации автомобилей под ключ в Польше."
     },
     "favicons": {
-      "svg": "https://pt-partners-legal.com/sources/logo/logo_vector.svg",
+      "svg": "https://assets.pt-partners-legal.com/sources/logo/logo_vector.svg",
       "png": {
-        "32": "https://pt-partners-legal.com/sources/logo/logo_32x32.png",
-        "48": "https://pt-partners-legal.com/sources/logo/logo_48x48.png",
-        "64": "https://pt-partners-legal.com/sources/logo/logo_64x64.png"
+        "32": "https://assets.pt-partners-legal.com/sources/logo/logo_32x32.png",
+        "48": "https://assets.pt-partners-legal.com/sources/logo/logo_48x48.png",
+        "64": "https://assets.pt-partners-legal.com/sources/logo/logo_64x64.png"
       },
       "apple": {
-        "57": "https://pt-partners-legal.com/sources/logo/logo_57x57.png",
-        "60": "https://pt-partners-legal.com/sources/logo/logo_60x60.png"
+        "57": "https://assets.pt-partners-legal.com/sources/logo/logo_57x57.png",
+        "60": "https://assets.pt-partners-legal.com/sources/logo/logo_60x60.png"
       }
     },
     "language": "ru",
@@ -39,19 +39,19 @@
   "site_panel": {
     "brand": {
       "name": "PT&PARTNERS",
-      "logo": "https://pt-partners-legal.com/sources/logo/logo_vector.svg"
+      "logo": "https://assets.pt-partners-legal.com/sources/logo/logo_vector.svg"
     },
     "localization": {
       "default_language": "uk",
       "languages": {
         "uk": {
           "name": "Українська",
-          "flag": "/sources/flags/ua-flag.svg",
+          "flag": "https://assets.pt-partners-legal.com/sources/flags/ua-flag.svg",
           "url": "/sites/auto_registration_ua.html"
         },
         "ru": {
           "name": "Русский",
-          "flag": "/sources/flags/ru-flag.svg",
+          "flag": "https://assets.pt-partners-legal.com/sources/flags/ru-flag.svg",
           "url": "/sites/auto_registration_ru.html"
         }
       },
@@ -64,7 +64,7 @@
       "title": "Этот веб-сайт использует файлы cookie.",
       "description": "Мы используем файлы cookie для персонализации контента и рекламы, интеграции функций социальных сетей и анализа нашего трафика. Мы также делимся информацией о том, как вы используете наш сайт, с нашими партнёрами по социальным сетям, рекламе и аналитике. Они могут объединять её с другой информацией, которую вы предоставили им или которую они собрали во время использования вами их услуг.",
       "policy": {
-        "url": "/sources/sites/cookie_policy_ru.html"
+        "url": "https://assets.pt-partners-legal.com/sources/sites/cookie_policy_ru.html"
       },
       "actions": {
         "apply": "Применить",
@@ -101,104 +101,7 @@
     }
   },
   "page": {
-    "hero3": {
-      "contacts": {
-        "email": {
-          "value": "volodymyrptpartners@gmail.com",
-          "copy": "volodymyrptpartners@gmail.com",
-          "label": "Написать письмо",
-          "href": "mailto:volodymyrptpartners@gmail.com?subject=Регистрация%20авто&body=Привет,"
-        },
-        "phone": {
-          "value": "+48 512 354 436",
-          "href": "tel:+48512354436",
-          "copy": "tel:+48512354436",
-          "label": "Позвонить"
-        },
-        "telegram": {
-          "value": "@VolodymyrPtPartners",
-          "href": "https://t.me/VolodymyrPtPartners",
-          "copy": "@VolodymyrPtPartners",
-          "label": "Открыть Telegram"
-        },
-        "whatsapp": {
-          "value": "+48 512 354 436",
-          "href": "https://wa.me/48512354436",
-          "copy": "https://wa.me/48512354436",
-          "label": "Написать в WhatsApp"
-        },
-        "location": {
-          "value": "PT&PARTNERS",
-          "href": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-          "copy": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-          "label": "Открыть в Google Maps"
-        }
-      },
-      "floating_actions": {
-        "telegram": "https://t.me/VolodymyrPtPartners",
-        "phone": "tel:+48512354436"
-      },
-      "title": "Заказать услугу",
-      "subtitle": "Свяжитесь с нами через Telegram или позвоните, чтобы получить быструю консультацию.",
-      "id": "contacts"
-    },
     "hero2": {
-      "accordion": {
-        "office": {
-          "title": "Наш офис в Польше",
-          "name": "PT&PARTNERS",
-          "address": {
-            "label": "Адрес:",
-            "value": "ul. Raszynska 7, 05-500 Piaseczno, Польша"
-          },
-          "note": "Приём осуществляется по предварительной записи.",
-          "map": {
-            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-            "label": "Посмотреть расположение в Google Maps"
-          },
-          "photos": [
-            {
-              "src": "/sources/office/webp/office_image.webp",
-              "alt": "Вход в офис PT&PARTNERS в Пясечно"
-            },
-            {
-              "src": "/sources/office/webp/cup_with_logo.webp",
-              "alt": "Чашки с логотипом PT&PARTNERS"
-            },
-            {
-              "src": "/sources/office/webp/logo_from_google_maps.webp",
-              "alt": "Логотип PT&PARTNERS"
-            },
-            {
-              "src": "/sources/office/webp/car_nomers.webp",
-              "alt": "Автомобильные номера и документы"
-            }
-          ]
-        }
-      },
-      "title": "Что мы берем на себя",
-      "features": [
-        {
-          "icon": "🚘",
-          "text": "Регистрацию новых и подержанных автомобилей"
-        },
-        {
-          "icon": "🔄",
-          "text": "Перерегистрацию авто при смене владельца"
-        },
-        {
-          "icon": "📑",
-          "text": "Подготовку полного пакета документов"
-        },
-        {
-          "icon": "🏢",
-          "text": "Контакт с ужондами и страховыми компаниями"
-        },
-        {
-          "icon": "👤",
-          "text": "Полное сопровождение для частных лиц и компаний"
-        }
-      ],
       "sections": [
         {
           "type": "acc_service",
@@ -288,19 +191,41 @@
           "members": [
             {
               "name": "Владимир",
-              "photo": "/sources/team/webp/volodymyr.webp",
+              "photo": "https://assets.pt-partners-legal.com/sources/team/webp/volodymyr.webp",
               "role": "Сопровождает регистрацию и перерегистрацию автомобиля",
               "description": "Ведет процесс регистрации автомобиля от первого обращения до завершения оформления. Проверяет документы, координирует их подачу."
             },
             {
               "name": "Рената",
-              "photo": "/sources/team/webp/renata.webp",
+              "photo": "https://assets.pt-partners-legal.com/sources/team/webp/renata.webp",
               "role": "Сопровождает регистрацию и перерегистрацию автомобиля",
               "description": "Сопровождает процесс регистрации автомобиля на всех этапах — от начала до окончательного результата."
             }
           ]
         },
         {
+          "photos": [
+            {
+              "src": "https://assets.pt-partners-legal.com/sources/office/webp/office_image.webp",
+              "alt": "Вход в офис PT&PARTNERS в Piaseczno"
+            },
+            {
+              "src": "https://assets.pt-partners-legal.com/sources/office/webp/cup_with_logo.webp",
+              "alt": "Чашки PT&PARTNERS"
+            },
+            {
+              "src": "https://assets.pt-partners-legal.com/sources/office/webp/logo_from_google_maps.webp",
+              "alt": "Логотип PT&PARTNERS"
+            },
+            {
+              "src": "https://assets.pt-partners-legal.com/sources/office/webp/car_nomers.webp",
+              "alt": "Автомобильные номера и документы"
+            }
+          ],
+          "map": {
+            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+            "label": "Проверить местоположение в Google Maps"
+          },
           "type": "acc_office",
           "key": "office",
           "title": "Наш офис в Польше",
@@ -309,35 +234,77 @@
             "label": "Адрес:",
             "value": "ul. Raszynska 7 , 05-500 Piaseczno, Польша"
           },
-          "note": "Прием осуществляется по предварительной записи.",
-          "map": {
-            "url": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
-            "label": "Проверить местоположение в Google Maps"
-          },
-          "photos": [
-            {
-              "src": "/sources/office/webp/office_image.webp",
-              "alt": "Вход в офис PT&PARTNERS в Piaseczno"
-            },
-            {
-              "src": "/sources/office/webp/cup_with_logo.webp",
-              "alt": "Чашки PT&PARTNERS"
-            },
-            {
-              "src": "/sources/office/webp/logo_from_google_maps.webp",
-              "alt": "Логотип PT&PARTNERS"
-            },
-            {
-              "src": "/sources/office/webp/car_nomers.webp",
-              "alt": "Автомобильные номера и документы"
-            }
-          ]
+          "note": "Прием осуществляется по предварительной записи."
+        }
+      ],
+      "title": "Что мы берем на себя",
+      "features": [
+        {
+          "icon": "🚘",
+          "text": "Регистрацию новых и подержанных автомобилей"
+        },
+        {
+          "icon": "🔄",
+          "text": "Перерегистрацию авто при смене владельца"
+        },
+        {
+          "icon": "📑",
+          "text": "Подготовку полного пакета документов"
+        },
+        {
+          "icon": "🏢",
+          "text": "Контакт с ужондами и страховыми компаниями"
+        },
+        {
+          "icon": "👤",
+          "text": "Полное сопровождение для частных лиц и компаний"
         }
       ]
     },
+    "hero3": {
+      "contacts": {
+        "email": {
+          "value": "volodymyrptpartners@gmail.com",
+          "copy": "volodymyrptpartners@gmail.com",
+          "label": "Написать письмо",
+          "href": "mailto:volodymyrptpartners@gmail.com?subject=Регистрация%20авто&body=Привет,"
+        },
+        "phone": {
+          "value": "+48 512 354 436",
+          "href": "tel:+48512354436",
+          "copy": "tel:+48512354436",
+          "label": "Позвонить"
+        },
+        "telegram": {
+          "value": "@VolodymyrPtPartners",
+          "href": "https://t.me/VolodymyrPtPartners",
+          "copy": "@VolodymyrPtPartners",
+          "label": "Открыть Telegram"
+        },
+        "whatsapp": {
+          "value": "+48 512 354 436",
+          "href": "https://wa.me/48512354436",
+          "copy": "https://wa.me/48512354436",
+          "label": "Написать в WhatsApp"
+        },
+        "location": {
+          "value": "PT&PARTNERS",
+          "href": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+          "copy": "https://maps.app.goo.gl/zGi8iZ61D7qdbSSb6",
+          "label": "Открыть в Google Maps"
+        }
+      },
+      "floating_actions": {
+        "telegram": "https://t.me/VolodymyrPtPartners",
+        "phone": "tel:+48512354436"
+      },
+      "title": "Заказать услугу",
+      "subtitle": "Свяжитесь с нами через Telegram или позвоните, чтобы получить быструю консультацию.",
+      "id": "contacts"
+    },
     "background": {
-      "left": "/sources/background/webp/warsaw_light_theme.webp",
-      "right": "/sources/background/webp/car_light_theme.webp"
+      "left": "https://assets.pt-partners-legal.com/sources/background/webp/warsaw_light_theme.webp",
+      "right": "https://assets.pt-partners-legal.com/sources/background/webp/car_light_theme.webp"
     },
     "hero1": {
       "title": "Сопровождение регистрации авто в Польше",

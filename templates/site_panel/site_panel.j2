@@ -12,7 +12,7 @@
           <span>&#9662;</span>
         </button>
         <ul class="lang-switch__menu">
-          {% for code, lang in c_data.site_panel.localization.languages.items() %}
+          {% for code, lang in c_data.site_panel.localization.languages.get_items() %}
             <li><a href="{{ lang.url | e }}"><img src="{{ lang.flag | e }}" alt="{{ code | upper }}" width="24" height="16"></a></li>
           {% endfor %}
         </ul>
