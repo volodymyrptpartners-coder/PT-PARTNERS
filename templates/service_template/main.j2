@@ -57,15 +57,21 @@
     href="{{ apple_icon | e }}">
   {% endfor %}
 
-  <link rel="preload" as="image" href="/sources/background/webp/warsaw_light_theme.webp" fetchpriority="high">
-  <link rel="preload" as="image" href="/sources/background/webp/car_light_theme.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="{{ c_data.page.background.right }}" media="(min-width: 1024px)" fetchpriority="high">
+  <link rel="preload" as="image" href="{{ c_data.page.background.left }}" media="(min-width: 1024px)" fetchpriority="high">
 
   {{ inline_blocks.css_link | safe | indent }}
   {{ inline_blocks.cookie_consent_part1 | safe | indent }}
   {{ inline_blocks.js_link | safe | indent }}
+  <style>
+    @media (min-width: 1024px) {
+      .main_left { background-image: url("{{ c_data.page.background.left }}"); }
+      .main_right { background-image: url("{{ c_data.page.background.right }}"); }
+    }
+  </style>
 </head>
 <body>
-  <div class="main_left" style="background-image: url('{{ c_data.page.background.left }}')"></div>
+  <div class="main_left"></div>
 
   <div class="main_block">
     {{ inline_blocks.site_panel | safe | indent }}
@@ -86,7 +92,7 @@
   </div>
 
 
-  <div class="main_right" style="background-image: url('{{ c_data.page.background.right }}')"></div>
+  <div class="main_right"></div>
 </body>
 </html>
 
