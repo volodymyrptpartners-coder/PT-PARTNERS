@@ -3,22 +3,22 @@ from __future__ import annotations
 import sys
 import argparse
 import json
+import tomllib
 from pathlib import Path
 from jflat import flatten, unflatten
-import yaml
 
 BASE_PATH = Path('.')
 
 
 
 class CompilerJson:
-    def __init__(self, config_file:str='sitegen.yaml')->None:
+    def __init__(self, config_file:str='sitegen.toml')->None:
         self.config_file = config_file
 
     def setup(self)->CompilerJson:
         config_path = Path(self.config_file)
-        raw_config_yaml = config_path.read_text(encoding="utf-8")
-        config = yaml.safe_load(raw_config_yaml)
+        raw_config_toml = config_path.read_text(encoding="utf-8")
+        config = tomllib.loads(raw_config_toml)
         self.data_config = config['data_config']
         return self
 
