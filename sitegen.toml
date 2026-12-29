@@ -1,0 +1,64 @@
+template_directory= "./templates/"
+sites_directory=  "./generation_artifacts"
+js_asset_path= "/assets/js/"
+css_asset_path= "/assets/css/"
+minify= true
+auto_comments= true
+json_schema_disable= false
+jinja2_strict= true
+seo_scanner_exclude= ['generation_artifacts/index.html','generation_artifacts/404.html']
+seo_scanner_urls= ['https://assets.pt-partners-legal.com']
+
+site_url= "https://pt-partners-legal.com"
+
+
+[[data_config]]
+data_path= "data/tmp/sites/auto_registration_ua.html.json"
+template_name= "service_template"
+site_name= "auto_registration_ua.html"
+prefix= "/sites/"
+lang= "ua"
+version= "xxxx"
+
+
+[[data_config]]
+data_path="data/tmp/sites/consular_ua.html.json"
+template_name= "service_template"
+site_name= "consular_ua.html"
+prefix= "/sites/"
+lang= "ua"
+version= "xxxx"
+
+[[data_config]]
+data_path= "data/tmp/sites/karta_pobytu_CUKR_ua.html.json"
+template_name= "service_template"
+site_name= "karta_pobytu_CUKR_ua.html"
+prefix= "/sites/"
+lang= "ua"
+version= "xxxx"
+
+[[data_config]]
+data_path= "data/tmp/sites/auto_registration_ru.html.json"
+template_name= "service_template"
+site_name= "auto_registration_ru.html"
+prefix= "/sites/"
+lang= "ru"
+version= "xxxx"
+
+[[data_config]]
+data_path= "data/tmp/sites/consular_ru.html.json"
+template_name= "service_template"
+site_name= "consular_ru.html"
+prefix= "/sites/"
+lang= "ru"
+version= "xxxx"
+
+[[data_config]]
+data_path= "data/tmp/sites/karta_pobytu_CUKR_ru.html.json"
+template_name= "service_template"
+site_name= "karta_pobytu_CUKR_ru.html"
+prefix= "/sites/"
+lang= "ru"
+version= "xxxx"
+
+
