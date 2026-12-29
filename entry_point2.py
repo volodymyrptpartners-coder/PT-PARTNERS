@@ -1,6 +1,6 @@
 from pathlib import Path
 import html
-import yaml
+import tomllib
 
 INDEX_HTML = """<!doctype html>
 <html lang="uk">
@@ -113,10 +113,10 @@ NOT_FOUND_HTML_END ="""
 """
 
 
-def get_config(config_file: str = "sitegen.yaml") -> dict:
+def get_config(config_file: str = "sitegen.toml") -> dict:
     config_path = Path(config_file)
-    raw_config_yaml = config_path.read_text(encoding="utf-8")
-    return yaml.safe_load(raw_config_yaml)
+    raw_config_toml = config_path.read_text(encoding="utf-8")
+    return tomllib.loads(raw_config_toml)
 
 
 def get_urls(config: dict) -> list[tuple[str, str]]:
