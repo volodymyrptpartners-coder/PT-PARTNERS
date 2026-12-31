@@ -41,6 +41,8 @@ def main() -> None:
     config = get_config()
     urls = [ u.lstrip('/')  for u, _ in get_urls(config=config)]
     urls.append("index.html")
+    urls.append('sitemap.xml')
+    urls.append('robots.txt')
 
     start_JS = f'const path_list = new Set({urls});'
     print("URLS: ",urls)
