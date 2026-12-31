@@ -44,6 +44,7 @@ def main() -> None:
     urls.append('sitemap.xml')
     urls.append('robots.txt')
 
+
     start_JS = f'const path_list = new Set({urls});'
     print("URLS: ",urls)
 
