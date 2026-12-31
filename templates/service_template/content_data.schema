@@ -1,349 +1,447 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pt-partners-legal.com/schemas/sitegen-page.schema.json",
-  "title": "PT&PARTNERS Sitegen Page Schema",
-  "description": "М'яка схема сторінки для sitegen: підтримує examples/description, не блокує додаткові поля на верхньому рівні та описує секції hero2.",
-  "type": "object",
-  "required": ["seo", "site_panel", "page", "footer"],
-  "examples": [
-    {
-      "footer": {
-        "brand": "PT&PARTNERS",
-        "rights": "All rights reserved."
-      }
-    }
-  ],
   "properties": {
     "seo": {
-      "type": "object",
-      "description": "Метадані сторінки, OpenGraph, Twitter, іконки та альтернативні мови.",
-      "required": ["language", "locale", "canonical", "meta"],
       "properties": {
-        "language": { "type": "string", "examples": ["uk", "ru"] },
-        "locale": { "type": "string", "examples": ["uk_UA", "ru_RU"] },
-        "canonical": { "type": "string", "examples": ["https://pt-partners-legal.com/sites/auto_registration_ua.html"] },
-        "meta": {
-          "type": "object",
-          "required": ["title", "description"],
-          "properties": {
-            "title": { "type": "string" },
-            "description": { "type": "string" }
-          }
+        "language": {
+          "type": "string"
         },
-        "open_graph": { "type": "object" },
-        "twitter": { "type": "object" },
-        "favicons": { "type": "object" },
-        "alternate_languages": {
-          "type": "object",
-          "additionalProperties": { "type": "string" }
+        "locale": {
+          "type": "string"
+        },
+        "canonical": {
+          "type": "string"
+        },
+        "meta": {
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
         }
-      }
+      },
+      "optionalProperties": {
+        "open_graph": {
+          "additionalProperties": true
+        },
+        "twitter": {
+          "additionalProperties": true
+        },
+        "favicons": {
+          "additionalProperties": true
+        },
+        "alternate_languages": {
+          "values": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
     },
     "site_panel": {
-      "type": "object",
-      "description": "Глобальна панель сайту: бренд, локалізація, інтеграції та cookie-банер.",
-      "required": ["brand", "localization"],
       "properties": {
         "brand": {
-          "type": "object",
-          "required": ["name", "logo"],
           "properties": {
-            "name": { "type": "string", "examples": ["PT&PARTNERS"] },
-            "logo": { "type": "string", "examples": ["/sources/logo/logo_vector.svg"] }
-          }
+            "name": {
+              "type": "string"
+            },
+            "logo": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
         },
         "localization": {
-          "type": "object",
-          "required": ["default_language", "languages", "current_language"],
           "properties": {
-            "default_language": { "type": "string" },
-            "current_language": { "type": "string" },
+            "default_language": {
+              "type": "string"
+            },
             "languages": {
-              "type": "object",
-              "additionalProperties": {
-                "type": "object",
-                "required": ["name", "url"],
+              "values": {
                 "properties": {
-                  "name": { "type": "string" },
-                  "flag": { "type": "string" },
-                  "url": { "type": "string" }
+                  "name": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  }
+                },
+                "optionalProperties": {
+                  "flag": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true
+              }
+            },
+            "current_language": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "optionalProperties": {
+        "integrations": {
+          "additionalProperties": true
+        },
+        "cookie_consent": {
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "page": {
+      "properties": {
+        "hero2": {
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "sections": {
+              "elements": {
+                "discriminator": "type",
+                "mapping": {
+                  "acc_service": {
+                    "properties": {
+                      "key": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "lead": {
+                        "properties": {
+                          "italic": {
+                            "type": "string"
+                          },
+                          "text": {
+                            "type": "string"
+                          }
+                        },
+                        "additionalProperties": true
+                      },
+                      "blocks": {
+                        "elements": {
+                          "discriminator": "type",
+                          "mapping": {
+                            "heading": {
+                              "properties": {
+                                "type": {
+                                  "enum": [
+                                    "heading"
+                                  ]
+                                },
+                                "title": {
+                                  "type": "string"
+                                }
+                              },
+                              "optionalProperties": {
+                                "text": {
+                                  "type": "string"
+                                },
+                                "sentences": {
+                                  "elements": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "additionalProperties": true
+                            },
+                            "list": {
+                              "properties": {
+                                "type": {
+                                  "enum": [
+                                    "list"
+                                  ]
+                                },
+                                "sentences": {
+                                  "elements": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "optionalProperties": {
+                                "title": {
+                                  "type": "string"
+                                }
+                              },
+                              "additionalProperties": true
+                            },
+                            "notice": {
+                              "properties": {
+                                "type": {
+                                  "enum": [
+                                    "notice"
+                                  ]
+                                },
+                                "sentences": {
+                                  "elements": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "optionalProperties": {
+                                "title": {
+                                  "type": "string"
+                                }
+                              },
+                              "additionalProperties": true
+                            },
+                            "text": {
+                              "properties": {
+                                "type": {
+                                  "enum": [
+                                    "text"
+                                  ]
+                                },
+                                "text": {
+                                  "type": "string"
+                                }
+                              },
+                              "additionalProperties": true
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "additionalProperties": true
+                  },
+                  "acc_process": {
+                    "properties": {
+                      "key": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "steps": {
+                        "elements": {
+                          "properties": {
+                            "title": {
+                              "type": "string"
+                            },
+                            "description": {
+                              "elements": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "optionalProperties": {
+                            "icon": {
+                              "type": "string"
+                            },
+                            "time": {
+                              "type": "string"
+                            }
+                          },
+                          "additionalProperties": true
+                        }
+                      }
+                    },
+                    "additionalProperties": true
+                  },
+                  "acc_team": {
+                    "properties": {
+                      "key": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "members": {
+                        "elements": {
+                          "properties": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "role": {
+                              "type": "string"
+                            }
+                          },
+                          "optionalProperties": {
+                            "photo": {
+                              "type": "string"
+                            },
+                            "description": {
+                              "type": "string"
+                            }
+                          },
+                          "additionalProperties": true
+                        }
+                      }
+                    },
+                    "additionalProperties": true
+                  },
+                  "acc_office": {
+                    "properties": {
+                      "key": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    },
+                    "optionalProperties": {
+                      "address": {
+                        "optionalProperties": {
+                          "label": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "type": "string"
+                          }
+                        },
+                        "additionalProperties": true
+                      },
+                      "note": {
+                        "type": "string"
+                      },
+                      "map": {
+                        "optionalProperties": {
+                          "url": {
+                            "type": "string"
+                          },
+                          "label": {
+                            "type": "string"
+                          }
+                        },
+                        "additionalProperties": true
+                      },
+                      "photos": {
+                        "elements": {
+                          "properties": {
+                            "src": {
+                              "type": "string"
+                            }
+                          },
+                          "optionalProperties": {
+                            "alt": {
+                              "type": "string"
+                            }
+                          },
+                          "additionalProperties": true
+                        }
+                      }
+                    },
+                    "additionalProperties": true
+                  }
                 }
               }
             }
-          }
+          },
+          "optionalProperties": {
+            "features": {
+              "elements": {
+                "properties": {
+                  "icon": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true
+              }
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "optionalProperties": {
+        "asset_url": {
+          "type": "string"
         },
-        "integrations": { "type": "object" },
-        "cookie_consent": { "type": "object" }
-      }
-    },
-    "page": {
-      "type": "object",
-      "description": "Контентні секції сторінки.",
-      "required": ["hero2"],
-      "properties": {
-        "asset_url": { "type": "string" },
         "background": {
-          "type": "object",
-          "properties": {
-            "left": { "type": "string" },
-            "right": { "type": "string" }
-          }
+          "optionalProperties": {
+            "left": {
+              "type": "string"
+            },
+            "right": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
         },
         "hero1": {
-          "type": "object",
-          "description": "Перший екран з заголовком, підзаголовком, списком переваг і CTA.",
-          "required": ["title", "features", "cta"],
           "properties": {
-            "title": { "type": "string" },
-            "subtitle": { "type": "string" },
-            "features": { "$ref": "#/$defs/icon_text_list" },
+            "title": {
+              "type": "string"
+            },
+            "features": {
+              "elements": {
+                "properties": {
+                  "icon": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": true
+              }
+            },
             "cta": {
-              "type": "object",
-              "required": ["text", "href"],
               "properties": {
-                "text": { "type": "string" },
-                "href": { "type": "string" }
-              }
+                "text": {
+                  "type": "string"
+                },
+                "href": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": true
             }
-          }
-        },
-        "hero2": {
-          "type": "object",
-          "description": "Основний блок послуг з акордеонами (acc_service, acc_process, acc_team, acc_office).",
-          "required": ["title", "sections"],
-          "properties": {
-            "title": { "type": "string" },
-            "features": { "$ref": "#/$defs/icon_text_list" },
-            "sections": {
-              "type": "array",
-              "description": "Масив секцій акордеона. Кожен елемент визначається полем type.",
-              "items": {
-                "oneOf": [
-                  { "$ref": "#/$defs/acc_service_section" },
-                  { "$ref": "#/$defs/acc_process_section" },
-                  { "$ref": "#/$defs/acc_team_section" },
-                  { "$ref": "#/$defs/acc_office_section" }
-                ]
-              }
+          },
+          "optionalProperties": {
+            "subtitle": {
+              "type": "string"
             }
-          }
+          },
+          "additionalProperties": true
         },
         "hero3": {
-          "type": "object",
-          "description": "Блок контактів і швидких дій.",
-          "required": ["title", "contacts"],
           "properties": {
-            "id": { "type": "string" },
-            "title": { "type": "string" },
-            "subtitle": { "type": "string" },
-            "contacts": { "type": "object" },
-            "floating_actions": { "type": "object" }
-          }
+            "title": {
+              "type": "string"
+            },
+            "contacts": {
+              "additionalProperties": true
+            }
+          },
+          "optionalProperties": {
+            "id": {
+              "type": "string"
+            },
+            "subtitle": {
+              "type": "string"
+            },
+            "floating_actions": {
+              "additionalProperties": true
+            }
+          },
+          "additionalProperties": true
         }
-      }
+      },
+      "additionalProperties": true
     },
     "footer": {
-      "type": "object",
-      "required": ["brand", "rights"],
       "properties": {
-        "brand": { "type": "string", "examples": ["PT&PARTNERS"] },
-        "rights": { "type": "string", "examples": ["All rights reserved."] }
-      }
+        "brand": {
+          "type": "string"
+        },
+        "rights": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
     }
   },
-  "$defs": {
-    "icon_text_list": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["icon", "text"],
-        "properties": {
-          "icon": { "type": "string", "examples": ["🚘", "📄"] },
-          "text": { "type": "string" }
-        }
-      }
-    },
-    "acc_service_section": {
-      "type": "object",
-      "description": "Секція acc_service: вступний lead (курсив + текст) і набір контент-блоків.",
-      "required": ["type", "key", "title", "lead", "blocks"],
-      "properties": {
-        "type": { "const": "acc_service" },
-        "key": { "type": "string", "examples": ["consular"] },
-        "title": { "type": "string" },
-        "lead": {
-          "type": "object",
-          "description": "Розділений вступ: курсивна частина та основний текст.",
-          "required": ["italic", "text"],
-          "properties": {
-            "italic": { "type": "string", "examples": ["Консульський облік"] },
-            "text": { "type": "string", "examples": [" — офіційна реєстрація громадянина України..."] }
-          }
-        },
-        "blocks": {
-          "type": "array",
-          "items": {
-            "oneOf": [
-              { "$ref": "#/$defs/block_heading" },
-              { "$ref": "#/$defs/block_list" },
-              { "$ref": "#/$defs/block_notice" },
-              { "$ref": "#/$defs/block_text" }
-            ]
-          }
-        }
-      },
-      "examples": [
-        {
-          "type": "acc_service",
-          "key": "consular",
-          "title": "Що таке консульський облік?",
-          "lead": {
-            "italic": "Консульський облік",
-            "text": " — офіційна реєстрація громадянина України у посольстві або консульстві України за кордоном."
-          },
-          "blocks": [
-            {
-              "type": "heading",
-              "title": "Тимчасовий",
-              "text": "Для тих, хто живе за кордоном на навчанні, роботі чи має карту побиту."
-            }
-          ]
-        }
-      ]
-    },
-    "block_heading": {
-      "type": "object",
-      "required": ["type", "title"],
-      "properties": {
-        "type": { "const": "heading" },
-        "title": { "type": "string" },
-        "text": { "type": "string" },
-        "sentences": { "type": "array", "items": { "type": "string" } }
-      },
-      "examples": [
-        {
-          "type": "heading",
-          "title": "Тимчасовий",
-          "text": "Для тих, хто живе за кордоном на навчанні, роботі чи має карту побиту."
-        }
-      ]
-    },
-    "block_list": {
-      "type": "object",
-      "required": ["type", "sentences"],
-      "properties": {
-        "type": { "const": "list" },
-        "title": { "type": "string" },
-        "sentences": { "type": "array", "items": { "type": "string" } }
-      },
-      "examples": [
-        {
-          "type": "list",
-          "title": "Для чого потрібен консульський облік?",
-          "sentences": ["Оформлення паспортів (дорослим і дітям)", "Отримання довідок та витягів"]
-        }
-      ]
-    },
-    "block_notice": {
-      "type": "object",
-      "required": ["type", "sentences"],
-      "properties": {
-        "type": { "const": "notice" },
-        "title": { "type": "string" },
-        "sentences": { "type": "array", "items": { "type": "string" } }
-      }
-    },
-    "block_text": {
-      "type": "object",
-      "required": ["type", "text"],
-      "properties": {
-        "type": { "const": "text" },
-        "text": { "type": "string" }
-      }
-    },
-    "acc_process_section": {
-      "type": "object",
-      "description": "Секція acc_process: покроковий процес оформлення.",
-      "required": ["type", "key", "title", "steps"],
-      "properties": {
-        "type": { "const": "acc_process" },
-        "key": { "type": "string", "examples": ["process"] },
-        "title": { "type": "string" },
-        "steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "required": ["title", "description"],
-            "properties": {
-              "icon": { "type": "string" },
-              "title": { "type": "string" },
-              "time": { "type": "string" },
-              "description": { "type": "array", "items": { "type": "string" } }
-            }
-          }
-        }
-      }
-    },
-    "acc_team_section": {
-      "type": "object",
-      "description": "Секція acc_team: картки учасників команди.",
-      "required": ["type", "key", "title", "members"],
-      "properties": {
-        "type": { "const": "acc_team" },
-        "key": { "type": "string", "examples": ["team"] },
-        "title": { "type": "string" },
-        "members": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "required": ["name", "role"],
-            "properties": {
-              "name": { "type": "string" },
-              "photo": { "type": "string" },
-              "role": { "type": "string" },
-              "description": { "type": "string" }
-            }
-          }
-        }
-      }
-    },
-    "acc_office_section": {
-      "type": "object",
-      "description": "Секція acc_office: адреса, карта, примітка та фотографії офісу.",
-      "required": ["type", "key", "title", "name"],
-      "properties": {
-        "type": { "const": "acc_office" },
-        "key": { "type": "string", "examples": ["office"] },
-        "title": { "type": "string" },
-        "name": { "type": "string" },
-        "address": {
-          "type": "object",
-          "properties": {
-            "label": { "type": "string" },
-            "value": { "type": "string" }
-          }
-        },
-        "note": { "type": "string" },
-        "map": {
-          "type": "object",
-          "properties": {
-            "url": { "type": "string" },
-            "label": { "type": "string" }
-          }
-        },
-        "photos": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "required": ["src"],
-            "properties": {
-              "src": { "type": "string" },
-              "alt": { "type": "string" }
-            }
-          }
-        }
-      }
-    }
-  }
+  "additionalProperties": true
 }
-
